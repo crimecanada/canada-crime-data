@@ -1,0 +1,41 @@
+rank,metro_area,province,statcan_code,csi,violent_csi,non_violent_csi,youth_csi,weighted_clearance_rate,csi_change_pct
+1,Chilliwack,British Columbia,59930,134.27,164.74,123.23,,22.41,-3.52
+2,Kamloops,British Columbia,59925,126.22,128.98,126.18,,24.01,-4.49
+3,Red Deer,Alberta,48830,114.36,121.92,112.31,,28.07,-3.37
+4,Thunder Bay,Ontario,35595,114.13,195.14,82.72,,47.17,3.10
+5,Winnipeg,Manitoba,46602,113.42,170.06,91.74,,33.20,-9.38
+6,Lethbridge,Alberta,48810,107.69,125.27,101.58,,45.27,1.87
+7,Nanaimo,British Columbia,59938,106.02,115.38,103.17,,26.71,-1.41
+8,Moncton,New Brunswick,13305,105.63,107.76,105.67,,20.93,11.20
+9,Kelowna,British Columbia,59915,103.68,101.94,105.25,,24.57,-3.54
+10,Saskatoon,Saskatchewan,47725,98.87,130.64,87.00,,39.41,-7.02
+11,Edmonton,Alberta,48835,95.55,110.52,90.38,,32.92,-6.88
+12,Abbotsford-Mission,British Columbia,59932,95.53,127.52,83.55,,21.55,-1.13
+13,Regina,Saskatchewan,47705,87.36,117.65,75.99,,46.88,-12.32
+14,Vancouver,British Columbia,59933,83.51,80.67,85.35,,19.00,1.48
+15,Fredericton,New Brunswick,13320,80.52,102.36,72.47,,35.04,6.99
+16,St. John's,Newfoundland and Labrador,10001,79.22,104.32,69.86,,34.18,-2.41
+17,Victoria,British Columbia,59935,74.57,85.42,70.87,,26.58,4.76
+18,Drummondville,Quebec,24447,72.30,129.83,49.91,,50.10,4.13
+19,Brantford,Ontario,35543,72.08,98.18,62.26,,50.16,7.76
+20,Saint John,New Brunswick,13310,69.98,101.18,58.10,,35.35,20.24
+21,Halifax,Nova Scotia,12205,68.61,89.39,60.89,,31.57,-6.39
+22,Kitchener-Cambridge-Waterloo,Ontario,35541,66.82,85.09,60.09,,33.99,-8.63
+23,London,Ontario,35555,65.95,79.59,61.06,,39.81,7.66
+24,Greater Sudbury,Ontario,35580,64.93,106.49,48.87,,60.01,-2.48
+25,Belleville-Quinte West,Ontario,35522,63.06,81.43,56.25,,49.25,-2.97
+26,Calgary,Alberta,48825,61.66,68.49,59.45,,34.74,-2.58
+27,Kingston,Ontario,35521,61.48,65.17,60.52,,36.44,0.82
+28,Montréal,Quebec,24462,61.29,92.04,49.52,,40.10,-4.87
+29,Guelph,Ontario,35550,57.82,74.99,51.45,,42.80,2.05
+30,Peterborough,Ontario,35529,57.33,65.16,54.69,,48.93,-6.17
+31,Trois-Rivières,Quebec,24442,55.98,92.27,41.94,,51.79,-9.52
+32,Windsor,Ontario,35559,55.39,70.78,49.71,,45.45,-11.91
+33,Toronto,Ontario,35535,54.99,71.57,48.82,,33.73,-7.47
+34,Québec,Quebec,24421,54.97,81.02,45.03,,39.94,-1.03
+35,Hamilton,Ontario,35537,54.82,68.79,49.70,,34.03,-6.61
+36,St. Catharines-Niagara,Ontario,35539,53.84,69.83,47.91,,37.73,-8.65
+37,Ottawa-Gatineau,Ontario/Quebec,24505/35505,52.76,68.78,46.81,,36.71,-5.36
+38,Sherbrooke,Quebec,24433,50.25,77.85,39.64,,52.60,-7.08
+39,Saguenay,Quebec,24408,49.31,87.99,34.27,,54.30,-12.59
+40,Barrie,Ontario,35568,46.93,55.88,43.76,,45.99,-2.82

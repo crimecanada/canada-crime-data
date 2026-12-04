@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite them as below."
+type: dataset
+title: "Canada Crime Data: police-reported crime statistics by city, province and metro area"
+authors:
+  - name: "Crime Canada"
+    website: "https://crimecanada.ca"
+    email: "info@crimecanada.ca"
+    city: "North Vancouver"
+    region: "BC"
+    country: "CA"
+license: CC-BY-4.0
+repository-code: "https://github.com/crimecanada/canada-crime-data"
+url: "https://statistics.crimecanada.ca"
+abstract: >-
+  Police-reported crime in Canada compiled from Statistics Canada tables:
+  Crime Severity Index for 457 police services (2025), Crime Severity Index for
+  Canada, provinces, territories and 40 metro areas (1998-2025), and homicide
+  victims and rates (1961-2025).
+keywords:
+  - crime
+  - Canada
+  - Crime Severity Index
+  - homicide
+  - Statistics Canada
+  - open data
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.23989366
+    description: "Crime Severity Index by police service, Canada 2025"
+  - type: doi
+    value: 10.5281/zenodo.23990054
+    description: "Crime Severity Index by province and metro area, 1998-2025"
+  - type: doi
+    value: 10.5281/zenodo.23990213
+    description: "Homicides in Canada by province and metro area, 1961-2025"
+date-released: "2026-12-04"

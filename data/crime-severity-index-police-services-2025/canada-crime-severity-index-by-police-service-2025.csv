@@ -1,0 +1,458 @@
+police_service,province,population,incidents,crime_rate_per_100k,crime_rate_change_pct,crime_severity_index,violent_csi,non_violent_csi,csi_change_pct,crimecanada_url
+Airdrie RCMP,Alberta,92544,3649,3943,0.3,42.7,43.3,42.8,-1.4,https://statistics.crimecanada.ca/alberta/airdrie
+Banff RCMP,Alberta,11402,747,6551.5,2.7,60.5,74.4,55.5,-4.7,https://statistics.crimecanada.ca/alberta/banff
+Beaumont RCMP,Alberta,26305,710,2699.1,-19.9,26.5,31.3,24.9,-36,https://statistics.crimecanada.ca/alberta/beaumont
+Blackfalds RCMP,Alberta,12258,577,4707.1,15.1,48.4,49.6,48.3,0.1,https://statistics.crimecanada.ca/alberta/blackfalds
+Blood Tribe (Standoff) police,Alberta,4404,3073,69777.5,1.5,562.1,853.1,450.5,14.8,https://statistics.crimecanada.ca/alberta/police/blood-tribe-police
+Bonnyville RCMP,Alberta,7366,1634,22183,-17.2,227.2,188,244.8,-21.3,https://statistics.crimecanada.ca/alberta/bonnyville
+Brooks RCMP,Alberta,17537,1339,7635.3,-6.4,83.6,94.5,79.9,-3.7,https://statistics.crimecanada.ca/alberta/brooks
+Calgary,Alberta,1612839,81929,5079.8,5.7,62.9,70.7,60.4,-2.1,https://statistics.crimecanada.ca/alberta/calgary-area
+Camrose,Alberta,20800,1531,7360.6,9.1,91.2,80.5,96.2,-1.9,https://statistics.crimecanada.ca/alberta/camrose
+Canmore RCMP,Alberta,17341,926,5340,-1.1,46.9,30.9,53.6,7.1,https://statistics.crimecanada.ca/alberta/canmore
+Chestermere RCMP,Alberta,31671,1199,3785.8,-9.4,41.1,33.3,44.5,-9.3,https://statistics.crimecanada.ca/alberta/chestermere
+Clairmont RCMP,Alberta,5698,218,3825.9,,45.2,48.9,44.2,,https://statistics.crimecanada.ca/alberta/police/clairmont-rcmp
+Coaldale RCMP,Alberta,9644,399,4137.3,-14.8,44.7,40.5,46.8,-28.5,https://statistics.crimecanada.ca/alberta/coaldale
+Cochrane RCMP,Alberta,39397,1488,3776.9,-3.1,36.7,37.8,36.6,-4.3,https://statistics.crimecanada.ca/alberta/cochrane
+Cold Lake RCMP,Alberta,17798,3059,17187.3,-7.3,186.3,214.9,176.4,2.5,https://statistics.crimecanada.ca/alberta/cold-lake
+Devon RCMP,Alberta,6965,459,6590.1,-10.1,64,65.5,64,-26.1,https://statistics.crimecanada.ca/alberta/devon
+Diamond Valley RCMP,Alberta,5694,210,3688.1,,40.9,34.4,43.9,,https://statistics.crimecanada.ca/alberta/police/diamond-valley-rcmp
+Didsbury RCMP,Alberta,5185,243,4686.6,-16.6,45.9,57.4,41.7,-15.4,https://statistics.crimecanada.ca/alberta/didsbury
+Drayton Valley RCMP,Alberta,8047,1145,14228.9,7.5,157.8,164.2,156.6,9.3,https://statistics.crimecanada.ca/alberta/drayton-valley
+Drumheller RCMP,Alberta,8439,589,6979.5,2.5,92.5,115.1,84.2,2.7,https://statistics.crimecanada.ca/alberta/drumheller
+Edmonton,Alberta,1238296,96992,7832.7,3.4,103.9,126.5,95.7,-6.5,https://statistics.crimecanada.ca/alberta/edmonton-area
+Edson RCMP,Alberta,8692,1029,11838.5,11.3,126.9,105.1,136.7,-1.5,https://statistics.crimecanada.ca/alberta/edson
+Fort Saskatchewan RCMP,Alberta,30575,2130,6966.5,-10.1,71.5,77.6,69.6,-13.9,https://statistics.crimecanada.ca/alberta/fort-saskatchewan
+Grande Prairie RCMP,Alberta,71160,10034,14100.6,-2.6,143.2,155.7,139.4,-0.5,https://statistics.crimecanada.ca/alberta/grande-prairie
+High River RCMP,Alberta,15508,768,4952.3,7.2,54.6,65.6,50.7,12.4,https://statistics.crimecanada.ca/alberta/high-river
+Hinton RCMP,Alberta,10124,1418,14006.3,7.2,129.8,94.4,145,1.6,https://statistics.crimecanada.ca/alberta/hinton
+Innisfail RCMP,Alberta,8736,664,7600.7,-5.9,77.4,71.9,80.2,-14,https://statistics.crimecanada.ca/alberta/innisfail
+Lacombe,Alberta,14733,643,4364.4,4.9,62.2,39.6,71.8,4,https://statistics.crimecanada.ca/alberta/lacombe
+Lakeshore Regional police,Alberta,1998,636,31831.8,4.2,448.7,924.5,262.3,11.4,https://statistics.crimecanada.ca/alberta/police/lakeshore-regional-police
+Langdon RCMP,Alberta,6536,148,2264.4,-20,29,34.8,26.9,-14.5,https://statistics.crimecanada.ca/alberta/police/langdon-rcmp
+Leduc RCMP,Alberta,39966,2887,7223.6,-5.9,77.4,68.9,81.4,-9.1,https://statistics.crimecanada.ca/alberta/leduc
+Lethbridge,Alberta,113671,10759,9465,11.4,123.9,145.9,116.1,5.5,https://statistics.crimecanada.ca/alberta/lethbridge-area
+Lloydminster RCMP,Alberta,34404,6888,20020.9,-15.7,189.7,151.5,206.5,-17.4,https://statistics.crimecanada.ca/alberta/lloydminster
+Medicine Hat,Alberta,68714,5893,8576.1,8,94.4,82.6,99.9,11.4,https://statistics.crimecanada.ca/alberta/medicine-hat
+Morinville RCMP,Alberta,10763,604,5611.8,-5.1,65.7,96.3,54,4.9,https://statistics.crimecanada.ca/alberta/morinville
+Okotoks RCMP,Alberta,33482,1394,4163.4,14.6,45.8,51.2,44,13.8,https://statistics.crimecanada.ca/alberta/okotoks
+Olds RCMP,Alberta,9653,717,7427.7,12.4,85.9,87.8,85.9,14.9,https://statistics.crimecanada.ca/alberta/olds
+Peace Regional RCMP,Alberta,7220,1594,22077.6,-10.6,231.7,200.5,246.2,-9.5,https://statistics.crimecanada.ca/alberta/police/peace-regional-rcmp
+Ponoka RCMP,Alberta,8212,1206,14685.8,-9.6,135.8,128.2,140,-21.6,https://statistics.crimecanada.ca/alberta/ponoka
+Red Deer RCMP,Alberta,115409,12224,10591.9,-0.8,114.4,121.9,112.3,-3.4,https://statistics.crimecanada.ca/alberta/red-deer-area
+Redcliff RCMP,Alberta,5916,308,5206.2,-23.2,58.4,50.7,62,-20.7,https://statistics.crimecanada.ca/alberta/redcliff
+Rocky Mountain House RCMP,Alberta,8144,749,9197,-36.1,91.2,70.7,100.2,-44,https://statistics.crimecanada.ca/alberta/rocky-mountain-house
+Slave Lake RCMP,Alberta,7334,1082,14753.2,-18.6,165.3,158.3,169.5,-22.5,https://statistics.crimecanada.ca/alberta/slave-lake
+Spruce Grove RCMP,Alberta,44575,3098,6950.1,-1.9,73,81.6,70.2,-7.7,https://statistics.crimecanada.ca/alberta/spruce-grove
+St. Albert RCMP,Alberta,74820,3858,5156.4,-4.2,52.3,40.3,57.5,-12.5,https://statistics.crimecanada.ca/alberta/st-albert
+St. Paul RCMP,Alberta,6218,1809,29093,-21.1,304.4,333.4,295.4,-20.1,https://statistics.crimecanada.ca/alberta/st-paul
+Stettler RCMP,Alberta,6035,638,10571.7,24.6,109.5,89.2,118.5,17.3,https://statistics.crimecanada.ca/alberta/stettler
+Stony Plain RCMP,Alberta,19662,1650,8391.8,-4.7,80.8,73.4,84.5,-10.9,https://statistics.crimecanada.ca/alberta/stony-plain
+Strathcona RCMP,Alberta,77283,5065,6553.8,9.9,71.8,67.5,74.1,8.1,https://statistics.crimecanada.ca/alberta/strathcona-county
+Strathmore RCMP,Alberta,16416,922,5616.5,7.8,75,108,62.5,38.2,https://statistics.crimecanada.ca/alberta/strathmore
+Sylvan Lake RCMP,Alberta,17897,1169,6531.8,-10.5,74.9,90.2,69.5,-10.7,https://statistics.crimecanada.ca/alberta/sylvan-lake
+Taber,Alberta,10175,684,6722.4,-8,78.9,63.1,85.8,-10.3,https://statistics.crimecanada.ca/alberta/taber-area
+Tsuut'ina police,Alberta,2583,983,38056.5,6.3,453.2,561.9,413.5,37.8,https://statistics.crimecanada.ca/alberta/police/tsuut-ina-police
+Vegreville RCMP,Alberta,6153,594,9653.8,-12.8,120.2,99.8,129.5,-5.4,https://statistics.crimecanada.ca/alberta/vegreville
+Wainwright RCMP,Alberta,6996,613,8762.2,-6,118.2,131.2,114,-5,https://statistics.crimecanada.ca/alberta/wainwright
+Wetaskiwin RCMP,Alberta,13703,3610,26344.6,5.9,256.9,279.2,250.1,-0.9,https://statistics.crimecanada.ca/alberta/wetaskiwin
+Whitecourt RCMP,Alberta,10708,1241,11589.5,-4.5,148.3,117.5,161.9,0.9,https://statistics.crimecanada.ca/alberta/whitecourt
+Wood Buffalo RCMP,Alberta,78344,8629,11014.2,-18.6,108,104.9,110.1,-16.4,https://statistics.crimecanada.ca/alberta/wood-buffalo
+Abbotsford,British Columbia,175496,10157,5787.6,3.1,94.6,129.1,81.6,0.6,https://statistics.crimecanada.ca/british-columbia/abbotsford
+Armstrong RCMP,British Columbia,5643,270,4784.7,-1.9,58.6,78.9,51,-14.8,https://statistics.crimecanada.ca/british-columbia/armstrong
+Burnaby RCMP,British Columbia,299679,17759,5926,1.7,68.7,67.6,69.7,0.2,https://statistics.crimecanada.ca/british-columbia/burnaby
+Campbell River RCMP,British Columbia,39394,4415,11207.3,-24.2,140.1,163,132.2,-15,https://statistics.crimecanada.ca/british-columbia/campbell-river
+Castlegar RCMP,British Columbia,9465,785,8293.7,13.4,113.4,122.6,110.7,22.1,https://statistics.crimecanada.ca/british-columbia/castlegar
+Central Saanich,British Columbia,18184,517,2843.2,11.7,40.2,45.3,38.5,36.6,https://statistics.crimecanada.ca/british-columbia/central-saanich
+Chilliwack RCMP,British Columbia,112518,13301,11821.2,4.4,134.4,158.4,125.9,-2.9,https://statistics.crimecanada.ca/british-columbia/chilliwack-area
+Coldstream RCMP,British Columbia,11380,341,2996.5,1.5,33.8,31.7,34.9,-4.7,https://statistics.crimecanada.ca/british-columbia/coldstream
+Colwood RCMP,British Columbia,22794,1367,5997.2,-4,49.5,65.9,43.4,0.8,https://statistics.crimecanada.ca/british-columbia/colwood
+Comox RCMP,British Columbia,15884,560,3525.6,1.1,36.8,33.1,38.5,-4,https://statistics.crimecanada.ca/british-columbia/comox
+Coquitlam RCMP,British Columbia,173660,7996,4604.4,5.6,57.1,53.9,58.9,1,https://statistics.crimecanada.ca/british-columbia/coquitlam
+Courtenay RCMP,British Columbia,32869,4154,12638.1,-2,121.2,125.7,120.4,-10.3,https://statistics.crimecanada.ca/british-columbia/courtenay
+Cranbrook RCMP,British Columbia,22703,2617,11527.1,-8,139.4,147.1,137.4,-8.2,https://statistics.crimecanada.ca/british-columbia/cranbrook
+Creston RCMP,British Columbia,5976,409,6844,-24.8,73.2,88.4,67.8,-32,https://statistics.crimecanada.ca/british-columbia/creston
+Dawson Creek RCMP,British Columbia,13635,2062,15122.9,15.7,215.2,324.4,173.4,29.5,https://statistics.crimecanada.ca/british-columbia/dawson-creek
+Delta,British Columbia,127311,4656,3657.2,6.9,59.2,77.3,52.5,6.7,https://statistics.crimecanada.ca/british-columbia/delta
+Duncan RCMP,British Columbia,5745,1288,22419.5,-17.8,336.1,401.2,312.9,-2.9,https://statistics.crimecanada.ca/british-columbia/duncan
+Esquimalt Division police,British Columbia,19512,681,3490.2,3,41,62.5,32.7,-8.9,https://statistics.crimecanada.ca/british-columbia/police/esquimalt-division-police
+Fernie RCMP,British Columbia,7089,353,4979.6,24.1,63.9,76.2,59.5,28.8,https://statistics.crimecanada.ca/british-columbia/fernie
+Fort St John RCMP,British Columbia,24383,2845,11668,-1.8,182.6,227.9,166.1,7,https://statistics.crimecanada.ca/british-columbia/fort-st-john
+Hope RCMP,British Columbia,7183,1312,18265.4,-13,178.2,129.6,199.2,-13.3,https://statistics.crimecanada.ca/british-columbia/hope
+Kamloops RCMP,British Columbia,108793,12813,11777.4,5,134,135.8,134.5,-3,https://statistics.crimecanada.ca/british-columbia/kamloops-area
+Kelowna RCMP,British Columbia,169745,17214,10141.1,-1.8,116,112,118.5,-4.5,https://statistics.crimecanada.ca/british-columbia/kelowna-area
+Kent RCMP,British Columbia,7926,354,4466.3,-11.9,57.6,92.4,44.2,-8.7,https://statistics.crimecanada.ca/british-columbia/kent
+Kimberley RCMP,British Columbia,9037,299,3308.6,-3,43.3,47.3,42.1,12.1,https://statistics.crimecanada.ca/british-columbia/kimberley
+Kitimat RCMP,British Columbia,10019,731,7296.1,-9.3,79.6,108,69,-9.2,https://statistics.crimecanada.ca/british-columbia/kitimat
+Ladysmith RCMP,British Columbia,9926,587,5913.8,9.8,68,70,67.7,-6.1,https://statistics.crimecanada.ca/british-columbia/ladysmith
+Lake Country RCMP,British Columbia,17637,662,3753.5,-12.8,59.2,68.2,56.1,-14,https://statistics.crimecanada.ca/british-columbia/lake-country
+Langford RCMP,British Columbia,59664,3294,5520.9,5.4,61.5,67,59.9,3.4,https://statistics.crimecanada.ca/british-columbia/langford
+Langley City RCMP,British Columbia,35444,3879,10944,5.6,137.8,182.6,121.1,25.8,https://statistics.crimecanada.ca/british-columbia/langley-area
+Langley Township RCMP,British Columbia,164538,8527,5182.4,1,71.7,76.2,70.5,-8.9,https://statistics.crimecanada.ca/british-columbia/langley
+Maple Ridge RCMP,British Columbia,105929,7659,7230.3,6.8,89.3,104.8,83.8,6.5,https://statistics.crimecanada.ca/british-columbia/maple-ridge
+Merritt RCMP,British Columbia,7190,1476,20528.5,-8.7,291.7,449.5,231,6.2,https://statistics.crimecanada.ca/british-columbia/merritt
+Metchosin District RCMP,British Columbia,5207,142,2727.1,3.9,35.3,27.2,38.9,-13.5,https://statistics.crimecanada.ca/british-columbia/metchosin
+Mission RCMP,British Columbia,47659,4833,10140.8,5.6,98.9,121.8,90.6,-6.8,https://statistics.crimecanada.ca/british-columbia/mission
+Nanaimo RCMP,British Columbia,111845,11674,10437.7,2.8,113.6,123.7,110.6,-1.4,https://statistics.crimecanada.ca/british-columbia/nanaimo-area
+Nelson,British Columbia,12126,892,7356.1,-22.6,82.6,93.9,78.8,-26.3,https://statistics.crimecanada.ca/british-columbia/nelson
+New Westminster,British Columbia,92123,5545,6019.1,-4.8,83.9,94.4,80.4,0.4,https://statistics.crimecanada.ca/british-columbia/new-westminster
+North Cowichan RCMP,British Columbia,34525,2772,8029,-9.5,101.4,144.4,85.1,9.3,https://statistics.crimecanada.ca/british-columbia/north-cowichan
+North Saanich RCMP,British Columbia,12986,398,3064.8,13.8,37.3,38.4,37.1,11.2,https://statistics.crimecanada.ca/british-columbia/north-saanich
+North Vancouver City RCMP,British Columbia,67291,4495,6679.9,-0.5,79.5,68.7,84.5,-0.8,https://statistics.crimecanada.ca/british-columbia/north-vancouver-area
+North Vancouver District RCMP,British Columbia,100787,3419,3392.3,5.6,35.7,33.2,37,2.5,https://statistics.crimecanada.ca/british-columbia/north-vancouver
+Oak Bay,British Columbia,18626,466,2501.9,-0.5,25.9,24.4,26.7,10.6,https://statistics.crimecanada.ca/british-columbia/oak-bay
+Oliver RCMP,British Columbia,5262,497,9445.1,27.2,112.6,89.4,122.8,7.9,https://statistics.crimecanada.ca/british-columbia/oliver
+Osoyoos RCMP,British Columbia,5724,435,7599.6,-4.8,94.8,83.9,100,9.4,https://statistics.crimecanada.ca/british-columbia/osoyoos
+Parksville RCMP,British Columbia,15371,1279,8320.9,2.5,102.8,71.1,116.3,4.2,https://statistics.crimecanada.ca/british-columbia/parksville
+Peachland RCMP,British Columbia,6302,204,3237.1,-10.4,40.5,37.4,42.2,4.4,https://statistics.crimecanada.ca/british-columbia/peachland
+Penticton RCMP,British Columbia,39140,5321,13594.8,-18,144.8,144.8,146,-13.7,https://statistics.crimecanada.ca/british-columbia/penticton
+Pitt Meadows RCMP,British Columbia,21180,1171,5528.8,15.2,61,65.4,59.8,10.4,https://statistics.crimecanada.ca/british-columbia/pitt-meadows
+Port Alberni RCMP,British Columbia,19671,3792,19277.1,13.1,206,302.4,169.2,16.9,https://statistics.crimecanada.ca/british-columbia/port-alberni
+Port Coquitlam RCMP,British Columbia,67723,2884,4258.5,-3.8,50.8,47.7,52.5,-12.1,https://statistics.crimecanada.ca/british-columbia/port-coquitlam
+Port Moody,British Columbia,38285,1201,3137,6.9,43.3,40.7,44.7,-4.9,https://statistics.crimecanada.ca/british-columbia/port-moody
+Powell River RCMP,British Columbia,14947,1358,9085.4,-11.8,98.3,84.9,104.4,-14.5,https://statistics.crimecanada.ca/british-columbia/powell-river
+Prince George RCMP,British Columbia,85944,14881,17314.8,-4,193.8,224.1,183.3,-3.5,https://statistics.crimecanada.ca/british-columbia/prince-george
+Prince Rupert RCMP,British Columbia,12903,1946,15081.8,9.3,165.6,274.5,123.5,-3.4,https://statistics.crimecanada.ca/british-columbia/prince-rupert
+Qualicum Beach RCMP,British Columbia,9640,323,3350.6,-5.5,49.4,41.3,53.1,14.1,https://statistics.crimecanada.ca/british-columbia/qualicum-beach
+Quesnel RCMP,British Columbia,10253,2662,25963.1,-4.1,253.7,255.6,255.1,-0.4,https://statistics.crimecanada.ca/british-columbia/quesnel
+Revelstoke RCMP,British Columbia,9464,621,6561.7,4.3,72.4,54.8,80,-10,https://statistics.crimecanada.ca/british-columbia/revelstoke
+Richmond RCMP,British Columbia,239582,13735,5732.9,0.7,151.8,61.8,189.1,26.6,https://statistics.crimecanada.ca/british-columbia/richmond
+Saanich,British Columbia,126012,3907,3100.5,4.7,40,54.9,34.3,7.9,https://statistics.crimecanada.ca/british-columbia/saanich
+Salmon Arm RCMP,British Columbia,21191,1334,6295.1,-13.9,77.6,58.1,86,-19.8,https://statistics.crimecanada.ca/british-columbia/salmon-arm
+Sechelt RCMP,British Columbia,11558,1343,11619.7,0.9,149.5,134,156.9,1,https://statistics.crimecanada.ca/british-columbia/sechelt
+Sidney RCMP,British Columbia,13445,553,4113.1,4,63.9,74.5,60.2,-3.1,https://statistics.crimecanada.ca/british-columbia/sidney
+Smithers RCMP,British Columbia,5627,767,13630.7,-24.1,187.2,166.7,196.9,8.7,https://statistics.crimecanada.ca/british-columbia/smithers
+Sooke RCMP,British Columbia,17248,1304,7560.3,10.6,87.6,93.1,86.2,9.8,https://statistics.crimecanada.ca/british-columbia/sooke
+Spallumcheen RCMP,British Columbia,5843,235,4021.9,14.2,58.5,60.4,58.2,24.4,https://statistics.crimecanada.ca/british-columbia/spallumcheen
+Squamish RCMP,British Columbia,29094,1570,5396.3,-11,64.8,58.2,68,-2.6,https://statistics.crimecanada.ca/british-columbia/squamish
+Stl'atl'imx Tribal (Lillooet-Pemberton) police,British Columbia,2904,315,10847.1,-1.1,134.4,324.5,59.5,10,https://statistics.crimecanada.ca/british-columbia/police/stl-atl-imx-tribal-police
+Summerland RCMP,British Columbia,12343,432,3500,-31.5,42.8,34.3,46.6,-17.7,https://statistics.crimecanada.ca/british-columbia/summerland
+Surrey,British Columbia,422206,27253,6454.9,,85.4,102.4,79.3,,https://statistics.crimecanada.ca/british-columbia/surrey
+Surrey RCMP,British Columbia,281405,14778,5251.5,-1.5,89.1,67,98.6,1.8,https://statistics.crimecanada.ca/british-columbia/surrey
+Terrace RCMP,British Columbia,13648,2309,16918.2,-2.5,148.1,126,158.2,-2.7,https://statistics.crimecanada.ca/british-columbia/terrace
+Trail RCMP,British Columbia,8539,802,9392.2,-12.1,83.3,76.3,86.8,-27.3,https://statistics.crimecanada.ca/british-columbia/trail
+Vancouver,British Columbia,742327,44380,5978.5,-1.9,89.3,98.2,86.5,-5,https://statistics.crimecanada.ca/british-columbia/vancouver-area
+Vernon RCMP,British Columbia,49527,6727,13582.5,8.7,133.9,133.3,135.3,-6,https://statistics.crimecanada.ca/british-columbia/vernon
+Victoria,British Columbia,103888,10861,10454.5,7.9,161.2,172.5,158,5.9,https://statistics.crimecanada.ca/british-columbia/victoria-area
+View Royal RCMP,British Columbia,12795,606,4736.2,-4.1,53.3,54.7,53.2,-0.7,https://statistics.crimecanada.ca/british-columbia/view-royal
+West Kelowna RCMP,British Columbia,40274,2079,5162.1,-3.4,78.3,83.2,77,3.6,https://statistics.crimecanada.ca/british-columbia/west-kelowna
+West Vancouver,British Columbia,51305,2115,4122.4,-13.8,52.7,57.8,51.2,-7.6,https://statistics.crimecanada.ca/british-columbia/west-vancouver
+Whistler RCMP,British Columbia,15090,996,6600.4,-0.9,81.5,82.2,81.9,-5.5,https://statistics.crimecanada.ca/british-columbia/whistler
+White Rock RCMP,British Columbia,25057,1535,6126,1.8,80.3,83.4,79.8,4.5,https://statistics.crimecanada.ca/british-columbia/white-rock
+Williams Lake RCMP,British Columbia,11462,1986,17326.8,1.2,220.4,195.9,232,-4,https://statistics.crimecanada.ca/british-columbia/williams-lake
+Altona,Manitoba,6011,209,3477,-11.2,46.5,32.6,52.4,-6.7,https://statistics.crimecanada.ca/manitoba/altona
+Boissevain RCMP,Manitoba,1669,44,2636.3,-35.8,41.9,48.6,39.6,-32.4,https://statistics.crimecanada.ca/manitoba/police/boissevain-rcmp
+Brandon,Manitoba,59444,5051,8497.1,-12.9,99.7,131.6,87.8,-10.5,https://statistics.crimecanada.ca/manitoba/brandon
+Carman RCMP,Manitoba,3547,169,4764.6,-21.4,60.9,49.2,66.2,-46.4,https://statistics.crimecanada.ca/manitoba/carman
+Dauphin RCMP,Manitoba,8587,2055,23931.5,13.5,306.8,387.6,277,18.5,https://statistics.crimecanada.ca/manitoba/dauphin-area
+Gillam RCMP,Manitoba,1267,224,17679.6,-10.7,330,762,160.1,103.7,https://statistics.crimecanada.ca/manitoba/gillam
+Gimli RCMP,Manitoba,2217,195,8795.7,-18,122.2,80.4,139.9,-23.7,https://statistics.crimecanada.ca/manitoba/gimli
+Killarney RCMP,Manitoba,2554,139,5442.4,-23.4,62.9,61.5,64,-33.2,https://statistics.crimecanada.ca/manitoba/police/killarney-rcmp
+Manitoba First Nations Police Service,Manitoba,19089,5485,28733.8,-42.4,333.4,593.9,232.1,-45.6,https://statistics.crimecanada.ca/manitoba/police/manitoba-first-nations-police-service
+Minnedosa RCMP,Manitoba,2859,218,7625,-9.9,89,83.2,92.1,-13.2,https://statistics.crimecanada.ca/manitoba/minnedosa
+Morden,Manitoba,11767,395,3356.9,-12,56.2,40.3,63,-3.4,https://statistics.crimecanada.ca/manitoba/morden
+Neepawa RCMP,Manitoba,6328,262,4140.3,21.1,50.1,52.8,49.5,20.1,https://statistics.crimecanada.ca/manitoba/neepawa
+Niverville RCMP,Manitoba,7277,201,2762.1,-29,29.3,41.5,24.7,-41.4,https://statistics.crimecanada.ca/manitoba/niverville
+Pinawa RCMP,Manitoba,1653,47,2843.3,-4.5,39.6,52.6,34.7,-5.6,https://statistics.crimecanada.ca/manitoba/pinawa
+Portage la Prairie RCMP,Manitoba,14738,3302,22404.7,-5.3,211,232,204.4,-21.1,https://statistics.crimecanada.ca/manitoba/portage-la-prairie
+Roblin RCMP,Manitoba,1686,247,14650.1,-20.6,164.4,211.6,146.9,-23.1,https://statistics.crimecanada.ca/manitoba/police/roblin-rcmp
+Russell RCMP,Manitoba,1768,229,12952.5,-1.2,174.4,235.5,151.4,5.8,https://statistics.crimecanada.ca/manitoba/police/russell-rcmp
+Selkirk RCMP,Manitoba,11570,1438,12428.7,-7.3,155.3,199.6,139,6.4,https://statistics.crimecanada.ca/manitoba/selkirk
+Souris RCMP,Manitoba,2105,77,3658,-14.4,50.6,69.7,43.4,-17,https://statistics.crimecanada.ca/manitoba/police/souris-rcmp
+Ste. Anne,Manitoba,3587,130,3624.2,-2.1,43.9,18.1,54.5,15,https://statistics.crimecanada.ca/manitoba/ste-anne-area
+Steinbach RCMP,Manitoba,21671,1587,7323.2,-7.6,82.9,77.3,85.8,-15.3,https://statistics.crimecanada.ca/manitoba/steinbach
+Stonewall RCMP,Manitoba,5443,229,4207.2,-15.9,55.4,48.3,58.7,-22.4,https://statistics.crimecanada.ca/manitoba/stonewall
+Swan River RCMP,Manitoba,4048,1364,33695.7,-21.1,329.8,285,350.5,-26,https://statistics.crimecanada.ca/manitoba/swan-river
+The Pas RCMP,Manitoba,5634,3760,66737.7,-10.3,536.2,731.1,462.8,-9.3,https://statistics.crimecanada.ca/manitoba/the-pas
+Thompson RCMP,Manitoba,12917,8225,63675.8,-4.5,570.8,949.6,424.2,-7.4,https://statistics.crimecanada.ca/manitoba/thompson
+Virden RCMP,Manitoba,3322,233,7013.9,-21.3,123.1,252.1,72.5,48.1,https://statistics.crimecanada.ca/manitoba/virden
+Winkler,Manitoba,16345,558,3413.9,-6.8,45,52.4,42.5,0.8,https://statistics.crimecanada.ca/manitoba/winkler
+Winnipeg,Manitoba,850264,70560,8298.6,-0.6,119.3,181.6,95.4,-9.5,https://statistics.crimecanada.ca/manitoba/winnipeg-area
+BNPP Regional police,New Brunswick,14958,305,2039,17.5,23.8,29.7,21.7,9.5,https://statistics.crimecanada.ca/new-brunswick/police/bnpp-regional-police
+Bathurst,New Brunswick,15703,1502,9565.1,24.2,119.7,159,105,15.7,https://statistics.crimecanada.ca/new-brunswick/bathurst
+Bouctouche RCMP,New Brunswick,2678,138,5153.1,-51.1,80.1,61.1,88.4,-47.1,https://statistics.crimecanada.ca/new-brunswick/bouctouche
+Campbellton RCMP,New Brunswick,12459,851,6830.4,-20.6,87.7,140.6,67.3,-14.2,https://statistics.crimecanada.ca/new-brunswick/campbellton
+Codiac Regional RCMP,New Brunswick,160977,13709,8516.1,4.6,116.1,116.8,116.8,9.5,https://statistics.crimecanada.ca/new-brunswick/police/codiac-regional-rcmp
+Edmundston,New Brunswick,18945,952,5025.1,-21,77.2,112,63.9,-11.5,https://statistics.crimecanada.ca/new-brunswick/edmundston
+Fredericton,New Brunswick,79756,5397,6766.9,0.9,87,102.9,81.4,-2.9,https://statistics.crimecanada.ca/new-brunswick/fredericton-area
+Grand Falls,New Brunswick,9426,363,3851.1,-13.3,48.1,56.4,45.2,-9.3,https://statistics.crimecanada.ca/new-brunswick/grand-falls-grand-sault
+Hampton RCMP,New Brunswick,4754,180,3786.3,-53.1,58.7,66.6,56,-51.1,https://statistics.crimecanada.ca/new-brunswick/hampton-area
+Kennebecasis Region police,New Brunswick,32868,294,894.5,-36.9,16.7,20,15.5,-32.9,https://statistics.crimecanada.ca/new-brunswick/police/kennebecasis-region-police
+Miramichi,New Brunswick,19402,1098,5659.2,2,88.9,105.8,82.9,7.4,https://statistics.crimecanada.ca/new-brunswick/miramichi
+Oromocto RCMP,New Brunswick,6900,487,7058,-54.3,93.5,112.2,86.9,-57.8,https://statistics.crimecanada.ca/new-brunswick/oromocto
+Sackville RCMP,New Brunswick,6572,319,4853.9,-39.7,75.3,86.2,71.6,-39.7,https://statistics.crimecanada.ca/new-brunswick/sackville-area
+Saint John,New Brunswick,79371,5133,6467.1,6.7,98.5,153.3,77.4,29.4,https://statistics.crimecanada.ca/new-brunswick/saint-john-area
+St. Andrews RCMP,New Brunswick,3304,95,2875.3,-54.8,43,32.1,47.7,-55.7,https://statistics.crimecanada.ca/new-brunswick/saint-andrews-area
+Woodstock,New Brunswick,6260,562,8977.6,-21.9,148.3,162.2,144,-5.2,https://statistics.crimecanada.ca/new-brunswick/woodstock-area
+Corner Brook RNC,Newfoundland and Labrador,34710,1475,4249.5,-11.5,47.4,47,48,-11.4,https://statistics.crimecanada.ca/newfoundland-and-labrador/corner-brook
+Labrador RNC,Newfoundland and Labrador,10828,212,1957.9,16.5,33.5,41.1,30.7,19.9,https://statistics.crimecanada.ca/newfoundland-and-labrador/police/labrador-rnc
+St. John's RNC,Newfoundland and Labrador,234544,14454,6162.6,-8.2,79.2,104.3,69.9,-2.4,https://statistics.crimecanada.ca/newfoundland-and-labrador/st-johns-area
+Amherst,Nova Scotia,10072,1150,11417.8,-28.8,111.8,103.4,116.1,-31.6,https://statistics.crimecanada.ca/nova-scotia/amherst
+Antigonish RCMP,Nova Scotia,5175,685,13236.7,28.9,130.1,133.9,129.7,40.4,https://statistics.crimecanada.ca/nova-scotia/antigonish
+Bridgewater,Nova Scotia,9989,598,5986.6,-13.7,74.2,122.6,55.4,-0.5,https://statistics.crimecanada.ca/nova-scotia/bridgewater
+Cape Breton Region,Nova Scotia,108017,3817,3533.7,-5.4,44.2,58.6,38.9,2.6,https://statistics.crimecanada.ca/nova-scotia/cape-breton
+Halifax Metropolitan Area,Nova Scotia,517115,31589,6108.7,2.9,68.7,90.3,60.6,-6.6,https://statistics.crimecanada.ca/nova-scotia/halifax-area
+Kentville,Nova Scotia,7589,574,7563.6,-5.6,94,94.4,94.6,14.2,https://statistics.crimecanada.ca/nova-scotia/kentville
+Kings County RCMP,Nova Scotia,61304,3908,6374.8,12.1,79.7,87.6,77.2,11.3,https://statistics.crimecanada.ca/nova-scotia/police/kings-county-rcmp
+New Glasgow Region,Nova Scotia,12877,1490,11571,12,133,141.7,130.6,13.1,https://statistics.crimecanada.ca/nova-scotia/new-glasgow
+Pictou RCMP,Nova Scotia,3307,375,11339.6,13.1,147.6,217.6,120.9,28.5,https://statistics.crimecanada.ca/nova-scotia/pictou
+Stellarton,Nova Scotia,4251,384,9033.2,-20.2,108.3,85.7,118.3,-12.8,https://statistics.crimecanada.ca/nova-scotia/stellarton
+Truro,Nova Scotia,14652,1445,9862.1,-9.4,98.5,104.6,96.9,2.8,https://statistics.crimecanada.ca/nova-scotia/truro
+West Hants RCMP,Nova Scotia,20318,1318,6486.9,-3.7,79,90.6,75.1,-11.7,https://statistics.crimecanada.ca/nova-scotia/west-hants
+Westville,Nova Scotia,3731,286,7665.5,25.3,101.5,72.2,114.1,50.2,https://statistics.crimecanada.ca/nova-scotia/westville
+Yarmouth RCMP,Nova Scotia,7129,889,12470.2,-7.8,135.1,190.9,114,-19.9,https://statistics.crimecanada.ca/nova-scotia/yarmouth-area
+Akwesasne Mohawk police,Ontario,4509,98,2173.4,-15.9,40,52.1,35.5,-37.1,https://statistics.crimecanada.ca/ontario/police/akwesasne-mohawk-police
+Anishinabek police,Ontario,11024,1336,12119,17.8,182,301.2,135.9,16,https://statistics.crimecanada.ca/ontario/police/anishinabek-police
+Aylmer,Ontario,8371,297,3548,-8.1,47.3,68.9,39.1,-7.9,https://statistics.crimecanada.ca/ontario/aylmer
+Bancroft (Bancroft) OPP,Ontario,4331,416,9605.2,-0.3,104.7,122.9,98.3,-10.5,https://statistics.crimecanada.ca/ontario/bancroft
+Barrie,Ontario,174469,8497,4870.2,-5.2,59.2,71.1,54.9,-2,https://statistics.crimecanada.ca/ontario/barrie-area
+Belleville,Ontario,62914,3845,6111.5,-1.8,74.8,94.8,67.4,-1.2,https://statistics.crimecanada.ca/ontario/belleville
+Bracebridge (Bracebridge) OPP,Ontario,18676,606,3244.8,-21.2,53.2,101.5,34.4,9,https://statistics.crimecanada.ca/ontario/bracebridge
+Bracebridge (Gravenhurst) OPP,Ontario,14576,577,3958.6,-1.2,56.5,76.8,48.9,-8.5,https://statistics.crimecanada.ca/ontario/gravenhurst
+Brant County OPP,Ontario,45565,975,2139.8,-5.6,32.2,26.4,34.8,-8.2,https://statistics.crimecanada.ca/ontario/brant
+Brantford,Ontario,123520,8108,6564.1,14.1,84,119,70.7,13.2,https://statistics.crimecanada.ca/ontario/brantford-area
+Brockville,Ontario,23720,2321,9785,-0.2,94.6,106.5,90.7,-8,https://statistics.crimecanada.ca/ontario/brockville
+Caledon OPP,Ontario,90199,2333,2586.5,2.2,38.9,53.4,33.5,4.4,https://statistics.crimecanada.ca/ontario/caledon
+Central Hastings (Stirling-Rawdon) OPP,Ontario,5489,113,2058.7,0,29.9,31.9,29.3,-11.3,https://statistics.crimecanada.ca/ontario/stirling-rawdon
+Chatham-Kent,Ontario,112717,6514,5779.1,0.4,65.7,73.5,63.1,-11.9,https://statistics.crimecanada.ca/ontario/chatham-kent
+Cobourg,Ontario,22529,1744,7741.1,20.1,84.7,119.2,71.6,50.6,https://statistics.crimecanada.ca/ontario/cobourg
+Collingwood (The Blue Mountains) OPP,Ontario,11162,305,2732.5,3,29.2,31.6,28.5,-15.3,https://statistics.crimecanada.ca/ontario/the-blue-mountains
+Collingwood OPP,Ontario,28366,1328,4681.7,-7.6,53.6,71.2,47.1,-8.3,https://statistics.crimecanada.ca/ontario/collingwood
+Cornwall,Ontario,54346,5446,10021,8.6,97.2,107.3,94,0.9,https://statistics.crimecanada.ca/ontario/cornwall
+Deep River,Ontario,4353,114,2618.9,-17.6,44.7,77,32.2,31.9,https://statistics.crimecanada.ca/ontario/deep-river
+Drummond-North Elmsley OPP,Ontario,8817,184,2086.9,-0.2,32.7,44.9,28.1,6.6,https://statistics.crimecanada.ca/ontario/drummondnorth-elmsley
+Dryden (Ignace) OPP,Ontario,1210,107,8843,-27.2,101.3,194.1,65.1,-30.5,https://statistics.crimecanada.ca/ontario/ignace
+Dryden (Machin) OPP,Ontario,1060,45,4245.3,-28.9,58.2,103.6,40.5,-19.5,https://statistics.crimecanada.ca/ontario/machin
+Dryden OPP,Ontario,7808,651,8337.6,-25.4,58.2,103.6,40.5,-19.5,https://statistics.crimecanada.ca/ontario/dryden
+Dufferin (Amaranth) OPP,Ontario,4808,91,1892.7,-4.6,26.8,16.9,30.9,-7.4,https://statistics.crimecanada.ca/ontario/amaranth
+Dufferin (East Garafraxa) OPP,Ontario,2976,60,2016.1,9.5,25.7,21.1,27.7,-6.2,https://statistics.crimecanada.ca/ontario/east-garafraxa
+Dufferin (Melancthon) OPP,Ontario,3581,97,2708.7,37.1,82.6,172.8,47.3,6.4,https://statistics.crimecanada.ca/ontario/melancthon
+Dufferin (Mono) OPP,Ontario,10036,170,1693.9,4.6,26,32.5,23.7,-50,https://statistics.crimecanada.ca/ontario/mono
+Dufferin (Mulmur) OPP,Ontario,3813,61,1599.8,-26.9,21.8,3.3,29.3,-15,https://statistics.crimecanada.ca/ontario/mulmur
+Dufferin (Orangeville) OPP,Ontario,33070,1299,3928,4.7,43,55.4,38.5,-2.5,https://statistics.crimecanada.ca/ontario/orangeville
+Dufferin (Shelburne) OPP,Ontario,10767,276,2563.4,-15.2,30.2,49.3,22.8,-9.5,https://statistics.crimecanada.ca/ontario/shelburne
+Dufferin (Town of Grand Valley) OPP,Ontario,4759,76,1597,-4.8,22.7,20.6,23.8,-17.7,https://statistics.crimecanada.ca/ontario/grand-valley
+Durham Region (Oshawa/Whitby/Ajax) police,Ontario,810063,27837,3436.4,-5.9,43.2,59.2,37.1,-8.5,https://statistics.crimecanada.ca/ontario/police/durham-region-police
+East Algoma (Blind River) OPP,Ontario,3692,173,4685.8,6.5,67.2,72.5,65.6,-12.7,https://statistics.crimecanada.ca/ontario/blind-river
+East Algoma (Elliot Lake) OPP,Ontario,12317,803,6519.4,-7.8,72.5,109.3,58.4,-13.2,https://statistics.crimecanada.ca/ontario/elliot-lake
+East Algoma (Thessalon) OPP,Ontario,1363,63,4622.2,-0.3,51.6,84.6,38.9,-11.7,https://statistics.crimecanada.ca/ontario/thessalon
+Elgin County OPP,Ontario,48885,1037,2121.3,2.6,29.4,42.3,24.5,-16.8,https://statistics.crimecanada.ca/ontario/police/elgin-county-opp
+Essex County (Essex) OPP,Ontario,23872,464,1943.7,-16.3,22.8,23.7,22.6,-60.2,https://statistics.crimecanada.ca/ontario/essex
+Essex County (Kingsville) OPP,Ontario,25301,489,1932.7,-13.7,27.3,22.6,29.4,-15.5,https://statistics.crimecanada.ca/ontario/kingsville
+Essex County (Lakeshore) OPP,Ontario,45954,787,1712.6,-5.2,24.4,23,25.2,-8.9,https://statistics.crimecanada.ca/ontario/lakeshore
+Essex County (Leamington) OPP,Ontario,34653,1330,3838.1,-14.8,54.8,86.6,42.5,-10,https://statistics.crimecanada.ca/ontario/leamington
+Essex County (Tecumseh) OPP,Ontario,25554,584,2285.4,-1.7,30,32.5,29.2,0.1,https://statistics.crimecanada.ca/ontario/tecumseh
+Exeter (South Huron) OPP,Ontario,10781,382,3543.3,3.6,50.3,55.8,48.5,-4.3,https://statistics.crimecanada.ca/ontario/south-huron
+Frontenac (South Frontenac) OPP,Ontario,21598,397,1838.1,-5.5,29.2,44.4,23.3,11.5,https://statistics.crimecanada.ca/ontario/south-frontenac
+Gananoque,Ontario,5568,214,3843.4,1.4,46.9,65.8,39.8,-4.5,https://statistics.crimecanada.ca/ontario/gananoque
+Greater Sudbury,Ontario,188504,9061,4806.8,4,65.7,108.7,49,-2.2,https://statistics.crimecanada.ca/ontario/greater-sudbury-city
+Grenville County (Augusta) OPP,Ontario,7767,185,2381.9,9.9,29.1,30.2,28.9,-14.3,https://statistics.crimecanada.ca/ontario/augusta
+Grenville County (Merrickville-Wolford) OPP,Ontario,3411,65,1905.6,-9.2,29.5,18.2,34.2,2,https://statistics.crimecanada.ca/ontario/merrickville-wolford
+Grenville County (North Grenville) OPP,Ontario,19733,544,2756.8,2.6,36.5,56.7,28.7,-12.5,https://statistics.crimecanada.ca/ontario/north-grenville
+Grenville County (Prescott) OPP,Ontario,4342,377,8682.6,0.4,120,190.9,92.7,16.8,https://statistics.crimecanada.ca/ontario/prescott
+Grey Bruce (Chatsworth) OPP,Ontario,7770,145,1866.2,-15.2,29.8,33,28.8,-16.6,https://statistics.crimecanada.ca/ontario/chatsworth
+Grey Bruce (Georgian Bluffs) OPP,Ontario,12061,213,1766,-17.2,26.2,30.1,24.9,-15.8,https://statistics.crimecanada.ca/ontario/georgian-bluffs
+Grey Bruce (Grey Highlands) OPP,Ontario,12148,320,2634.2,-1.2,42.2,54.7,37.6,1.7,https://statistics.crimecanada.ca/ontario/grey-highlands
+Grey Bruce (Meaford) OPP,Ontario,12652,352,2782.2,-15.2,36.7,44.9,33.7,-19.2,https://statistics.crimecanada.ca/ontario/meaford
+Grey Bruce (Northern Bruce Peninsula) OPP,Ontario,5018,107,2132.3,6.8,32.5,67.1,18.9,11,https://statistics.crimecanada.ca/ontario/northern-bruce-peninsula
+Grey Bruce (South Bruce Peninsula) OPP,Ontario,9734,311,3195,-13.8,41.8,60.4,34.7,-19.9,https://statistics.crimecanada.ca/ontario/south-bruce-peninsula
+Grey Bruce (Southgate) OPP,Ontario,11599,328,2827.8,1.9,39.5,43.3,38.3,-0.5,https://statistics.crimecanada.ca/ontario/southgate
+Guelph,Ontario,160758,6893,4287.8,2.8,57.8,75,51.5,2,https://statistics.crimecanada.ca/ontario/guelph-area
+Haldimand County OPP,Ontario,56059,1597,2848.8,3.3,35.6,38.6,34.7,-4.5,https://statistics.crimecanada.ca/ontario/haldimand-county
+Halton Region (Oakville/Burlington) police,Ontario,666451,15461,2319.9,-4.2,30.6,26.3,32.6,-1.9,https://statistics.crimecanada.ca/ontario/police/halton-region-police
+Hamilton,Ontario,640458,29504,4606.7,-4.6,62.2,82.6,54.6,-6.7,https://statistics.crimecanada.ca/ontario/hamilton-area-1
+Hanover,Ontario,8723,487,5582.9,-29.3,69.6,64.8,72.1,-36.2,https://statistics.crimecanada.ca/ontario/hanover
+Hawkesbury (Alfred and Plantagenet) OPP,Ontario,10896,319,2927.7,-5.4,45.6,69.1,36.6,-14.9,https://statistics.crimecanada.ca/ontario/alfred-and-plantagenet
+Hawkesbury (Champlain) OPP,Ontario,9321,249,2671.4,-12.6,35.7,48.7,30.8,-26.6,https://statistics.crimecanada.ca/ontario/champlain
+Hawkesbury OPP,Ontario,11451,699,6104.3,-22.1,45.6,69.1,36.6,-14.9,https://statistics.crimecanada.ca/ontario/hawkesbury
+Huntsville (Huntsville) OPP,Ontario,23948,766,3198.6,-14.1,40.4,48.7,37.4,-31.5,https://statistics.crimecanada.ca/ontario/huntsville
+Huron (Central Huron) OPP,Ontario,8318,359,4315.9,-12.2,56,48.7,59.4,-32.7,https://statistics.crimecanada.ca/ontario/central-huron
+Huron (Huron East) OPP,Ontario,10402,304,2922.5,-9.8,47.3,77.1,35.8,1.9,https://statistics.crimecanada.ca/ontario/huron-east
+Huron (Huron Goderich) OPP,Ontario,8412,414,4921.5,-14.7,60.8,91.9,48.9,-18.7,https://statistics.crimecanada.ca/ontario/police/huron-opp
+Huron (North Huron) OPP,Ontario,5411,174,3215.7,-22.7,41.6,40.1,42.6,-30.9,https://statistics.crimecanada.ca/ontario/north-huron
+Huronia West (Clearview) OPP,Ontario,16571,369,2226.8,0.6,30.8,41.3,26.8,-0.5,https://statistics.crimecanada.ca/ontario/clearview
+Huronia West (Springwater) OPP,Ontario,24144,349,1445.5,1,23.3,27.1,22,4.9,https://statistics.crimecanada.ca/ontario/springwater
+Huronia West (Wasaga Beach) OPP,Ontario,28736,1052,3660.9,-14.5,39.2,45.8,36.9,-27.4,https://statistics.crimecanada.ca/ontario/wasaga-beach
+James Bay (Cochrane) OPP,Ontario,5948,655,11012.1,0.5,145.6,187.7,130,7.4,https://statistics.crimecanada.ca/ontario/cochrane
+James Bay (Hearst) OPP,Ontario,5032,233,4630.4,-13.1,76.5,106.9,65,2.2,https://statistics.crimecanada.ca/ontario/hearst
+James Bay (Kapuskasing) OPP,Ontario,8825,668,7569.4,-11.4,97.6,163.2,72.2,-18.7,https://statistics.crimecanada.ca/ontario/kapuskasing
+James Bay (Smooth Rock Falls) OPP,Ontario,1259,54,4289.1,-9.3,61.5,145.1,28.6,-12.8,https://statistics.crimecanada.ca/ontario/smooth-rock-falls
+Kawartha Lakes,Ontario,29876,2627,8793,-11,84.9,100.6,79.4,-12.2,https://statistics.crimecanada.ca/ontario/kawartha-lakes
+Kenora OPP,Ontario,19695,2049,10403.7,-5.5,122.3,222.4,83.3,-2.1,https://statistics.crimecanada.ca/ontario/kenora
+Kingston,Ontario,149527,8609,5757.5,1.5,69.3,69.8,69.7,1.1,https://statistics.crimecanada.ca/ontario/kingston-area
+Kirkland Lake OPP,Ontario,8158,968,11865.7,-8.5,143.1,201,121.2,-13.9,https://statistics.crimecanada.ca/ontario/kirkland-lake
+LaSalle,Ontario,36453,723,1983.4,1.1,22.2,21.8,22.6,4.1,https://statistics.crimecanada.ca/ontario/lasalle
+Lac Seul police,Ontario,1076,430,39962.8,3.1,646.6,1355,368.9,12.7,https://statistics.crimecanada.ca/ontario/police/lac-seul-police
+Lambton (Point Edward) OPP,Ontario,1989,61,3066.9,-27.5,123.6,305.2,52.1,136.1,https://statistics.crimecanada.ca/ontario/point-edward
+Lambton (St. Clair/Lambton Shores) OPP,Ontario,57281,1101,1922.1,-13.4,33.2,51.6,26.1,3.1,https://statistics.crimecanada.ca/ontario/police/lambton-opp
+Lanark County (Beckwith) OPP,Ontario,10073,144,1429.6,6.6,21.6,27.8,19.3,-0.2,https://statistics.crimecanada.ca/ontario/beckwith
+Lanark County (Carleton Place) OPP,Ontario,14837,715,4819,0,54.7,88.9,41.5,-2.3,https://statistics.crimecanada.ca/ontario/carleton-place
+Lanark County (Lanark Highlands) OPP,Ontario,6370,158,2480.4,1.6,33.8,44,30,2.6,https://statistics.crimecanada.ca/ontario/lanark-highlands
+Lanark County (Mississippi Mills) OPP,Ontario,16073,292,1816.7,-10.7,24.1,32.2,21,-20.5,https://statistics.crimecanada.ca/ontario/mississippi-mills
+Lanark County (Montague) OPP,Ontario,4414,91,2061.6,0.8,31.4,44.2,26.5,-0.1,https://statistics.crimecanada.ca/ontario/montague
+Lanark County (Perth) OPP,Ontario,6972,375,5378.7,1.6,64.3,107.6,47.5,-28.6,https://statistics.crimecanada.ca/ontario/perth
+Lanark County (Tay Valley Township) OPP,Ontario,6171,179,2900.7,8.6,41.4,64.7,32.5,8.8,https://statistics.crimecanada.ca/ontario/tay-valley
+Leeds County (Rideau Lakes) OPP,Ontario,12148,302,2486,-2.8,53.2,109.3,31.3,35.7,https://statistics.crimecanada.ca/ontario/rideau-lakes
+Lennox and Addington County (Greater Napanee) OPP,Ontario,18016,995,5522.9,-10.3,67.4,81.1,62.4,-17.8,https://statistics.crimecanada.ca/ontario/greater-napanee
+Lennox and Addington County (Stone Mills) OPP,Ontario,8523,178,2088.5,-11.8,27.7,40.3,22.9,-4.7,https://statistics.crimecanada.ca/ontario/stone-mills
+Lennox and Addington County East (Loyalist) OPP,Ontario,19761,546,2763,13.7,37.5,52.8,31.7,7.5,https://statistics.crimecanada.ca/ontario/loyalist
+Lennox and Addington County North (Addington Highlands) OPP,Ontario,2827,150,5306,-12.6,83.3,124.9,67.4,-7.9,https://statistics.crimecanada.ca/ontario/addington-highlands
+Little Current (Espanola) OPP,Ontario,5504,319,5795.8,-3.6,87.1,103.8,81.2,16.9,https://statistics.crimecanada.ca/ontario/espanola
+London,Ontario,494782,27782,5615,8,73,88.8,67.3,10.9,https://statistics.crimecanada.ca/ontario/london-area
+Marathon OPP,Ontario,3422,247,7218,25,96.3,176.3,65.2,35.3,https://statistics.crimecanada.ca/ontario/marathon
+Middlesex (Thames Centre) OPP,Ontario,15475,287,1854.6,4,27.3,19,30.8,-2.2,https://statistics.crimecanada.ca/ontario/thames-centre
+Middlesex OPP,Ontario,41848,682,1629.7,-2.1,27.3,19,30.8,-2.2,https://statistics.crimecanada.ca/ontario/police/middlesex-opp
+Niagara Region police,Ontario,551121,22812,4139.2,-2.2,53.8,69.8,47.9,-8.7,https://statistics.crimecanada.ca/ontario/police/niagara-region-police
+Nipigon (Terrace Bay) OPP,Ontario,1553,41,2640.1,-34.7,31.2,56.3,21.4,-44.6,https://statistics.crimecanada.ca/ontario/terrace-bay
+Nishnawbe-Aski Nation police,Ontario,20988,4803,22884.5,-8.4,296.4,577.6,186.6,-8.5,https://statistics.crimecanada.ca/ontario/police/nishnawbe-aski-nation-police
+Norfolk County OPP,Ontario,75617,2477,3275.7,-9.6,47,63.6,40.7,1.9,https://statistics.crimecanada.ca/ontario/norfolk
+North Bay,Ontario,62062,4129,6653,3.8,87.9,129.7,72,7,https://statistics.crimecanada.ca/ontario/north-bay
+North Bay (Bonfield) OPP,Ontario,2597,34,1309.2,-33.5,19.6,44.4,9.9,-24.2,https://statistics.crimecanada.ca/ontario/bonfield
+North Bay (East Ferris) OPP,Ontario,5835,50,856.9,-33.8,12,9.7,13,-50.7,https://statistics.crimecanada.ca/ontario/east-ferris
+North Bay (Mattawa) OPP,Ontario,4145,204,4921.6,-17.1,71.2,122.6,51.2,-21.6,https://statistics.crimecanada.ca/ontario/mattawa
+North Bay (Powassan) OPP,Ontario,7678,77,1002.9,-5.2,14.3,30.2,8,-13.8,https://statistics.crimecanada.ca/ontario/powassan
+Northumberland (Alnwick/Haldimand) OPP,Ontario,8197,128,1561.6,-3,21.6,34,16.8,-6.2,https://statistics.crimecanada.ca/ontario/alnwickhaldimand
+Northumberland (Brighton) OPP,Ontario,12900,393,3046.5,-18.1,37.9,54.8,31.5,-20.1,https://statistics.crimecanada.ca/ontario/brighton
+Northumberland (Cramahe) OPP,Ontario,7216,169,2342,15.6,27.4,33.7,25.1,-25.5,https://statistics.crimecanada.ca/ontario/cramahe
+Northumberland (Hamilton) OPP,Ontario,11810,153,1295.5,-6,24.8,30.4,22.9,-10.1,https://statistics.crimecanada.ca/ontario/hamilton-area
+Northumberland (Port Hope) OPP,Ontario,4055,73,1800.3,-7.5,24.2,23.3,24.7,9.9,https://statistics.crimecanada.ca/ontario/port-hope
+Northumberland (Trent Hills) OPP,Ontario,15103,390,2582.3,-1,37.4,54.2,30.9,-0.2,https://statistics.crimecanada.ca/ontario/trent-hills
+Nottawasaga (New Tecumseth/Essa/Adjala Tosorontio) OPP,Ontario,82997,1746,2103.7,-8.4,30,47.6,23.2,-15.4,https://statistics.crimecanada.ca/ontario/police/nottawasaga-opp
+Orillia OPP,Ontario,37735,3252,8618,9.8,101.8,144.9,85.5,11.5,https://statistics.crimecanada.ca/ontario/orillia
+Ottawa,Ontario,1188104,52273,4399.7,-1.9,52.2,62.6,48.5,-6.7,https://statistics.crimecanada.ca/ontario/ottawa
+Owen Sound,Ontario,24075,2571,10679.1,-6.2,103.5,132.5,92.8,2.1,https://statistics.crimecanada.ca/ontario/owen-sound
+Oxford (Blandford-Blenheim) OPP,Ontario,8251,101,1224.1,-27.2,23.4,31.7,20.3,-12.7,https://statistics.crimecanada.ca/ontario/blandford-blenheim
+Oxford (East Zorra-Tavistock) OPP,Ontario,8710,125,1435.1,-8.9,23,28.5,20.9,-15.1,https://statistics.crimecanada.ca/ontario/east-zorra-tavistock
+Oxford (Ingersoll) OPP,Ontario,14911,511,3427,-9.9,39.8,49.3,36.3,-30.8,https://statistics.crimecanada.ca/ontario/ingersoll
+Oxford (Norwich) OPP,Ontario,12321,264,2142.7,8.6,30.2,29.1,30.9,-4.3,https://statistics.crimecanada.ca/ontario/norwich
+Oxford (South-West Oxford) OPP,Ontario,8375,130,1552.2,-25.2,26.7,27.8,26.5,-31.7,https://statistics.crimecanada.ca/ontario/south-west-oxford
+Oxford (Tillsonburg) OPP,Ontario,21450,821,3827.5,-19,44.9,53.1,42,-21.2,https://statistics.crimecanada.ca/ontario/tillsonburg
+Oxford (Zorra) OPP,Ontario,9755,189,1937.5,-2.2,26,22.5,27.6,-13.2,https://statistics.crimecanada.ca/ontario/zorra
+Peel Region (Mississauga/Brampton) police,Ontario,1542355,51746,3355,-1.5,59.4,76.9,52.9,4.2,https://statistics.crimecanada.ca/ontario/police/peel-region-police
+Perth County (North Perth) OPP,Ontario,18168,567,3120.9,-13.8,42.8,47.5,41.3,-22.7,https://statistics.crimecanada.ca/ontario/north-perth
+Perth County (West Perth) OPP,Ontario,10080,272,2698.4,-11.8,33.7,40.8,31.1,-33.1,https://statistics.crimecanada.ca/ontario/west-perth
+Perth OPP,Ontario,13423,153,1139.8,-40.4,18.4,20.6,17.7,-38.7,https://statistics.crimecanada.ca/ontario/perth
+Peterborough,Ontario,112225,7442,6631.3,0.6,68.2,76.9,65.3,-7.1,https://statistics.crimecanada.ca/ontario/peterborough-area
+Peterborough County (Asphodel-Norwood) OPP,Ontario,5308,109,2053.5,10.4,30.3,34.9,28.8,17.3,https://statistics.crimecanada.ca/ontario/asphodel-norwood
+Peterborough County (Douro/Dummer) OPP,Ontario,8379,94,1121.9,26.3,18,19,17.8,43.1,https://statistics.crimecanada.ca/ontario/douro-dummer
+Peterborough County (Havelock/Belmont/Methuen) OPP,Ontario,5663,114,2013.1,-23.2,29.7,43.3,24.5,-9.8,https://statistics.crimecanada.ca/ontario/havelock-belmont-methuen
+Peterborough County (Municipality of Trent Lakes) OPP,Ontario,7357,118,1603.9,52.1,20.6,19,21.5,-17.4,https://statistics.crimecanada.ca/ontario/trent-lakes
+Peterborough County (North Kawartha) OPP,Ontario,3355,62,1848,-10.3,31.1,55.9,21.5,-18.2,https://statistics.crimecanada.ca/ontario/north-kawartha
+Peterborough County (Otonabee-South Monaghan) OPP,Ontario,8084,115,1422.6,-7.8,26.3,29.1,25.4,-1.3,https://statistics.crimecanada.ca/ontario/otonabee-south-monaghan
+Peterborough County (Selwyn) OPP,Ontario,17747,232,1307.3,-9.6,20.4,29.5,17,-7.7,https://statistics.crimecanada.ca/ontario/selwyn
+Port Hope,Ontario,14394,439,3049.9,-12,31.4,34.6,30.4,-13.9,https://statistics.crimecanada.ca/ontario/port-hope
+Prince Edward OPP,Ontario,27544,705,2559.5,-3.9,32.9,52.8,25.2,-6.9,https://statistics.crimecanada.ca/ontario/prince-edward-county
+Quinte West OPP,Ontario,48869,1849,3783.6,-1.5,49.9,67.5,43.3,-6.7,https://statistics.crimecanada.ca/ontario/quinte-west
+Rainy River District (Atikokan) OPP,Ontario,2796,137,4899.9,-17.7,63.8,78.4,58.5,-9.6,https://statistics.crimecanada.ca/ontario/atikokan
+Rainy River District (Fort Frances) OPP,Ontario,7607,779,10240.6,-1.2,139.1,244.3,98.2,-6.7,https://statistics.crimecanada.ca/ontario/fort-frances
+Rama police,Ontario,1149,210,18276.8,6.4,190.3,258.7,164.6,-12.1,https://statistics.crimecanada.ca/ontario/police/rama-police
+Red Lake OPP,Ontario,4285,419,9778.3,0.6,150.9,354,70.9,45.7,https://statistics.crimecanada.ca/ontario/red-lake
+Renfrew (Admaston/Bromley) OPP,Ontario,2564,67,2613.1,20.7,41.6,66.5,32,49.7,https://statistics.crimecanada.ca/ontario/admastonbromley
+Renfrew OPP,Ontario,8721,524,6008.5,-13.4,41.6,66.5,32,49.7,https://statistics.crimecanada.ca/ontario/renfrew
+Russell County (Casselman) OPP,Ontario,4535,153,3373.8,-13,48.9,58.7,45.5,-7.8,https://statistics.crimecanada.ca/ontario/casselman
+Russell County (Russell) OPP,Ontario,29704,530,1784.3,12.3,32.9,65,20.3,48.4,https://statistics.crimecanada.ca/ontario/russell
+Russell County/Hawkesbury (The Nation) OPP,Ontario,9073,341,3758.4,-15.1,50.1,62.3,45.7,-15.1,https://statistics.crimecanada.ca/ontario/the-nation-la-nation
+Sarnia,Ontario,81259,4424,5444.3,-29.6,62.3,83.9,54.1,-28.9,https://statistics.crimecanada.ca/ontario/sarnia
+Saugeen Shores,Ontario,18167,857,4717.3,2,45.8,59.8,40.7,-5,https://statistics.crimecanada.ca/ontario/saugeen-shores
+Sault Ste. Marie,Ontario,82295,6600,8019.9,-1.1,107.3,130.8,98.8,3.9,https://statistics.crimecanada.ca/ontario/sault-ste-marie
+Sault Ste. Marie (Laird) OPP,Ontario,1221,24,1965.6,22.7,33.2,60.7,22.5,-32.8,https://statistics.crimecanada.ca/ontario/laird
+Sault Ste. Marie (Macdonald/Meredith) OPP,Ontario,1771,25,1411.6,-41.8,26.3,51.7,16.4,-38.3,https://statistics.crimecanada.ca/ontario/police/sault-ste-marie-opp
+Sioux Lookout (Sioux Lookout) OPP,Ontario,6122,1181,19291.1,-4.6,250.9,528.5,142.1,-8.4,https://statistics.crimecanada.ca/ontario/sioux-lookout
+Six Nations police,Ontario,8460,470,5555.6,-13.4,113.3,180.9,87.3,-14.1,https://statistics.crimecanada.ca/ontario/police/six-nations-police
+Smiths Falls,Ontario,11093,915,8248.4,-13.6,92.7,135.6,76.3,-10.5,https://statistics.crimecanada.ca/ontario/smiths-falls
+South Bruce (Brockton) OPP,Ontario,10811,363,3357.7,1.5,41.7,50,38.8,-17.7,https://statistics.crimecanada.ca/ontario/brockton
+South Bruce (Kincardine) OPP,Ontario,13169,306,2323.6,-27.1,28.2,35.6,25.5,-35.5,https://statistics.crimecanada.ca/ontario/kincardine
+South Simcoe police,Ontario,102033,2509,2459,-1.1,31.6,36.7,29.8,-7,https://statistics.crimecanada.ca/ontario/police/south-simcoe-police
+Southern Georgian Bay (Midland) OPP,Ontario,19305,1277,6614.9,-11.8,73.9,96.4,65.6,-15.2,https://statistics.crimecanada.ca/ontario/midland
+Southern Georgian Bay (Penetanguishene) OPP,Ontario,11141,445,3994.3,-16.2,53.6,81.8,42.8,-10.2,https://statistics.crimecanada.ca/ontario/penetanguishene
+Southern Georgian Bay (Tay) OPP,Ontario,11968,331,2765.7,12.5,38.5,60.2,30.1,16,https://statistics.crimecanada.ca/ontario/tay
+Southern Georgian Bay (Tiny) OPP,Ontario,14195,206,1451.2,-26.8,18.4,18,18.8,-43.3,https://statistics.crimecanada.ca/ontario/tiny
+St. Thomas,Ontario,49388,2568,5199.6,3.7,61.6,66.6,60.1,-6.1,https://statistics.crimecanada.ca/ontario/st-thomas
+Stormont/Dundas/Glengarry OPP,Ontario,72324,1801,2490.2,-7.7,34.4,42.1,31.6,-7.5,https://statistics.crimecanada.ca/ontario/police/stormont-dundas-glengarry-opp
+Stratford,Ontario,48355,2306,4768.9,-3.7,54.2,53.6,54.9,-20.1,https://statistics.crimecanada.ca/ontario/stratford
+Strathroy-Caradoc,Ontario,26497,592,2234.2,-23.2,37.3,53.6,31.2,-6.6,https://statistics.crimecanada.ca/ontario/strathroy-caradoc
+Sudbury (West Nipissing) OPP,Ontario,16682,763,4573.8,-15.2,58.1,82.1,48.9,-24.2,https://statistics.crimecanada.ca/ontario/west-nipissing-nipissing-ouest
+Superior East (Wawa) OPP,Ontario,2943,219,7441.4,-5.3,91.1,160.7,64.1,-14.3,https://statistics.crimecanada.ca/ontario/wawa
+Temiskaming (Temiskaming Shores) OPP,Ontario,10144,609,6003.6,-14.4,67.6,83.1,62,-16.3,https://statistics.crimecanada.ca/ontario/temiskaming-shores
+Temiskaming OPP,Ontario,11538,504,4368.2,2.7,68.5,92.2,59.6,-8.8,https://statistics.crimecanada.ca/ontario/police/temiskaming-opp
+Thunder Bay,Ontario,124195,10968,8831.3,18.2,119.2,201.8,87.2,2,https://statistics.crimecanada.ca/ontario/thunder-bay-area
+Thunder Bay (Shuniah) OPP,Ontario,3458,26,751.9,-33.5,52.2,152.8,12.4,201,https://statistics.crimecanada.ca/ontario/shuniah
+Thunder Bay (Thunder Bay South) OPP,Ontario,4311,56,1299,53.9,19.2,38.7,11.6,65.3,https://statistics.crimecanada.ca/ontario/police/thunder-bay-opp
+Timmins,Ontario,45569,4724,10366.7,-2.8,126.1,191,101.3,8.9,https://statistics.crimecanada.ca/ontario/timmins
+Toronto,Ontario,3271795,157658,4818.7,-7.3,60,81.1,52,-12.6,https://statistics.crimecanada.ca/ontario/toronto-area
+Treaty Three Communities police,Ontario,6313,1576,24964.4,3.5,372.1,919.7,156.4,4.3,https://statistics.crimecanada.ca/ontario/police/treaty-three-communities-police
+United Chiefs and Councils of Manitoulin (UCCM) Anishnaabe police,Ontario,2216,579,26128.2,15.4,421.9,486.8,399.5,18.1,https://statistics.crimecanada.ca/ontario/police/united-chiefs-and-councils-of-manitoulin-anishnaabe-police
+Upper Ottawa Valley (Bonnechere Valley) OPP,Ontario,4326,102,2357.8,-35.4,27.1,38.5,22.8,-44.4,https://statistics.crimecanada.ca/ontario/bonnechere-valley
+Upper Ottawa Valley (Laurentian Hills) OPP,Ontario,2455,77,3136.5,6.6,38.6,56.8,31.6,-15.2,https://statistics.crimecanada.ca/ontario/laurentian-hills
+Upper Ottawa Valley (Laurentian Valley) OPP,Ontario,10236,328,3204.4,-0.5,37.4,40.1,36.6,2.3,https://statistics.crimecanada.ca/ontario/laurentian-valley
+Upper Ottawa Valley (Pembroke) OPP,Ontario,15479,1277,8249.9,-10.9,113.2,159.7,95.5,-2.2,https://statistics.crimecanada.ca/ontario/pembroke
+Upper Ottawa Valley (Petawawa) OPP,Ontario,17253,416,2411.2,-2.6,26.4,39.3,21.5,-15.1,https://statistics.crimecanada.ca/ontario/petawawa
+Waterloo Region police,Ontario,711450,36163,5083,-5.1,66.8,85.1,60.1,-8.6,https://statistics.crimecanada.ca/ontario/police/waterloo-region-police
+Wellington County OPP,Ontario,106889,2222,2078.8,-0.4,28.2,29.3,28,-2.3,https://statistics.crimecanada.ca/ontario/police/wellington-county-opp
+West Grey,Ontario,14355,467,3253.2,-13.5,54.1,87.2,41.3,3.5,https://statistics.crimecanada.ca/ontario/west-grey
+West Parry Sound (Parry Sound) OPP,Ontario,7584,562,7410.3,0.6,100.3,147.3,82.4,11.9,https://statistics.crimecanada.ca/ontario/parry-sound
+Wikwemikong police,Ontario,2880,946,32847.2,6,547.3,612.3,525.9,-13.6,https://statistics.crimecanada.ca/ontario/police/wikwemikong-police
+Windsor,Ontario,297124,16171,5442.5,-9.8,71.5,93.5,63.3,-10.4,https://statistics.crimecanada.ca/ontario/windsor-area
+Woodstock,Ontario,55572,2898,5214.9,-3.2,62.2,53.4,66.2,-10.6,https://statistics.crimecanada.ca/ontario/woodstock
+York Region police,Ontario,1298935,43426,3343.2,-3.3,50.3,63.2,45.6,-6.1,https://statistics.crimecanada.ca/ontario/police/york-region-police
+Charlottetown,Prince Edward Island,48118,3379,7022.3,-11.2,80.1,76.4,82.3,-6.7,https://statistics.crimecanada.ca/prince-edward-island/charlottetown
+Cornwall RCMP,Prince Edward Island,7920,341,4305.6,-8.8,49.5,64.4,44,2.6,https://statistics.crimecanada.ca/prince-edward-island/cornwall
+Kensington,Prince Edward Island,2208,95,4302.5,2.6,70,62.6,73.5,-7.3,https://statistics.crimecanada.ca/prince-edward-island/kensington
+Stratford RCMP,Prince Edward Island,13152,621,4721.7,16.9,41.7,45,40.7,-35,https://statistics.crimecanada.ca/prince-edward-island/stratford
+Summerside,Prince Edward Island,19006,1707,8981.4,-12.4,110.3,100.6,115.1,-13.7,https://statistics.crimecanada.ca/prince-edward-island/summerside
+Blainville,Quebec,61738,1296,2099.2,-4.8,31.9,38.6,29.4,-13.3,https://statistics.crimecanada.ca/quebec/blainville
+Bromont,Quebec,12413,274,2207.4,0.5,35.6,37.8,35,-8.6,https://statistics.crimecanada.ca/quebec/bromont
+Châteauguay,Quebec,74499,2340,3141,-0.8,47.7,82.6,34.2,-2.2,https://statistics.crimecanada.ca/quebec/chateauguay
+Collines-de-l'Outaouais Region police,Quebec,58700,1009,1718.9,0,26.5,44.3,19.6,-12.7,https://statistics.crimecanada.ca/quebec/police/collines-de-l-outaouais-region-police
+Eeyou Eenou Cree Region police,Quebec,19426,1775,9137.2,-1,145.4,275.6,94.6,11.5,https://statistics.crimecanada.ca/quebec/police/eeyou-eenou-cree-region-police
+Gatineau,Quebec,306101,12488,4079.7,-2.1,67.1,102.8,53.4,-0.6,https://statistics.crimecanada.ca/quebec/gatineau
+Granby,Quebec,72181,2770,3837.6,-4.3,62.2,92.8,50.5,-6.6,https://statistics.crimecanada.ca/quebec/granby
+Kahnawake First Nations,Quebec,11142,422,3787.5,23.6,61.1,105.4,43.9,30.1,https://statistics.crimecanada.ca/quebec/kahnawake
+Kitigan Zibi Anishinabeg police,Quebec,1261,104,8247.4,-0.7,190.2,386.3,113.4,1.5,https://statistics.crimecanada.ca/quebec/police/kitigan-zibi-anishinabeg-police
+L'Assomption,Quebec,28814,566,1964.3,-0.9,37.9,61.8,28.7,3.6,https://statistics.crimecanada.ca/quebec/lassomption
+Lac Simon,Quebec,1403,767,54668.6,4,712.4,1736.3,309.2,-22.3,https://statistics.crimecanada.ca/quebec/lac-simon-area
+Lac des Deux-Montagnes police,Quebec,54284,880,1621.1,-7.7,31.3,66,17.7,-1.3,https://statistics.crimecanada.ca/quebec/police/lac-des-deux-montagnes-police
+Laval,Quebec,461505,14788,3204.3,-7,52.9,78.9,43,-9,https://statistics.crimecanada.ca/quebec/laval
+Listuguj,Quebec,1646,389,23633.1,-18.1,256,368.5,213.2,-7.7,https://statistics.crimecanada.ca/quebec/listuguj
+Longueuil,Quebec,458182,12726,2777.5,-8.8,52.8,74.7,44.4,-1,https://statistics.crimecanada.ca/quebec/longueuil
+Lévis,Quebec,160883,3018,1875.9,-13.1,35,67.1,22.5,-4.8,https://statistics.crimecanada.ca/quebec/levis
+Magog,Quebec,41358,938,2268,-22.6,34.3,41.2,31.8,-21.5,https://statistics.crimecanada.ca/quebec/magog
+Manawan police,Quebec,2132,441,20684.8,55.3,397.6,958.4,176.8,18.4,https://statistics.crimecanada.ca/quebec/police/manawan-police
+Mascouche,Quebec,56896,1521,2673.3,-8.3,45.5,81.8,31.3,1.6,https://statistics.crimecanada.ca/quebec/mascouche
+Mashteuiatsh First Nations,Quebec,2074,287,13838,18.8,175,400.6,86.3,9.7,https://statistics.crimecanada.ca/quebec/mashteuiatsh
+Mercier,Quebec,16036,277,1727.4,-5.9,29.5,47.8,22.4,-15.1,https://statistics.crimecanada.ca/quebec/mercier
+Mirabel,Quebec,87549,1883,2150.8,-17.2,48.9,67.1,42.1,-2.9,https://statistics.crimecanada.ca/quebec/mirabel
+Montréal,Quebec,2172274,104343,4803.4,-2.7,78.4,114,64.8,-3.5,https://statistics.crimecanada.ca/quebec/montreal-area
+Nunavik Region police,Quebec,14632,11754,80330.8,37.5,956.3,2459.4,363.5,19.3,https://statistics.crimecanada.ca/quebec/police/nunavik-region-police
+Obedjiwan First Nations police,Quebec,2139,775,36231.9,54.3,570.8,1118.3,356.8,65,https://statistics.crimecanada.ca/quebec/police/obedjiwan-first-nations-police
+Pessamit,Quebec,2523,203,8046,-27.3,126.1,305.7,55.3,-21.1,https://statistics.crimecanada.ca/quebec/pessamit
+Québec,Quebec,631641,26143,4138.9,-1.1,63.5,89,53.8,0.8,https://statistics.crimecanada.ca/quebec/quebec-city
+Repentigny,Quebec,97982,1413,1442.1,-1.6,26.5,42.5,20.4,-3.3,https://statistics.crimecanada.ca/quebec/repentigny
+Richelieu Saint-Laurent police,Quebec,222512,4349,1954.5,-11,33.2,53.6,25.3,-14.8,https://statistics.crimecanada.ca/quebec/police/richelieu-saint-laurent-police
+Roussillon Region police,Quebec,122102,3155,2583.9,0.8,39.8,57.6,33,-9.8,https://statistics.crimecanada.ca/quebec/police/roussillon-region-police
+Saguenay,Quebec,153703,4719,3070.2,-12.9,49.8,89.6,34.3,-12.3,https://statistics.crimecanada.ca/quebec/saguenay-area
+Saint-Jean-sur-Richelieu,Quebec,100806,2753,2731,-10.5,51.5,88,37.4,-14.2,https://statistics.crimecanada.ca/quebec/saint-jean-sur-richelieu
+Sherbrooke,Quebec,184137,6129,3328.5,-1.8,53.8,86.1,41.4,-4.5,https://statistics.crimecanada.ca/quebec/sherbrooke-area
+St. Eustache,Quebec,47561,1686,3544.9,7.6,55.8,84.2,45,1.2,https://statistics.crimecanada.ca/quebec/saint-eustache
+St. Jérôme,Quebec,85159,3482,4088.8,-21.8,69.9,132.5,45.4,-11.6,https://statistics.crimecanada.ca/quebec/saint-jerome
+Terrebonne,Quebec,153442,3183,2074.4,-10,39,70,26.9,-16,https://statistics.crimecanada.ca/quebec/terrebonne
+Thérèse-de-Blainville police,Quebec,81001,2330,2876.5,-13,46.4,60.5,41.1,-10.7,https://statistics.crimecanada.ca/quebec/police/therese-de-blainville-police
+Trois-Rivières,Quebec,149934,5321,3548.9,-2.8,57.8,96.1,43,-9.1,https://statistics.crimecanada.ca/quebec/trois-rivieres-area
+Uashat Mak Mani-Utenam police,Quebec,3377,1028,30441.2,13.3,410.1,1021.5,169.2,9.8,https://statistics.crimecanada.ca/quebec/police/uashat-mak-mani-utenam-police
+Wemotaci police,Quebec,1296,228,17592.6,-4.2,285.2,599.7,161.9,-4.2,https://statistics.crimecanada.ca/quebec/police/wemotaci-police
+Wendake First Nations,Quebec,2234,117,5237.2,-0.3,75.3,137.5,51,5.9,https://statistics.crimecanada.ca/quebec/wendake
+Dalmeny,Saskatchewan,1900,49,2579,-23.4,29.7,24.4,32.1,-32.4,https://statistics.crimecanada.ca/saskatchewan/dalmeny
+Estevan,Saskatchewan,11391,1013,8893,-5.1,97.9,129.8,86,3.4,https://statistics.crimecanada.ca/saskatchewan/estevan
+File Hills First Nations police,Saskatchewan,2004,415,20708.6,4.5,495,1332.9,164.3,77.6,https://statistics.crimecanada.ca/saskatchewan/police/file-hills-first-nations-police
+Humboldt RCMP,Saskatchewan,6551,461,7037.1,6,76.1,78.8,75.7,11.3,https://statistics.crimecanada.ca/saskatchewan/humboldt
+Martensville RCMP,Saskatchewan,11808,473,4005.8,10.6,44,54.6,40.1,19.2,https://statistics.crimecanada.ca/saskatchewan/martensville
+Meadow Lake RCMP,Saskatchewan,5667,1937,34180.3,-1.3,321.6,397.9,293.8,-0.9,https://statistics.crimecanada.ca/saskatchewan/meadow-lake
+Melfort RCMP,Saskatchewan,6028,844,14001.3,6,127.8,91.5,143.4,-15.3,https://statistics.crimecanada.ca/saskatchewan/melfort
+Moose Jaw,Saskatchewan,36337,2944,8101.9,-14.4,92.3,109.2,86.3,-12.3,https://statistics.crimecanada.ca/saskatchewan/moose-jaw
+North Battleford RCMP,Saskatchewan,14882,7449,50053.8,-5.5,477.1,539.5,456.2,-6.6,https://statistics.crimecanada.ca/saskatchewan/north-battleford
+Prince Albert,Saskatchewan,40728,7324,17982.7,-6.8,285,507.2,198.6,6.5,https://statistics.crimecanada.ca/saskatchewan/prince-albert
+Regina,Saskatchewan,263417,18018,6840.1,-11.8,91.4,125.3,78.7,-12,https://statistics.crimecanada.ca/saskatchewan/regina-area
+Saskatoon,Saskatchewan,318069,26164,8225.9,-5.8,108.1,145.8,93.9,-7.5,https://statistics.crimecanada.ca/saskatchewan/saskatoon-area
+Swift Current RCMP,Saskatchewan,18154,1600,8813.5,-3.7,102.7,117.5,97.7,-5.2,https://statistics.crimecanada.ca/saskatchewan/swift-current
+Warman RCMP,Saskatchewan,14245,477,3348.5,29.9,40.7,55.7,35,28.5,https://statistics.crimecanada.ca/saskatchewan/warman
+Weyburn,Saskatchewan,11871,847,7135,5.3,70.8,64.5,74,4.1,https://statistics.crimecanada.ca/saskatchewan/weyburn
+Yorkton RCMP,Saskatchewan,17543,3353,19113,-2.7,172.5,191.6,166.4,1.4,https://statistics.crimecanada.ca/saskatchewan/yorkton

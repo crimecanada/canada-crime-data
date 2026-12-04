@@ -1,0 +1,2804 @@
+geography,geography_type,province,statcan_code,year,homicide_victims,homicide_rate_per_100k
+Canada,Canada,,,1961,233,1.28
+Canada,Canada,,,1962,265,1.43
+Canada,Canada,,,1963,250,1.32
+Canada,Canada,,,1964,253,1.31
+Canada,Canada,,,1965,277,1.41
+Canada,Canada,,,1966,250,1.25
+Canada,Canada,,,1967,338,1.66
+Canada,Canada,,,1968,376,1.82
+Canada,Canada,,,1969,391,1.86
+Canada,Canada,,,1970,467,2.19
+Canada,Canada,,,1971,473,2.15
+Canada,Canada,,,1972,521,2.34
+Canada,Canada,,,1973,548,2.44
+Canada,Canada,,,1974,597,2.62
+Canada,Canada,,,1975,701,3.03
+Canada,Canada,,,1976,667,2.84
+Canada,Canada,,,1977,712,3.00
+Canada,Canada,,,1978,662,2.76
+Canada,Canada,,,1979,632,2.61
+Canada,Canada,,,1980,591,2.41
+Canada,Canada,,,1981,647,2.61
+Canada,Canada,,,1982,667,2.66
+Canada,Canada,,,1983,684,2.70
+Canada,Canada,,,1984,667,2.60
+Canada,Canada,,,1985,704,2.72
+Canada,Canada,,,1986,567,2.17
+Canada,Canada,,,1987,644,2.43
+Canada,Canada,,,1988,576,2.15
+Canada,Canada,,,1989,654,2.40
+Canada,Canada,,,1990,657,2.37
+Canada,Canada,,,1991,754,2.69
+Canada,Canada,,,1992,734,2.59
+Canada,Canada,,,1993,626,2.18
+Canada,Canada,,,1994,597,2.06
+Canada,Canada,,,1995,587,2.00
+Canada,Canada,,,1996,635,2.14
+Canada,Canada,,,1997,587,1.96
+Canada,Canada,,,1998,559,1.85
+Canada,Canada,,,1999,540,1.78
+Canada,Canada,,,2000,546,1.78
+Canada,Canada,,,2001,554,1.79
+Canada,Canada,,,2002,582,1.86
+Canada,Canada,,,2003,551,1.74
+Canada,Canada,,,2004,625,1.96
+Canada,Canada,,,2005,664,2.06
+Canada,Canada,,,2006,609,1.87
+Canada,Canada,,,2007,597,1.82
+Canada,Canada,,,2008,614,1.85
+Canada,Canada,,,2009,611,1.82
+Canada,Canada,,,2010,558,1.64
+Canada,Canada,,,2011,609,1.77
+Canada,Canada,,,2012,548,1.58
+Canada,Canada,,,2013,511,1.46
+Canada,Canada,,,2014,525,1.48
+Canada,Canada,,,2015,613,1.72
+Canada,Canada,,,2016,620,1.72
+Canada,Canada,,,2017,670,1.83
+Canada,Canada,,,2018,666,1.80
+Canada,Canada,,,2019,693,1.84
+Canada,Canada,,,2020,767,2.02
+Canada,Canada,,,2021,802,2.10
+Canada,Canada,,,2022,888,2.28
+Canada,Canada,,,2023,798,1.99
+Canada,Canada,,,2024,797,1.93
+Canada,Canada,,,2025,672,1.61
+Alberta,Province/territory,Alberta,,1961,18,1.35
+Alberta,Province/territory,Alberta,,1962,18,1.31
+Alberta,Province/territory,Alberta,,1963,27,1.92
+Alberta,Province/territory,Alberta,,1964,25,1.75
+Alberta,Province/territory,Alberta,,1965,20,1.38
+Alberta,Province/territory,Alberta,,1966,27,1.85
+Alberta,Province/territory,Alberta,,1967,38,2.55
+Alberta,Province/territory,Alberta,,1968,26,1.71
+Alberta,Province/territory,Alberta,,1969,23,1.48
+Alberta,Province/territory,Alberta,,1970,42,2.63
+Alberta,Province/territory,Alberta,,1971,45,2.70
+Alberta,Province/territory,Alberta,,1972,38,2.24
+Alberta,Province/territory,Alberta,,1973,36,2.09
+Alberta,Province/territory,Alberta,,1974,44,2.51
+Alberta,Province/territory,Alberta,,1975,57,3.15
+Alberta,Province/territory,Alberta,,1976,67,3.58
+Alberta,Province/territory,Alberta,,1977,71,3.65
+Alberta,Province/territory,Alberta,,1978,84,4.15
+Alberta,Province/territory,Alberta,,1979,56,2.67
+Alberta,Province/territory,Alberta,,1980,55,2.51
+Alberta,Province/territory,Alberta,,1981,73,3.18
+Alberta,Province/territory,Alberta,,1982,69,2.91
+Alberta,Province/territory,Alberta,,1983,75,3.14
+Alberta,Province/territory,Alberta,,1984,53,2.22
+Alberta,Province/territory,Alberta,,1985,63,2.62
+Alberta,Province/territory,Alberta,,1986,64,2.63
+Alberta,Province/territory,Alberta,,1987,73,3.00
+Alberta,Province/territory,Alberta,,1988,66,2.69
+Alberta,Province/territory,Alberta,,1989,67,2.69
+Alberta,Province/territory,Alberta,,1990,74,2.91
+Alberta,Province/territory,Alberta,,1991,83,3.20
+Alberta,Province/territory,Alberta,,1992,92,3.49
+Alberta,Province/territory,Alberta,,1993,49,1.84
+Alberta,Province/territory,Alberta,,1994,66,2.44
+Alberta,Province/territory,Alberta,,1995,60,2.19
+Alberta,Province/territory,Alberta,,1996,51,1.84
+Alberta,Province/territory,Alberta,,1997,61,2.16
+Alberta,Province/territory,Alberta,,1998,64,2.21
+Alberta,Province/territory,Alberta,,1999,61,2.07
+Alberta,Province/territory,Alberta,,2000,59,1.96
+Alberta,Province/territory,Alberta,,2001,69,2.26
+Alberta,Province/territory,Alberta,,2002,70,2.24
+Alberta,Province/territory,Alberta,,2003,63,1.98
+Alberta,Province/territory,Alberta,,2004,86,2.65
+Alberta,Province/territory,Alberta,,2005,108,3.25
+Alberta,Province/territory,Alberta,,2006,95,2.78
+Alberta,Province/territory,Alberta,,2007,89,2.53
+Alberta,Province/territory,Alberta,,2008,111,3.09
+Alberta,Province/territory,Alberta,,2009,97,2.64
+Alberta,Province/territory,Alberta,,2010,78,2.09
+Alberta,Province/territory,Alberta,,2011,115,3.04
+Alberta,Province/territory,Alberta,,2012,87,2.25
+Alberta,Province/territory,Alberta,,2013,83,2.08
+Alberta,Province/territory,Alberta,,2014,107,2.62
+Alberta,Province/territory,Alberta,,2015,133,3.21
+Alberta,Province/territory,Alberta,,2016,116,2.76
+Alberta,Province/territory,Alberta,,2017,119,2.81
+Alberta,Province/territory,Alberta,,2018,83,1.93
+Alberta,Province/territory,Alberta,,2019,101,2.32
+Alberta,Province/territory,Alberta,,2020,144,3.27
+Alberta,Province/territory,Alberta,,2021,119,2.69
+Alberta,Province/territory,Alberta,,2022,120,2.66
+Alberta,Province/territory,Alberta,,2023,117,2.50
+Alberta,Province/territory,Alberta,,2024,99,2.02
+Alberta,Province/territory,Alberta,,2025,89,1.77
+British Columbia,Province/territory,British Columbia,,1961,34,2.09
+British Columbia,Province/territory,British Columbia,,1962,55,3.31
+British Columbia,Province/territory,British Columbia,,1963,36,2.12
+British Columbia,Province/territory,British Columbia,,1964,32,1.83
+British Columbia,Province/territory,British Columbia,,1965,57,3.17
+British Columbia,Province/territory,British Columbia,,1966,48,2.56
+British Columbia,Province/territory,British Columbia,,1967,47,2.42
+British Columbia,Province/territory,British Columbia,,1968,73,3.64
+British Columbia,Province/territory,British Columbia,,1969,50,2.43
+British Columbia,Province/territory,British Columbia,,1970,78,3.67
+British Columbia,Province/territory,British Columbia,,1971,61,2.72
+British Columbia,Province/territory,British Columbia,,1972,88,3.82
+British Columbia,Province/territory,British Columbia,,1973,87,3.68
+British Columbia,Province/territory,British Columbia,,1974,106,4.34
+British Columbia,Province/territory,British Columbia,,1975,98,3.92
+British Columbia,Province/territory,British Columbia,,1976,88,3.47
+British Columbia,Province/territory,British Columbia,,1977,91,3.54
+British Columbia,Province/territory,British Columbia,,1978,86,3.29
+British Columbia,Province/territory,British Columbia,,1979,90,3.38
+British Columbia,Province/territory,British Columbia,,1980,105,3.83
+British Columbia,Province/territory,British Columbia,,1981,110,3.90
+British Columbia,Province/territory,British Columbia,,1982,109,3.79
+British Columbia,Province/territory,British Columbia,,1983,108,3.72
+British Columbia,Province/territory,British Columbia,,1984,110,3.73
+British Columbia,Province/territory,British Columbia,,1985,113,3.80
+British Columbia,Province/territory,British Columbia,,1986,88,2.93
+British Columbia,Province/territory,British Columbia,,1987,78,2.56
+British Columbia,Province/territory,British Columbia,,1988,81,2.60
+British Columbia,Province/territory,British Columbia,,1989,85,2.66
+British Columbia,Province/territory,British Columbia,,1990,110,3.34
+British Columbia,Province/territory,British Columbia,,1991,129,3.82
+British Columbia,Province/territory,British Columbia,,1992,122,3.52
+British Columbia,Province/territory,British Columbia,,1993,119,3.34
+British Columbia,Province/territory,British Columbia,,1994,113,3.07
+British Columbia,Province/territory,British Columbia,,1995,121,3.20
+British Columbia,Province/territory,British Columbia,,1996,125,3.23
+British Columbia,Province/territory,British Columbia,,1997,117,2.96
+British Columbia,Province/territory,British Columbia,,1998,90,2.26
+British Columbia,Province/territory,British Columbia,,1999,110,2.74
+British Columbia,Province/territory,British Columbia,,2000,85,2.10
+British Columbia,Province/territory,British Columbia,,2001,85,2.09
+British Columbia,Province/territory,British Columbia,,2002,126,3.07
+British Columbia,Province/territory,British Columbia,,2003,94,2.28
+British Columbia,Province/territory,British Columbia,,2004,113,2.72
+British Columbia,Province/territory,British Columbia,,2005,101,2.41
+British Columbia,Province/territory,British Columbia,,2006,110,2.59
+British Columbia,Province/territory,British Columbia,,2007,88,2.05
+British Columbia,Province/territory,British Columbia,,2008,118,2.71
+British Columbia,Province/territory,British Columbia,,2009,117,2.65
+British Columbia,Province/territory,British Columbia,,2010,83,1.86
+British Columbia,Province/territory,British Columbia,,2011,88,1.95
+British Columbia,Province/territory,British Columbia,,2012,72,1.58
+British Columbia,Province/territory,British Columbia,,2013,74,1.60
+British Columbia,Province/territory,British Columbia,,2014,89,1.89
+British Columbia,Province/territory,British Columbia,,2015,96,2.01
+British Columbia,Province/territory,British Columbia,,2016,91,1.87
+British Columbia,Province/territory,British Columbia,,2017,122,2.47
+British Columbia,Province/territory,British Columbia,,2018,94,1.87
+British Columbia,Province/territory,British Columbia,,2019,92,1.80
+British Columbia,Province/territory,British Columbia,,2020,100,1.93
+British Columbia,Province/territory,British Columbia,,2021,126,2.41
+British Columbia,Province/territory,British Columbia,,2022,155,2.89
+British Columbia,Province/territory,British Columbia,,2023,124,2.25
+British Columbia,Province/territory,British Columbia,,2024,94,1.66
+British Columbia,Province/territory,British Columbia,,2025,103,1.81
+Manitoba,Province/territory,Manitoba,,1961,15,1.63
+Manitoba,Province/territory,Manitoba,,1962,19,2.03
+Manitoba,Province/territory,Manitoba,,1963,16,1.69
+Manitoba,Province/territory,Manitoba,,1964,16,1.67
+Manitoba,Province/territory,Manitoba,,1965,15,1.55
+Manitoba,Province/territory,Manitoba,,1966,17,1.77
+Manitoba,Province/territory,Manitoba,,1967,15,1.56
+Manitoba,Province/territory,Manitoba,,1968,28,2.88
+Manitoba,Province/territory,Manitoba,,1969,28,2.86
+Manitoba,Province/territory,Manitoba,,1970,29,2.95
+Manitoba,Province/territory,Manitoba,,1971,33,3.30
+Manitoba,Province/territory,Manitoba,,1972,36,3.59
+Manitoba,Province/territory,Manitoba,,1973,38,3.77
+Manitoba,Province/territory,Manitoba,,1974,42,4.12
+Manitoba,Province/territory,Manitoba,,1975,37,3.61
+Manitoba,Province/territory,Manitoba,,1976,31,3.00
+Manitoba,Province/territory,Manitoba,,1977,44,4.24
+Manitoba,Province/territory,Manitoba,,1978,39,3.75
+Manitoba,Province/territory,Manitoba,,1979,44,4.24
+Manitoba,Province/territory,Manitoba,,1980,31,3.00
+Manitoba,Province/territory,Manitoba,,1981,41,3.96
+Manitoba,Province/territory,Manitoba,,1982,35,3.34
+Manitoba,Province/territory,Manitoba,,1983,40,3.77
+Manitoba,Province/territory,Manitoba,,1984,43,4.01
+Manitoba,Province/territory,Manitoba,,1985,26,2.40
+Manitoba,Province/territory,Manitoba,,1986,47,4.31
+Manitoba,Province/territory,Manitoba,,1987,44,4.01
+Manitoba,Province/territory,Manitoba,,1988,30,2.72
+Manitoba,Province/territory,Manitoba,,1989,42,3.81
+Manitoba,Province/territory,Manitoba,,1990,38,3.44
+Manitoba,Province/territory,Manitoba,,1991,42,3.79
+Manitoba,Province/territory,Manitoba,,1992,29,2.61
+Manitoba,Province/territory,Manitoba,,1993,31,2.77
+Manitoba,Province/territory,Manitoba,,1994,29,2.58
+Manitoba,Province/territory,Manitoba,,1995,26,2.30
+Manitoba,Province/territory,Manitoba,,1996,46,4.06
+Manitoba,Province/territory,Manitoba,,1997,31,2.73
+Manitoba,Province/territory,Manitoba,,1998,33,2.90
+Manitoba,Province/territory,Manitoba,,1999,26,2.28
+Manitoba,Province/territory,Manitoba,,2000,30,2.61
+Manitoba,Province/territory,Manitoba,,2001,34,2.95
+Manitoba,Province/territory,Manitoba,,2002,36,3.11
+Manitoba,Province/territory,Manitoba,,2003,44,3.78
+Manitoba,Province/territory,Manitoba,,2004,50,4.26
+Manitoba,Province/territory,Manitoba,,2005,49,4.16
+Manitoba,Province/territory,Manitoba,,2006,40,3.38
+Manitoba,Province/territory,Manitoba,,2007,62,5.21
+Manitoba,Province/territory,Manitoba,,2008,54,4.51
+Manitoba,Province/territory,Manitoba,,2009,57,4.72
+Manitoba,Province/territory,Manitoba,,2010,45,3.69
+Manitoba,Province/territory,Manitoba,,2011,54,4.38
+Manitoba,Province/territory,Manitoba,,2012,54,4.32
+Manitoba,Province/territory,Manitoba,,2013,51,4.03
+Manitoba,Province/territory,Manitoba,,2014,45,3.52
+Manitoba,Province/territory,Manitoba,,2015,48,3.71
+Manitoba,Province/territory,Manitoba,,2016,43,3.27
+Manitoba,Province/territory,Manitoba,,2017,47,3.52
+Manitoba,Province/territory,Manitoba,,2018,55,4.07
+Manitoba,Province/territory,Manitoba,,2019,74,5.40
+Manitoba,Province/territory,Manitoba,,2020,62,4.49
+Manitoba,Province/territory,Manitoba,,2021,62,4.45
+Manitoba,Province/territory,Manitoba,,2022,90,6.37
+Manitoba,Province/territory,Manitoba,,2023,75,5.16
+Manitoba,Province/territory,Manitoba,,2024,95,6.37
+Manitoba,Province/territory,Manitoba,,2025,55,3.64
+New Brunswick,Province/territory,New Brunswick,,1961,2,0.33
+New Brunswick,Province/territory,New Brunswick,,1962,8,1.32
+New Brunswick,Province/territory,New Brunswick,,1963,5,0.82
+New Brunswick,Province/territory,New Brunswick,,1964,5,0.82
+New Brunswick,Province/territory,New Brunswick,,1965,5,0.81
+New Brunswick,Province/territory,New Brunswick,,1966,6,0.97
+New Brunswick,Province/territory,New Brunswick,,1967,5,0.81
+New Brunswick,Province/territory,New Brunswick,,1968,5,0.80
+New Brunswick,Province/territory,New Brunswick,,1969,1,0.16
+New Brunswick,Province/territory,New Brunswick,,1970,8,1.28
+New Brunswick,Province/territory,New Brunswick,,1971,10,1.56
+New Brunswick,Province/territory,New Brunswick,,1972,10,1.54
+New Brunswick,Province/territory,New Brunswick,,1973,17,2.59
+New Brunswick,Province/territory,New Brunswick,,1974,21,3.16
+New Brunswick,Province/territory,New Brunswick,,1975,12,1.77
+New Brunswick,Province/territory,New Brunswick,,1976,14,2.03
+New Brunswick,Province/territory,New Brunswick,,1977,38,5.46
+New Brunswick,Province/territory,New Brunswick,,1978,27,3.86
+New Brunswick,Province/territory,New Brunswick,,1979,11,1.56
+New Brunswick,Province/territory,New Brunswick,,1980,9,1.27
+New Brunswick,Province/territory,New Brunswick,,1981,17,2.41
+New Brunswick,Province/territory,New Brunswick,,1982,13,1.84
+New Brunswick,Province/territory,New Brunswick,,1983,11,1.54
+New Brunswick,Province/territory,New Brunswick,,1984,14,1.94
+New Brunswick,Province/territory,New Brunswick,,1985,14,1.93
+New Brunswick,Province/territory,New Brunswick,,1986,12,1.65
+New Brunswick,Province/territory,New Brunswick,,1987,20,2.75
+New Brunswick,Province/territory,New Brunswick,,1988,8,1.10
+New Brunswick,Province/territory,New Brunswick,,1989,19,2.58
+New Brunswick,Province/territory,New Brunswick,,1990,11,1.49
+New Brunswick,Province/territory,New Brunswick,,1991,17,2.28
+New Brunswick,Province/territory,New Brunswick,,1992,11,1.47
+New Brunswick,Province/territory,New Brunswick,,1993,11,1.47
+New Brunswick,Province/territory,New Brunswick,,1994,14,1.87
+New Brunswick,Province/territory,New Brunswick,,1995,13,1.73
+New Brunswick,Province/territory,New Brunswick,,1996,9,1.20
+New Brunswick,Province/territory,New Brunswick,,1997,8,1.06
+New Brunswick,Province/territory,New Brunswick,,1998,5,0.67
+New Brunswick,Province/territory,New Brunswick,,1999,9,1.20
+New Brunswick,Province/territory,New Brunswick,,2000,10,1.33
+New Brunswick,Province/territory,New Brunswick,,2001,8,1.07
+New Brunswick,Province/territory,New Brunswick,,2002,9,1.20
+New Brunswick,Province/territory,New Brunswick,,2003,8,1.07
+New Brunswick,Province/territory,New Brunswick,,2004,7,0.93
+New Brunswick,Province/territory,New Brunswick,,2005,10,1.34
+New Brunswick,Province/territory,New Brunswick,,2006,7,0.94
+New Brunswick,Province/territory,New Brunswick,,2007,8,1.07
+New Brunswick,Province/territory,New Brunswick,,2008,3,0.40
+New Brunswick,Province/territory,New Brunswick,,2009,12,1.60
+New Brunswick,Province/territory,New Brunswick,,2010,9,1.20
+New Brunswick,Province/territory,New Brunswick,,2011,8,1.06
+New Brunswick,Province/territory,New Brunswick,,2012,6,0.79
+New Brunswick,Province/territory,New Brunswick,,2013,7,0.92
+New Brunswick,Province/territory,New Brunswick,,2014,11,1.45
+New Brunswick,Province/territory,New Brunswick,,2015,11,1.45
+New Brunswick,Province/territory,New Brunswick,,2016,11,1.44
+New Brunswick,Province/territory,New Brunswick,,2017,10,1.30
+New Brunswick,Province/territory,New Brunswick,,2018,13,1.69
+New Brunswick,Province/territory,New Brunswick,,2019,17,2.19
+New Brunswick,Province/territory,New Brunswick,,2020,14,1.79
+New Brunswick,Province/territory,New Brunswick,,2021,11,1.39
+New Brunswick,Province/territory,New Brunswick,,2022,15,1.85
+New Brunswick,Province/territory,New Brunswick,,2023,9,1.08
+New Brunswick,Province/territory,New Brunswick,,2024,18,2.10
+New Brunswick,Province/territory,New Brunswick,,2025,15,1.72
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,1961,1,0.22
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,1962,0,0.00
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,1963,3,0.63
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,1964,5,1.04
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,1965,6,1.23
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,1966,3,0.61
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,1967,1,0.20
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,1968,5,0.99
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,1969,5,0.97
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,1970,1,0.19
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,1971,2,0.38
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,1972,2,0.37
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,1973,4,0.73
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,1974,3,0.55
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,1975,4,0.72
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,1976,6,1.07
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,1977,8,1.42
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,1978,9,1.59
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,1979,5,0.88
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,1980,3,0.52
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,1981,4,0.70
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,1982,6,1.04
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,1983,6,1.04
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,1984,6,1.03
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,1985,5,0.86
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,1986,4,0.69
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,1987,5,0.87
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,1988,7,1.22
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,1989,5,0.87
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,1990,0,0.00
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,1991,10,1.73
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,1992,2,0.34
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,1993,7,1.21
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,1994,4,0.70
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,1995,5,0.88
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,1996,7,1.25
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,1997,7,1.27
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,1998,7,1.30
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,1999,2,0.37
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,2000,6,1.14
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,2001,1,0.19
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,2002,2,0.38
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,2003,5,0.96
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,2004,2,0.39
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,2005,11,2.14
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,2006,7,1.37
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,2007,3,0.59
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,2008,5,0.98
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,2009,1,0.19
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,2010,4,0.77
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,2011,4,0.76
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,2012,2,0.38
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,2013,7,1.33
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,2014,2,0.38
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,2015,3,0.57
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,2016,8,1.51
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,2017,4,0.76
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,2018,2,0.38
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,2019,5,0.95
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,2020,4,0.76
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,2021,8,1.52
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,2022,3,0.56
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,2023,8,1.48
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,2024,4,0.73
+Newfoundland and Labrador,Province/territory,Newfoundland and Labrador,,2025,12,2.18
+Northwest Territories,Province/territory,Northwest Territories,,1961,,
+Northwest Territories,Province/territory,Northwest Territories,,1962,,
+Northwest Territories,Province/territory,Northwest Territories,,1963,,
+Northwest Territories,Province/territory,Northwest Territories,,1964,,
+Northwest Territories,Province/territory,Northwest Territories,,1965,,
+Northwest Territories,Province/territory,Northwest Territories,,1966,,
+Northwest Territories,Province/territory,Northwest Territories,,1967,,
+Northwest Territories,Province/territory,Northwest Territories,,1968,,
+Northwest Territories,Province/territory,Northwest Territories,,1969,,
+Northwest Territories,Province/territory,Northwest Territories,,1970,,
+Northwest Territories,Province/territory,Northwest Territories,,1971,,
+Northwest Territories,Province/territory,Northwest Territories,,1972,,
+Northwest Territories,Province/territory,Northwest Territories,,1973,,
+Northwest Territories,Province/territory,Northwest Territories,,1974,,
+Northwest Territories,Province/territory,Northwest Territories,,1975,,
+Northwest Territories,Province/territory,Northwest Territories,,1976,,
+Northwest Territories,Province/territory,Northwest Territories,,1977,,
+Northwest Territories,Province/territory,Northwest Territories,,1978,,
+Northwest Territories,Province/territory,Northwest Territories,,1979,,
+Northwest Territories,Province/territory,Northwest Territories,,1980,,
+Northwest Territories,Province/territory,Northwest Territories,,1981,,
+Northwest Territories,Province/territory,Northwest Territories,,1982,,
+Northwest Territories,Province/territory,Northwest Territories,,1983,,
+Northwest Territories,Province/territory,Northwest Territories,,1984,,
+Northwest Territories,Province/territory,Northwest Territories,,1985,,
+Northwest Territories,Province/territory,Northwest Territories,,1986,,
+Northwest Territories,Province/territory,Northwest Territories,,1987,,
+Northwest Territories,Province/territory,Northwest Territories,,1988,,
+Northwest Territories,Province/territory,Northwest Territories,,1989,,
+Northwest Territories,Province/territory,Northwest Territories,,1990,,
+Northwest Territories,Province/territory,Northwest Territories,,1991,,
+Northwest Territories,Province/territory,Northwest Territories,,1992,,
+Northwest Territories,Province/territory,Northwest Territories,,1993,,
+Northwest Territories,Province/territory,Northwest Territories,,1994,,
+Northwest Territories,Province/territory,Northwest Territories,,1995,,
+Northwest Territories,Province/territory,Northwest Territories,,1996,,
+Northwest Territories,Province/territory,Northwest Territories,,1997,,
+Northwest Territories,Province/territory,Northwest Territories,,1998,,
+Northwest Territories,Province/territory,Northwest Territories,,1999,1,2.46
+Northwest Territories,Province/territory,Northwest Territories,,2000,1,2.47
+Northwest Territories,Province/territory,Northwest Territories,,2001,4,9.79
+Northwest Territories,Province/territory,Northwest Territories,,2002,4,9.60
+Northwest Territories,Province/territory,Northwest Territories,,2003,4,9.40
+Northwest Territories,Province/territory,Northwest Territories,,2004,4,9.24
+Northwest Territories,Province/territory,Northwest Territories,,2005,0,0.00
+Northwest Territories,Province/territory,Northwest Territories,,2006,0,0.00
+Northwest Territories,Province/territory,Northwest Territories,,2007,2,4.61
+Northwest Territories,Province/territory,Northwest Territories,,2008,3,6.92
+Northwest Territories,Province/territory,Northwest Territories,,2009,2,4.64
+Northwest Territories,Province/territory,Northwest Territories,,2010,1,2.31
+Northwest Territories,Province/territory,Northwest Territories,,2011,3,6.90
+Northwest Territories,Province/territory,Northwest Territories,,2012,5,11.46
+Northwest Territories,Province/territory,Northwest Territories,,2013,2,4.57
+Northwest Territories,Province/territory,Northwest Territories,,2014,3,6.84
+Northwest Territories,Province/territory,Northwest Territories,,2015,6,13.56
+Northwest Territories,Province/territory,Northwest Territories,,2016,3,6.72
+Northwest Territories,Province/territory,Northwest Territories,,2017,2,4.48
+Northwest Territories,Province/territory,Northwest Territories,,2018,6,13.47
+Northwest Territories,Province/territory,Northwest Territories,,2019,2,4.50
+Northwest Territories,Province/territory,Northwest Territories,,2020,6,13.48
+Northwest Territories,Province/territory,Northwest Territories,,2021,1,2.24
+Northwest Territories,Province/territory,Northwest Territories,,2022,4,8.96
+Northwest Territories,Province/territory,Northwest Territories,,2023,6,13.45
+Northwest Territories,Province/territory,Northwest Territories,,2024,6,13.26
+Northwest Territories,Province/territory,Northwest Territories,,2025,5,10.88
+Northwest Territories including Nunavut,Province/territory,Northwest Territories including Nunavut,,1961,0,0.00
+Northwest Territories including Nunavut,Province/territory,Northwest Territories including Nunavut,,1962,0,0.00
+Northwest Territories including Nunavut,Province/territory,Northwest Territories including Nunavut,,1963,1,3.89
+Northwest Territories including Nunavut,Province/territory,Northwest Territories including Nunavut,,1964,3,11.18
+Northwest Territories including Nunavut,Province/territory,Northwest Territories including Nunavut,,1965,2,7.29
+Northwest Territories including Nunavut,Province/territory,Northwest Territories including Nunavut,,1966,0,0.00
+Northwest Territories including Nunavut,Province/territory,Northwest Territories including Nunavut,,1967,2,6.89
+Northwest Territories including Nunavut,Province/territory,Northwest Territories including Nunavut,,1968,0,0.00
+Northwest Territories including Nunavut,Province/territory,Northwest Territories including Nunavut,,1969,1,3.22
+Northwest Territories including Nunavut,Province/territory,Northwest Territories including Nunavut,,1970,7,21.21
+Northwest Territories including Nunavut,Province/territory,Northwest Territories including Nunavut,,1971,2,5.49
+Northwest Territories including Nunavut,Province/territory,Northwest Territories including Nunavut,,1972,2,5.16
+Northwest Territories including Nunavut,Province/territory,Northwest Territories including Nunavut,,1973,4,9.82
+Northwest Territories including Nunavut,Province/territory,Northwest Territories including Nunavut,,1974,8,19.45
+Northwest Territories including Nunavut,Province/territory,Northwest Territories including Nunavut,,1975,5,11.67
+Northwest Territories including Nunavut,Province/territory,Northwest Territories including Nunavut,,1976,8,18.05
+Northwest Territories including Nunavut,Province/territory,Northwest Territories including Nunavut,,1977,4,8.96
+Northwest Territories including Nunavut,Province/territory,Northwest Territories including Nunavut,,1978,4,8.84
+Northwest Territories including Nunavut,Province/territory,Northwest Territories including Nunavut,,1979,7,15.31
+Northwest Territories including Nunavut,Province/territory,Northwest Territories including Nunavut,,1980,4,8.64
+Northwest Territories including Nunavut,Province/territory,Northwest Territories including Nunavut,,1981,5,10.51
+Northwest Territories including Nunavut,Province/territory,Northwest Territories including Nunavut,,1982,7,14.14
+Northwest Territories including Nunavut,Province/territory,Northwest Territories including Nunavut,,1983,3,5.88
+Northwest Territories including Nunavut,Province/territory,Northwest Territories including Nunavut,,1984,5,9.51
+Northwest Territories including Nunavut,Province/territory,Northwest Territories including Nunavut,,1985,10,18.38
+Northwest Territories including Nunavut,Province/territory,Northwest Territories including Nunavut,,1986,14,25.60
+Northwest Territories including Nunavut,Province/territory,Northwest Territories including Nunavut,,1987,2,3.63
+Northwest Territories including Nunavut,Province/territory,Northwest Territories including Nunavut,,1988,8,14.37
+Northwest Territories including Nunavut,Province/territory,Northwest Territories including Nunavut,,1989,7,12.27
+Northwest Territories including Nunavut,Province/territory,Northwest Territories including Nunavut,,1990,12,20.37
+Northwest Territories including Nunavut,Province/territory,Northwest Territories including Nunavut,,1991,3,4.92
+Northwest Territories including Nunavut,Province/territory,Northwest Territories including Nunavut,,1992,14,22.46
+Northwest Territories including Nunavut,Province/territory,Northwest Territories including Nunavut,,1993,7,11.04
+Northwest Territories including Nunavut,Province/territory,Northwest Territories including Nunavut,,1994,4,6.15
+Northwest Territories including Nunavut,Province/territory,Northwest Territories including Nunavut,,1995,3,4.52
+Northwest Territories including Nunavut,Province/territory,Northwest Territories including Nunavut,,1996,4,5.93
+Northwest Territories including Nunavut,Province/territory,Northwest Territories including Nunavut,,1997,3,4.44
+Northwest Territories including Nunavut,Province/territory,Northwest Territories including Nunavut,,1998,5,7.44
+Nova Scotia,Province/territory,Nova Scotia,,1961,6,0.81
+Nova Scotia,Province/territory,Nova Scotia,,1962,10,1.34
+Nova Scotia,Province/territory,Nova Scotia,,1963,6,0.80
+Nova Scotia,Province/territory,Nova Scotia,,1964,13,1.72
+Nova Scotia,Province/territory,Nova Scotia,,1965,10,1.32
+Nova Scotia,Province/territory,Nova Scotia,,1966,9,1.19
+Nova Scotia,Province/territory,Nova Scotia,,1967,10,1.32
+Nova Scotia,Province/territory,Nova Scotia,,1968,9,1.17
+Nova Scotia,Province/territory,Nova Scotia,,1969,12,1.55
+Nova Scotia,Province/territory,Nova Scotia,,1970,15,1.92
+Nova Scotia,Province/territory,Nova Scotia,,1971,16,2.01
+Nova Scotia,Province/territory,Nova Scotia,,1972,14,1.75
+Nova Scotia,Province/territory,Nova Scotia,,1973,19,2.34
+Nova Scotia,Province/territory,Nova Scotia,,1974,8,0.98
+Nova Scotia,Province/territory,Nova Scotia,,1975,14,1.69
+Nova Scotia,Province/territory,Nova Scotia,,1976,25,2.99
+Nova Scotia,Province/territory,Nova Scotia,,1977,14,1.67
+Nova Scotia,Province/territory,Nova Scotia,,1978,13,1.54
+Nova Scotia,Province/territory,Nova Scotia,,1979,17,2.00
+Nova Scotia,Province/territory,Nova Scotia,,1980,12,1.41
+Nova Scotia,Province/territory,Nova Scotia,,1981,11,1.29
+Nova Scotia,Province/territory,Nova Scotia,,1982,12,1.40
+Nova Scotia,Province/territory,Nova Scotia,,1983,13,1.50
+Nova Scotia,Province/territory,Nova Scotia,,1984,15,1.71
+Nova Scotia,Province/territory,Nova Scotia,,1985,26,2.94
+Nova Scotia,Province/territory,Nova Scotia,,1986,15,1.69
+Nova Scotia,Province/territory,Nova Scotia,,1987,14,1.57
+Nova Scotia,Province/territory,Nova Scotia,,1988,11,1.23
+Nova Scotia,Province/territory,Nova Scotia,,1989,16,1.77
+Nova Scotia,Province/territory,Nova Scotia,,1990,8,0.88
+Nova Scotia,Province/territory,Nova Scotia,,1991,21,2.29
+Nova Scotia,Province/territory,Nova Scotia,,1992,21,2.28
+Nova Scotia,Province/territory,Nova Scotia,,1993,19,2.06
+Nova Scotia,Province/territory,Nova Scotia,,1994,19,2.05
+Nova Scotia,Province/territory,Nova Scotia,,1995,17,1.83
+Nova Scotia,Province/territory,Nova Scotia,,1996,18,1.93
+Nova Scotia,Province/territory,Nova Scotia,,1997,24,2.57
+Nova Scotia,Province/territory,Nova Scotia,,1998,24,2.58
+Nova Scotia,Province/territory,Nova Scotia,,1999,14,1.50
+Nova Scotia,Province/territory,Nova Scotia,,2000,16,1.71
+Nova Scotia,Province/territory,Nova Scotia,,2001,9,0.97
+Nova Scotia,Province/territory,Nova Scotia,,2002,10,1.07
+Nova Scotia,Province/territory,Nova Scotia,,2003,8,0.85
+Nova Scotia,Province/territory,Nova Scotia,,2004,14,1.49
+Nova Scotia,Province/territory,Nova Scotia,,2005,21,2.24
+Nova Scotia,Province/territory,Nova Scotia,,2006,16,1.71
+Nova Scotia,Province/territory,Nova Scotia,,2007,13,1.39
+Nova Scotia,Province/territory,Nova Scotia,,2008,12,1.28
+Nova Scotia,Province/territory,Nova Scotia,,2009,15,1.60
+Nova Scotia,Province/territory,Nova Scotia,,2010,22,2.34
+Nova Scotia,Province/territory,Nova Scotia,,2011,22,2.33
+Nova Scotia,Province/territory,Nova Scotia,,2012,17,1.80
+Nova Scotia,Province/territory,Nova Scotia,,2013,13,1.38
+Nova Scotia,Province/territory,Nova Scotia,,2014,6,0.64
+Nova Scotia,Province/territory,Nova Scotia,,2015,12,1.28
+Nova Scotia,Province/territory,Nova Scotia,,2016,13,1.38
+Nova Scotia,Province/territory,Nova Scotia,,2017,21,2.21
+Nova Scotia,Province/territory,Nova Scotia,,2018,11,1.14
+Nova Scotia,Province/territory,Nova Scotia,,2019,6,0.61
+Nova Scotia,Province/territory,Nova Scotia,,2020,37,3.74
+Nova Scotia,Province/territory,Nova Scotia,,2021,23,2.30
+Nova Scotia,Province/territory,Nova Scotia,,2022,20,1.95
+Nova Scotia,Province/territory,Nova Scotia,,2023,14,1.33
+Nova Scotia,Province/territory,Nova Scotia,,2024,25,2.31
+Nova Scotia,Province/territory,Nova Scotia,,2025,19,1.74
+Nunavut,Province/territory,Nunavut,,1961,,
+Nunavut,Province/territory,Nunavut,,1962,,
+Nunavut,Province/territory,Nunavut,,1963,,
+Nunavut,Province/territory,Nunavut,,1964,,
+Nunavut,Province/territory,Nunavut,,1965,,
+Nunavut,Province/territory,Nunavut,,1966,,
+Nunavut,Province/territory,Nunavut,,1967,,
+Nunavut,Province/territory,Nunavut,,1968,,
+Nunavut,Province/territory,Nunavut,,1969,,
+Nunavut,Province/territory,Nunavut,,1970,,
+Nunavut,Province/territory,Nunavut,,1971,,
+Nunavut,Province/territory,Nunavut,,1972,,
+Nunavut,Province/territory,Nunavut,,1973,,
+Nunavut,Province/territory,Nunavut,,1974,,
+Nunavut,Province/territory,Nunavut,,1975,,
+Nunavut,Province/territory,Nunavut,,1976,,
+Nunavut,Province/territory,Nunavut,,1977,,
+Nunavut,Province/territory,Nunavut,,1978,,
+Nunavut,Province/territory,Nunavut,,1979,,
+Nunavut,Province/territory,Nunavut,,1980,,
+Nunavut,Province/territory,Nunavut,,1981,,
+Nunavut,Province/territory,Nunavut,,1982,,
+Nunavut,Province/territory,Nunavut,,1983,,
+Nunavut,Province/territory,Nunavut,,1984,,
+Nunavut,Province/territory,Nunavut,,1985,,
+Nunavut,Province/territory,Nunavut,,1986,,
+Nunavut,Province/territory,Nunavut,,1987,,
+Nunavut,Province/territory,Nunavut,,1988,,
+Nunavut,Province/territory,Nunavut,,1989,,
+Nunavut,Province/territory,Nunavut,,1990,,
+Nunavut,Province/territory,Nunavut,,1991,,
+Nunavut,Province/territory,Nunavut,,1992,,
+Nunavut,Province/territory,Nunavut,,1993,,
+Nunavut,Province/territory,Nunavut,,1994,,
+Nunavut,Province/territory,Nunavut,,1995,,
+Nunavut,Province/territory,Nunavut,,1996,,
+Nunavut,Province/territory,Nunavut,,1997,,
+Nunavut,Province/territory,Nunavut,,1998,,
+Nunavut,Province/territory,Nunavut,,1999,2,7.46
+Nunavut,Province/territory,Nunavut,,2000,3,10.91
+Nunavut,Province/territory,Nunavut,,2001,3,10.66
+Nunavut,Province/territory,Nunavut,,2002,2,6.94
+Nunavut,Province/territory,Nunavut,,2003,3,10.23
+Nunavut,Province/territory,Nunavut,,2004,4,13.40
+Nunavut,Province/territory,Nunavut,,2005,2,6.59
+Nunavut,Province/territory,Nunavut,,2006,2,6.49
+Nunavut,Province/territory,Nunavut,,2007,7,22.30
+Nunavut,Province/territory,Nunavut,,2008,4,12.54
+Nunavut,Province/territory,Nunavut,,2009,6,18.40
+Nunavut,Province/territory,Nunavut,,2010,6,17.99
+Nunavut,Province/territory,Nunavut,,2011,7,20.47
+Nunavut,Province/territory,Nunavut,,2012,5,14.42
+Nunavut,Province/territory,Nunavut,,2013,4,11.32
+Nunavut,Province/territory,Nunavut,,2014,4,11.12
+Nunavut,Province/territory,Nunavut,,2015,2,5.48
+Nunavut,Province/territory,Nunavut,,2016,1,2.70
+Nunavut,Province/territory,Nunavut,,2017,6,15.93
+Nunavut,Province/territory,Nunavut,,2018,8,20.88
+Nunavut,Province/territory,Nunavut,,2019,7,18.02
+Nunavut,Province/territory,Nunavut,,2020,3,7.60
+Nunavut,Province/territory,Nunavut,,2021,2,4.99
+Nunavut,Province/territory,Nunavut,,2022,1,2.46
+Nunavut,Province/territory,Nunavut,,2023,2,4.89
+Nunavut,Province/territory,Nunavut,,2024,4,9.66
+Nunavut,Province/territory,Nunavut,,2025,7,16.73
+Ontario,Province/territory,Ontario,,1961,89,1.43
+Ontario,Province/territory,Ontario,,1962,76,1.20
+Ontario,Province/territory,Ontario,,1963,76,1.17
+Ontario,Province/territory,Ontario,,1964,81,1.22
+Ontario,Province/territory,Ontario,,1965,77,1.13
+Ontario,Province/territory,Ontario,,1966,71,1.02
+Ontario,Province/territory,Ontario,,1967,114,1.60
+Ontario,Province/territory,Ontario,,1968,104,1.43
+Ontario,Province/territory,Ontario,,1969,111,1.50
+Ontario,Province/territory,Ontario,,1970,115,1.52
+Ontario,Province/territory,Ontario,,1971,151,1.92
+Ontario,Province/territory,Ontario,,1972,141,1.77
+Ontario,Province/territory,Ontario,,1973,160,1.98
+Ontario,Province/territory,Ontario,,1974,160,1.95
+Ontario,Province/territory,Ontario,,1975,207,2.49
+Ontario,Province/territory,Ontario,,1976,183,2.17
+Ontario,Province/territory,Ontario,,1977,192,2.26
+Ontario,Province/territory,Ontario,,1978,182,2.12
+Ontario,Province/territory,Ontario,,1979,175,2.02
+Ontario,Province/territory,Ontario,,1980,158,1.81
+Ontario,Province/territory,Ontario,,1981,170,1.93
+Ontario,Province/territory,Ontario,,1982,184,2.06
+Ontario,Province/territory,Ontario,,1983,203,2.25
+Ontario,Province/territory,Ontario,,1984,191,2.08
+Ontario,Province/territory,Ontario,,1985,193,2.08
+Ontario,Province/territory,Ontario,,1986,139,1.47
+Ontario,Province/territory,Ontario,,1987,204,2.12
+Ontario,Province/territory,Ontario,,1988,186,1.89
+Ontario,Province/territory,Ontario,,1989,175,1.73
+Ontario,Province/territory,Ontario,,1990,182,1.77
+Ontario,Province/territory,Ontario,,1991,246,2.36
+Ontario,Province/territory,Ontario,,1992,243,2.30
+Ontario,Province/territory,Ontario,,1993,192,1.80
+Ontario,Province/territory,Ontario,,1994,193,1.78
+Ontario,Province/territory,Ontario,,1995,181,1.65
+Ontario,Province/territory,Ontario,,1996,188,1.70
+Ontario,Province/territory,Ontario,,1997,179,1.59
+Ontario,Province/territory,Ontario,,1998,157,1.38
+Ontario,Province/territory,Ontario,,1999,163,1.42
+Ontario,Province/territory,Ontario,,2000,158,1.35
+Ontario,Province/territory,Ontario,,2001,171,1.44
+Ontario,Province/territory,Ontario,,2002,178,1.47
+Ontario,Province/territory,Ontario,,2003,178,1.45
+Ontario,Province/territory,Ontario,,2004,188,1.52
+Ontario,Province/territory,Ontario,,2005,219,1.75
+Ontario,Province/territory,Ontario,,2006,195,1.54
+Ontario,Province/territory,Ontario,,2007,202,1.58
+Ontario,Province/territory,Ontario,,2008,176,1.37
+Ontario,Province/territory,Ontario,,2009,179,1.38
+Ontario,Province/territory,Ontario,,2010,189,1.44
+Ontario,Province/territory,Ontario,,2011,163,1.23
+Ontario,Province/territory,Ontario,,2012,163,1.22
+Ontario,Province/territory,Ontario,,2013,168,1.24
+Ontario,Province/territory,Ontario,,2014,156,1.15
+Ontario,Province/territory,Ontario,,2015,174,1.27
+Ontario,Province/territory,Ontario,,2016,206,1.48
+Ontario,Province/territory,Ontario,,2017,198,1.41
+Ontario,Province/territory,Ontario,,2018,272,1.90
+Ontario,Province/territory,Ontario,,2019,253,1.74
+Ontario,Province/territory,Ontario,,2020,244,1.65
+Ontario,Province/territory,Ontario,,2021,284,1.91
+Ontario,Province/territory,Ontario,,2022,293,1.93
+Ontario,Province/territory,Ontario,,2023,273,1.75
+Ontario,Province/territory,Ontario,,2024,286,1.77
+Ontario,Province/territory,Ontario,,2025,207,1.27
+Prince Edward Island,Province/territory,Prince Edward Island,,1961,1,0.96
+Prince Edward Island,Province/territory,Prince Edward Island,,1962,1,0.93
+Prince Edward Island,Province/territory,Prince Edward Island,,1963,0,0.00
+Prince Edward Island,Province/territory,Prince Edward Island,,1964,0,0.00
+Prince Edward Island,Province/territory,Prince Edward Island,,1965,4,3.69
+Prince Edward Island,Province/territory,Prince Edward Island,,1966,1,0.92
+Prince Edward Island,Province/territory,Prince Edward Island,,1967,0,0.00
+Prince Edward Island,Province/territory,Prince Edward Island,,1968,0,0.00
+Prince Edward Island,Province/territory,Prince Edward Island,,1969,1,0.90
+Prince Edward Island,Province/territory,Prince Edward Island,,1970,1,0.91
+Prince Edward Island,Province/territory,Prince Edward Island,,1971,0,0.00
+Prince Edward Island,Province/territory,Prince Edward Island,,1972,2,1.76
+Prince Edward Island,Province/territory,Prince Edward Island,,1973,0,0.00
+Prince Edward Island,Province/territory,Prince Edward Island,,1974,2,1.72
+Prince Edward Island,Province/territory,Prince Edward Island,,1975,0,0.00
+Prince Edward Island,Province/territory,Prince Edward Island,,1976,2,1.69
+Prince Edward Island,Province/territory,Prince Edward Island,,1977,1,0.83
+Prince Edward Island,Province/territory,Prince Edward Island,,1978,4,3.29
+Prince Edward Island,Province/territory,Prince Edward Island,,1979,0,0.00
+Prince Edward Island,Province/territory,Prince Edward Island,,1980,1,0.81
+Prince Edward Island,Province/territory,Prince Edward Island,,1981,1,0.81
+Prince Edward Island,Province/territory,Prince Edward Island,,1982,0,0.00
+Prince Edward Island,Province/territory,Prince Edward Island,,1983,0,0.00
+Prince Edward Island,Province/territory,Prince Edward Island,,1984,0,0.00
+Prince Edward Island,Province/territory,Prince Edward Island,,1985,1,0.78
+Prince Edward Island,Province/territory,Prince Edward Island,,1986,0,0.00
+Prince Edward Island,Province/territory,Prince Edward Island,,1987,0,0.00
+Prince Edward Island,Province/territory,Prince Edward Island,,1988,1,0.77
+Prince Edward Island,Province/territory,Prince Edward Island,,1989,1,0.77
+Prince Edward Island,Province/territory,Prince Edward Island,,1990,1,0.77
+Prince Edward Island,Province/territory,Prince Edward Island,,1991,2,1.53
+Prince Edward Island,Province/territory,Prince Edward Island,,1992,0,0.00
+Prince Edward Island,Province/territory,Prince Edward Island,,1993,2,1.51
+Prince Edward Island,Province/territory,Prince Edward Island,,1994,1,0.75
+Prince Edward Island,Province/territory,Prince Edward Island,,1995,1,0.74
+Prince Edward Island,Province/territory,Prince Edward Island,,1996,1,0.74
+Prince Edward Island,Province/territory,Prince Edward Island,,1997,0,0.00
+Prince Edward Island,Province/territory,Prince Edward Island,,1998,1,0.74
+Prince Edward Island,Province/territory,Prince Edward Island,,1999,1,0.73
+Prince Edward Island,Province/territory,Prince Edward Island,,2000,3,2.20
+Prince Edward Island,Province/territory,Prince Edward Island,,2001,2,1.46
+Prince Edward Island,Province/territory,Prince Edward Island,,2002,1,0.73
+Prince Edward Island,Province/territory,Prince Edward Island,,2003,1,0.73
+Prince Edward Island,Province/territory,Prince Edward Island,,2004,0,0.00
+Prince Edward Island,Province/territory,Prince Edward Island,,2005,0,0.00
+Prince Edward Island,Province/territory,Prince Edward Island,,2006,1,0.73
+Prince Edward Island,Province/territory,Prince Edward Island,,2007,0,0.00
+Prince Edward Island,Province/territory,Prince Edward Island,,2008,2,1.44
+Prince Edward Island,Province/territory,Prince Edward Island,,2009,0,0.00
+Prince Edward Island,Province/territory,Prince Edward Island,,2010,0,0.00
+Prince Edward Island,Province/territory,Prince Edward Island,,2011,1,0.69
+Prince Edward Island,Province/territory,Prince Edward Island,,2012,0,0.00
+Prince Edward Island,Province/territory,Prince Edward Island,,2013,1,0.69
+Prince Edward Island,Province/territory,Prince Edward Island,,2014,3,2.08
+Prince Edward Island,Province/territory,Prince Edward Island,,2015,1,0.69
+Prince Edward Island,Province/territory,Prince Edward Island,,2016,0,0.00
+Prince Edward Island,Province/territory,Prince Edward Island,,2017,2,1.34
+Prince Edward Island,Province/territory,Prince Edward Island,,2018,0,0.00
+Prince Edward Island,Province/territory,Prince Edward Island,,2019,2,1.28
+Prince Edward Island,Province/territory,Prince Edward Island,,2020,1,0.63
+Prince Edward Island,Province/territory,Prince Edward Island,,2021,1,0.62
+Prince Edward Island,Province/territory,Prince Edward Island,,2022,0,0.00
+Prince Edward Island,Province/territory,Prince Edward Island,,2023,1,0.58
+Prince Edward Island,Province/territory,Prince Edward Island,,2024,2,1.11
+Prince Edward Island,Province/territory,Prince Edward Island,,2025,3,1.64
+Quebec,Province/territory,Quebec,,1961,52,0.99
+Quebec,Province/territory,Quebec,,1962,62,1.15
+Quebec,Province/territory,Quebec,,1963,69,1.26
+Quebec,Province/territory,Quebec,,1964,52,0.93
+Quebec,Province/territory,Quebec,,1965,63,1.11
+Quebec,Province/territory,Quebec,,1966,56,0.97
+Quebec,Province/territory,Quebec,,1967,75,1.28
+Quebec,Province/territory,Quebec,,1968,102,1.72
+Quebec,Province/territory,Quebec,,1969,126,2.11
+Quebec,Province/territory,Quebec,,1970,141,2.34
+Quebec,Province/territory,Quebec,,1971,124,2.02
+Quebec,Province/territory,Quebec,,1972,157,2.54
+Quebec,Province/territory,Quebec,,1973,156,2.51
+Quebec,Province/territory,Quebec,,1974,169,2.70
+Quebec,Province/territory,Quebec,,1975,225,3.55
+Quebec,Province/territory,Quebec,,1976,205,3.20
+Quebec,Province/territory,Quebec,,1977,197,3.06
+Quebec,Province/territory,Quebec,,1978,180,2.79
+Quebec,Province/territory,Quebec,,1979,187,2.89
+Quebec,Province/territory,Quebec,,1980,180,2.77
+Quebec,Province/territory,Quebec,,1981,185,2.83
+Quebec,Province/territory,Quebec,,1982,191,2.90
+Quebec,Province/territory,Quebec,,1983,190,2.88
+Quebec,Province/territory,Quebec,,1984,198,2.99
+Quebec,Province/territory,Quebec,,1985,219,3.29
+Quebec,Province/territory,Quebec,,1986,155,2.31
+Quebec,Province/territory,Quebec,,1987,174,2.57
+Quebec,Province/territory,Quebec,,1988,154,2.25
+Quebec,Province/territory,Quebec,,1989,213,3.07
+Quebec,Province/territory,Quebec,,1990,184,2.63
+Quebec,Province/territory,Quebec,,1991,180,2.55
+Quebec,Province/territory,Quebec,,1992,166,2.34
+Quebec,Province/territory,Quebec,,1993,159,2.22
+Quebec,Province/territory,Quebec,,1994,127,1.77
+Quebec,Province/territory,Quebec,,1995,135,1.87
+Quebec,Province/territory,Quebec,,1996,154,2.13
+Quebec,Province/territory,Quebec,,1997,131,1.80
+Quebec,Province/territory,Quebec,,1998,137,1.88
+Quebec,Province/territory,Quebec,,1999,137,1.87
+Quebec,Province/territory,Quebec,,2000,147,2.00
+Quebec,Province/territory,Quebec,,2001,141,1.91
+Quebec,Province/territory,Quebec,,2002,117,1.57
+Quebec,Province/territory,Quebec,,2003,101,1.35
+Quebec,Province/territory,Quebec,,2004,111,1.47
+Quebec,Province/territory,Quebec,,2005,100,1.32
+Quebec,Province/territory,Quebec,,2006,93,1.22
+Quebec,Province/territory,Quebec,,2007,91,1.18
+Quebec,Province/territory,Quebec,,2008,92,1.19
+Quebec,Province/territory,Quebec,,2009,87,1.11
+Quebec,Province/territory,Quebec,,2010,86,1.08
+Quebec,Province/territory,Quebec,,2011,106,1.32
+Quebec,Province/territory,Quebec,,2012,108,1.34
+Quebec,Province/territory,Quebec,,2013,70,0.86
+Quebec,Province/territory,Quebec,,2014,72,0.88
+Quebec,Province/territory,Quebec,,2015,79,0.97
+Quebec,Province/territory,Quebec,,2016,67,0.81
+Quebec,Province/territory,Quebec,,2017,93,1.12
+Quebec,Province/territory,Quebec,,2018,84,1.00
+Quebec,Province/territory,Quebec,,2019,78,0.92
+Quebec,Province/territory,Quebec,,2020,88,1.03
+Quebec,Province/territory,Quebec,,2021,90,1.05
+Quebec,Province/territory,Quebec,,2022,112,1.29
+Quebec,Province/territory,Quebec,,2023,106,1.20
+Quebec,Province/territory,Quebec,,2024,98,1.09
+Quebec,Province/territory,Quebec,,2025,88,0.97
+Saskatchewan,Province/territory,Saskatchewan,,1961,14,1.51
+Saskatchewan,Province/territory,Saskatchewan,,1962,13,1.40
+Saskatchewan,Province/territory,Saskatchewan,,1963,8,0.86
+Saskatchewan,Province/territory,Saskatchewan,,1964,20,2.12
+Saskatchewan,Province/territory,Saskatchewan,,1965,15,1.58
+Saskatchewan,Province/territory,Saskatchewan,,1966,12,1.26
+Saskatchewan,Province/territory,Saskatchewan,,1967,25,2.61
+Saskatchewan,Province/territory,Saskatchewan,,1968,23,2.40
+Saskatchewan,Province/territory,Saskatchewan,,1969,33,3.44
+Saskatchewan,Province/territory,Saskatchewan,,1970,24,2.55
+Saskatchewan,Province/territory,Saskatchewan,,1971,29,3.11
+Saskatchewan,Province/territory,Saskatchewan,,1972,28,3.04
+Saskatchewan,Province/territory,Saskatchewan,,1973,23,2.52
+Saskatchewan,Province/territory,Saskatchewan,,1974,31,3.41
+Saskatchewan,Province/territory,Saskatchewan,,1975,36,3.92
+Saskatchewan,Province/territory,Saskatchewan,,1976,34,3.65
+Saskatchewan,Province/territory,Saskatchewan,,1977,46,4.87
+Saskatchewan,Province/territory,Saskatchewan,,1978,32,3.36
+Saskatchewan,Province/territory,Saskatchewan,,1979,36,3.75
+Saskatchewan,Province/territory,Saskatchewan,,1980,31,3.20
+Saskatchewan,Province/territory,Saskatchewan,,1981,29,2.97
+Saskatchewan,Province/territory,Saskatchewan,,1982,39,3.95
+Saskatchewan,Province/territory,Saskatchewan,,1983,33,3.29
+Saskatchewan,Province/territory,Saskatchewan,,1984,30,2.95
+Saskatchewan,Province/territory,Saskatchewan,,1985,28,2.73
+Saskatchewan,Province/territory,Saskatchewan,,1986,26,2.53
+Saskatchewan,Province/territory,Saskatchewan,,1987,30,2.90
+Saskatchewan,Province/territory,Saskatchewan,,1988,23,2.24
+Saskatchewan,Province/territory,Saskatchewan,,1989,22,2.16
+Saskatchewan,Province/territory,Saskatchewan,,1990,36,3.57
+Saskatchewan,Province/territory,Saskatchewan,,1991,21,2.09
+Saskatchewan,Province/territory,Saskatchewan,,1992,32,3.19
+Saskatchewan,Province/territory,Saskatchewan,,1993,30,2.98
+Saskatchewan,Province/territory,Saskatchewan,,1994,24,2.38
+Saskatchewan,Province/territory,Saskatchewan,,1995,21,2.07
+Saskatchewan,Province/territory,Saskatchewan,,1996,32,3.14
+Saskatchewan,Province/territory,Saskatchewan,,1997,25,2.46
+Saskatchewan,Province/territory,Saskatchewan,,1998,33,3.24
+Saskatchewan,Province/territory,Saskatchewan,,1999,13,1.28
+Saskatchewan,Province/territory,Saskatchewan,,2000,26,2.58
+Saskatchewan,Province/territory,Saskatchewan,,2001,26,2.60
+Saskatchewan,Province/territory,Saskatchewan,,2002,27,2.71
+Saskatchewan,Province/territory,Saskatchewan,,2003,41,4.11
+Saskatchewan,Province/territory,Saskatchewan,,2004,39,3.91
+Saskatchewan,Province/territory,Saskatchewan,,2005,42,4.23
+Saskatchewan,Province/territory,Saskatchewan,,2006,43,4.33
+Saskatchewan,Province/territory,Saskatchewan,,2007,30,2.99
+Saskatchewan,Province/territory,Saskatchewan,,2008,31,3.05
+Saskatchewan,Province/territory,Saskatchewan,,2009,36,3.48
+Saskatchewan,Province/territory,Saskatchewan,,2010,34,3.23
+Saskatchewan,Province/territory,Saskatchewan,,2011,38,3.56
+Saskatchewan,Province/territory,Saskatchewan,,2012,29,2.68
+Saskatchewan,Province/territory,Saskatchewan,,2013,31,2.82
+Saskatchewan,Province/territory,Saskatchewan,,2014,24,2.16
+Saskatchewan,Province/territory,Saskatchewan,,2015,47,4.19
+Saskatchewan,Province/territory,Saskatchewan,,2016,57,5.02
+Saskatchewan,Province/territory,Saskatchewan,,2017,38,3.31
+Saskatchewan,Province/territory,Saskatchewan,,2018,35,3.03
+Saskatchewan,Province/territory,Saskatchewan,,2019,55,4.72
+Saskatchewan,Province/territory,Saskatchewan,,2020,64,5.48
+Saskatchewan,Province/territory,Saskatchewan,,2021,71,6.08
+Saskatchewan,Province/territory,Saskatchewan,,2022,73,6.19
+Saskatchewan,Province/territory,Saskatchewan,,2023,59,4.87
+Saskatchewan,Province/territory,Saskatchewan,,2024,66,5.29
+Saskatchewan,Province/territory,Saskatchewan,,2025,66,5.21
+Yukon,Province/territory,Yukon,,1961,1,6.84
+Yukon,Province/territory,Yukon,,1962,3,19.99
+Yukon,Province/territory,Yukon,,1963,3,20.01
+Yukon,Province/territory,Yukon,,1964,1,6.69
+Yukon,Province/territory,Yukon,,1965,3,20.57
+Yukon,Province/territory,Yukon,,1966,0,0.00
+Yukon,Province/territory,Yukon,,1967,6,39.97
+Yukon,Province/territory,Yukon,,1968,1,6.65
+Yukon,Province/territory,Yukon,,1969,0,0.00
+Yukon,Province/territory,Yukon,,1970,6,35.25
+Yukon,Province/territory,Yukon,,1971,0,0.00
+Yukon,Province/territory,Yukon,,1972,3,14.89
+Yukon,Province/territory,Yukon,,1973,4,18.91
+Yukon,Province/territory,Yukon,,1974,3,14.24
+Yukon,Province/territory,Yukon,,1975,6,27.39
+Yukon,Province/territory,Yukon,,1976,4,17.80
+Yukon,Province/territory,Yukon,,1977,6,26.27
+Yukon,Province/territory,Yukon,,1978,2,8.42
+Yukon,Province/territory,Yukon,,1979,4,16.67
+Yukon,Province/territory,Yukon,,1980,2,8.22
+Yukon,Province/territory,Yukon,,1981,1,4.18
+Yukon,Province/territory,Yukon,,1982,2,8.17
+Yukon,Province/territory,Yukon,,1983,2,8.47
+Yukon,Province/territory,Yukon,,1984,2,8.36
+Yukon,Province/territory,Yukon,,1985,6,24.63
+Yukon,Province/territory,Yukon,,1986,3,12.26
+Yukon,Province/territory,Yukon,,1987,0,0.00
+Yukon,Province/territory,Yukon,,1988,1,3.76
+Yukon,Province/territory,Yukon,,1989,2,7.38
+Yukon,Province/territory,Yukon,,1990,1,3.60
+Yukon,Province/territory,Yukon,,1991,0,0.00
+Yukon,Province/territory,Yukon,,1992,2,6.64
+Yukon,Province/territory,Yukon,,1993,0,0.00
+Yukon,Province/territory,Yukon,,1994,3,10.10
+Yukon,Province/territory,Yukon,,1995,4,13.14
+Yukon,Province/territory,Yukon,,1996,0,0.00
+Yukon,Province/territory,Yukon,,1997,1,3.15
+Yukon,Province/territory,Yukon,,1998,3,9.63
+Yukon,Province/territory,Yukon,,1999,1,3.25
+Yukon,Province/territory,Yukon,,2000,2,6.57
+Yukon,Province/territory,Yukon,,2001,1,3.32
+Yukon,Province/territory,Yukon,,2002,0,0.00
+Yukon,Province/territory,Yukon,,2003,1,3.23
+Yukon,Province/territory,Yukon,,2004,7,22.24
+Yukon,Province/territory,Yukon,,2005,1,3.13
+Yukon,Province/territory,Yukon,,2006,0,0.00
+Yukon,Province/territory,Yukon,,2007,2,6.14
+Yukon,Province/territory,Yukon,,2008,3,9.07
+Yukon,Province/territory,Yukon,,2009,2,5.93
+Yukon,Province/territory,Yukon,,2010,1,2.89
+Yukon,Province/territory,Yukon,,2011,0,0.00
+Yukon,Province/territory,Yukon,,2012,0,0.00
+Yukon,Province/territory,Yukon,,2013,0,0.00
+Yukon,Province/territory,Yukon,,2014,3,8.08
+Yukon,Province/territory,Yukon,,2015,1,2.65
+Yukon,Province/territory,Yukon,,2016,4,10.38
+Yukon,Province/territory,Yukon,,2017,8,20.24
+Yukon,Province/territory,Yukon,,2018,3,7.43
+Yukon,Province/territory,Yukon,,2019,1,2.43
+Yukon,Province/territory,Yukon,,2020,0,0.00
+Yukon,Province/territory,Yukon,,2021,4,9.31
+Yukon,Province/territory,Yukon,,2022,2,4.56
+Yukon,Province/territory,Yukon,,2023,4,8.81
+Yukon,Province/territory,Yukon,,2024,0,0.00
+Yukon,Province/territory,Yukon,,2025,3,6.21
+Abbotsford-Mission,Metro area (CMA),British Columbia,59932,1981,,
+Abbotsford-Mission,Metro area (CMA),British Columbia,59932,1982,,
+Abbotsford-Mission,Metro area (CMA),British Columbia,59932,1983,,
+Abbotsford-Mission,Metro area (CMA),British Columbia,59932,1984,,
+Abbotsford-Mission,Metro area (CMA),British Columbia,59932,1985,,
+Abbotsford-Mission,Metro area (CMA),British Columbia,59932,1986,,
+Abbotsford-Mission,Metro area (CMA),British Columbia,59932,1987,,
+Abbotsford-Mission,Metro area (CMA),British Columbia,59932,1988,,
+Abbotsford-Mission,Metro area (CMA),British Columbia,59932,1989,,
+Abbotsford-Mission,Metro area (CMA),British Columbia,59932,1990,,
+Abbotsford-Mission,Metro area (CMA),British Columbia,59932,1991,,
+Abbotsford-Mission,Metro area (CMA),British Columbia,59932,1992,,
+Abbotsford-Mission,Metro area (CMA),British Columbia,59932,1993,,
+Abbotsford-Mission,Metro area (CMA),British Columbia,59932,1994,,
+Abbotsford-Mission,Metro area (CMA),British Columbia,59932,1995,,
+Abbotsford-Mission,Metro area (CMA),British Columbia,59932,1996,,
+Abbotsford-Mission,Metro area (CMA),British Columbia,59932,1997,,
+Abbotsford-Mission,Metro area (CMA),British Columbia,59932,1998,,
+Abbotsford-Mission,Metro area (CMA),British Columbia,59932,1999,,
+Abbotsford-Mission,Metro area (CMA),British Columbia,59932,2000,,
+Abbotsford-Mission,Metro area (CMA),British Columbia,59932,2001,1,0.65
+Abbotsford-Mission,Metro area (CMA),British Columbia,59932,2002,4,2.58
+Abbotsford-Mission,Metro area (CMA),British Columbia,59932,2003,8,4.96
+Abbotsford-Mission,Metro area (CMA),British Columbia,59932,2004,7,4.40
+Abbotsford-Mission,Metro area (CMA),British Columbia,59932,2005,4,2.48
+Abbotsford-Mission,Metro area (CMA),British Columbia,59932,2006,3,1.83
+Abbotsford-Mission,Metro area (CMA),British Columbia,59932,2007,2,1.20
+Abbotsford-Mission,Metro area (CMA),British Columbia,59932,2008,7,4.15
+Abbotsford-Mission,Metro area (CMA),British Columbia,59932,2009,9,5.27
+Abbotsford-Mission,Metro area (CMA),British Columbia,59932,2010,4,2.31
+Abbotsford-Mission,Metro area (CMA),British Columbia,59932,2011,1,0.57
+Abbotsford-Mission,Metro area (CMA),British Columbia,59932,2012,4,2.27
+Abbotsford-Mission,Metro area (CMA),British Columbia,59932,2013,3,1.68
+Abbotsford-Mission,Metro area (CMA),British Columbia,59932,2014,4,2.22
+Abbotsford-Mission,Metro area (CMA),British Columbia,59932,2015,3,1.63
+Abbotsford-Mission,Metro area (CMA),British Columbia,59932,2016,6,3.18
+Abbotsford-Mission,Metro area (CMA),British Columbia,59932,2017,9,4.68
+Abbotsford-Mission,Metro area (CMA),British Columbia,59932,2018,6,3.06
+Abbotsford-Mission,Metro area (CMA),British Columbia,59932,2019,1,0.50
+Abbotsford-Mission,Metro area (CMA),British Columbia,59932,2020,3,1.48
+Abbotsford-Mission,Metro area (CMA),British Columbia,59932,2021,5,2.45
+Abbotsford-Mission,Metro area (CMA),British Columbia,59932,2022,10,4.82
+Abbotsford-Mission,Metro area (CMA),British Columbia,59932,2023,4,1.87
+Abbotsford-Mission,Metro area (CMA),British Columbia,59932,2024,4,1.83
+Abbotsford-Mission,Metro area (CMA),British Columbia,59932,2025,8,3.58
+Barrie,Metro area (CMA),Ontario,35568,1981,,
+Barrie,Metro area (CMA),Ontario,35568,1982,,
+Barrie,Metro area (CMA),Ontario,35568,1983,,
+Barrie,Metro area (CMA),Ontario,35568,1984,,
+Barrie,Metro area (CMA),Ontario,35568,1985,,
+Barrie,Metro area (CMA),Ontario,35568,1986,,
+Barrie,Metro area (CMA),Ontario,35568,1987,,
+Barrie,Metro area (CMA),Ontario,35568,1988,,
+Barrie,Metro area (CMA),Ontario,35568,1989,,
+Barrie,Metro area (CMA),Ontario,35568,1990,,
+Barrie,Metro area (CMA),Ontario,35568,1991,,
+Barrie,Metro area (CMA),Ontario,35568,1992,,
+Barrie,Metro area (CMA),Ontario,35568,1993,,
+Barrie,Metro area (CMA),Ontario,35568,1994,,
+Barrie,Metro area (CMA),Ontario,35568,1995,,
+Barrie,Metro area (CMA),Ontario,35568,1996,,
+Barrie,Metro area (CMA),Ontario,35568,1997,,
+Barrie,Metro area (CMA),Ontario,35568,1998,,
+Barrie,Metro area (CMA),Ontario,35568,1999,,
+Barrie,Metro area (CMA),Ontario,35568,2000,,
+Barrie,Metro area (CMA),Ontario,35568,2001,,
+Barrie,Metro area (CMA),Ontario,35568,2002,,
+Barrie,Metro area (CMA),Ontario,35568,2003,,
+Barrie,Metro area (CMA),Ontario,35568,2004,,
+Barrie,Metro area (CMA),Ontario,35568,2005,,
+Barrie,Metro area (CMA),Ontario,35568,2006,4,2.09
+Barrie,Metro area (CMA),Ontario,35568,2007,3,1.55
+Barrie,Metro area (CMA),Ontario,35568,2008,0,0.00
+Barrie,Metro area (CMA),Ontario,35568,2009,1,0.51
+Barrie,Metro area (CMA),Ontario,35568,2010,2,1.00
+Barrie,Metro area (CMA),Ontario,35568,2011,2,0.98
+Barrie,Metro area (CMA),Ontario,35568,2012,2,0.97
+Barrie,Metro area (CMA),Ontario,35568,2013,3,1.42
+Barrie,Metro area (CMA),Ontario,35568,2014,1,0.47
+Barrie,Metro area (CMA),Ontario,35568,2015,3,1.39
+Barrie,Metro area (CMA),Ontario,35568,2016,2,0.91
+Barrie,Metro area (CMA),Ontario,35568,2017,5,2.23
+Barrie,Metro area (CMA),Ontario,35568,2018,0,0.00
+Barrie,Metro area (CMA),Ontario,35568,2019,3,1.17
+Barrie,Metro area (CMA),Ontario,35568,2020,0,0.00
+Barrie,Metro area (CMA),Ontario,35568,2021,2,0.75
+Barrie,Metro area (CMA),Ontario,35568,2022,5,1.82
+Barrie,Metro area (CMA),Ontario,35568,2023,1,0.35
+Barrie,Metro area (CMA),Ontario,35568,2024,2,0.68
+Barrie,Metro area (CMA),Ontario,35568,2025,5,1.66
+Belleville-Quinte West,Metro area (CMA),Ontario,35522,1991,,
+Belleville-Quinte West,Metro area (CMA),Ontario,35522,1992,,
+Belleville-Quinte West,Metro area (CMA),Ontario,35522,1993,,
+Belleville-Quinte West,Metro area (CMA),Ontario,35522,1994,,
+Belleville-Quinte West,Metro area (CMA),Ontario,35522,1995,,
+Belleville-Quinte West,Metro area (CMA),Ontario,35522,1996,,
+Belleville-Quinte West,Metro area (CMA),Ontario,35522,1997,,
+Belleville-Quinte West,Metro area (CMA),Ontario,35522,1998,,
+Belleville-Quinte West,Metro area (CMA),Ontario,35522,1999,,
+Belleville-Quinte West,Metro area (CMA),Ontario,35522,2000,,
+Belleville-Quinte West,Metro area (CMA),Ontario,35522,2001,,
+Belleville-Quinte West,Metro area (CMA),Ontario,35522,2002,,
+Belleville-Quinte West,Metro area (CMA),Ontario,35522,2003,,
+Belleville-Quinte West,Metro area (CMA),Ontario,35522,2004,,
+Belleville-Quinte West,Metro area (CMA),Ontario,35522,2005,,
+Belleville-Quinte West,Metro area (CMA),Ontario,35522,2006,,
+Belleville-Quinte West,Metro area (CMA),Ontario,35522,2007,,
+Belleville-Quinte West,Metro area (CMA),Ontario,35522,2008,,
+Belleville-Quinte West,Metro area (CMA),Ontario,35522,2009,,
+Belleville-Quinte West,Metro area (CMA),Ontario,35522,2010,,
+Belleville-Quinte West,Metro area (CMA),Ontario,35522,2011,,
+Belleville-Quinte West,Metro area (CMA),Ontario,35522,2012,,
+Belleville-Quinte West,Metro area (CMA),Ontario,35522,2013,,
+Belleville-Quinte West,Metro area (CMA),Ontario,35522,2014,,
+Belleville-Quinte West,Metro area (CMA),Ontario,35522,2015,,
+Belleville-Quinte West,Metro area (CMA),Ontario,35522,2016,1,0.99
+Belleville-Quinte West,Metro area (CMA),Ontario,35522,2017,0,0.00
+Belleville-Quinte West,Metro area (CMA),Ontario,35522,2018,1,0.89
+Belleville-Quinte West,Metro area (CMA),Ontario,35522,2019,4,3.50
+Belleville-Quinte West,Metro area (CMA),Ontario,35522,2020,2,1.72
+Belleville-Quinte West,Metro area (CMA),Ontario,35522,2021,2,1.70
+Belleville-Quinte West,Metro area (CMA),Ontario,35522,2022,1,0.83
+Belleville-Quinte West,Metro area (CMA),Ontario,35522,2023,2,1.64
+Belleville-Quinte West,Metro area (CMA),Ontario,35522,2024,3,2.42
+Belleville-Quinte West,Metro area (CMA),Ontario,35522,2025,1,0.80
+Brantford,Metro area (CMA),Ontario,35543,1981,,
+Brantford,Metro area (CMA),Ontario,35543,1982,,
+Brantford,Metro area (CMA),Ontario,35543,1983,,
+Brantford,Metro area (CMA),Ontario,35543,1984,,
+Brantford,Metro area (CMA),Ontario,35543,1985,,
+Brantford,Metro area (CMA),Ontario,35543,1986,,
+Brantford,Metro area (CMA),Ontario,35543,1987,,
+Brantford,Metro area (CMA),Ontario,35543,1988,,
+Brantford,Metro area (CMA),Ontario,35543,1989,,
+Brantford,Metro area (CMA),Ontario,35543,1990,,
+Brantford,Metro area (CMA),Ontario,35543,1991,,
+Brantford,Metro area (CMA),Ontario,35543,1992,,
+Brantford,Metro area (CMA),Ontario,35543,1993,,
+Brantford,Metro area (CMA),Ontario,35543,1994,,
+Brantford,Metro area (CMA),Ontario,35543,1995,,
+Brantford,Metro area (CMA),Ontario,35543,1996,,
+Brantford,Metro area (CMA),Ontario,35543,1997,,
+Brantford,Metro area (CMA),Ontario,35543,1998,,
+Brantford,Metro area (CMA),Ontario,35543,1999,,
+Brantford,Metro area (CMA),Ontario,35543,2000,,
+Brantford,Metro area (CMA),Ontario,35543,2001,,
+Brantford,Metro area (CMA),Ontario,35543,2002,,
+Brantford,Metro area (CMA),Ontario,35543,2003,,
+Brantford,Metro area (CMA),Ontario,35543,2004,,
+Brantford,Metro area (CMA),Ontario,35543,2005,,
+Brantford,Metro area (CMA),Ontario,35543,2006,2,1.47
+Brantford,Metro area (CMA),Ontario,35543,2007,1,0.73
+Brantford,Metro area (CMA),Ontario,35543,2008,2,1.45
+Brantford,Metro area (CMA),Ontario,35543,2009,2,1.44
+Brantford,Metro area (CMA),Ontario,35543,2010,1,0.72
+Brantford,Metro area (CMA),Ontario,35543,2011,2,1.42
+Brantford,Metro area (CMA),Ontario,35543,2012,0,0.00
+Brantford,Metro area (CMA),Ontario,35543,2013,1,0.71
+Brantford,Metro area (CMA),Ontario,35543,2014,0,0.00
+Brantford,Metro area (CMA),Ontario,35543,2015,0,0.00
+Brantford,Metro area (CMA),Ontario,35543,2016,4,2.76
+Brantford,Metro area (CMA),Ontario,35543,2017,5,3.40
+Brantford,Metro area (CMA),Ontario,35543,2018,5,3.35
+Brantford,Metro area (CMA),Ontario,35543,2019,4,2.63
+Brantford,Metro area (CMA),Ontario,35543,2020,5,3.23
+Brantford,Metro area (CMA),Ontario,35543,2021,5,3.17
+Brantford,Metro area (CMA),Ontario,35543,2022,7,4.30
+Brantford,Metro area (CMA),Ontario,35543,2023,0,0.00
+Brantford,Metro area (CMA),Ontario,35543,2024,4,2.29
+Brantford,Metro area (CMA),Ontario,35543,2025,4,2.25
+Calgary,Metro area (CMA),Alberta,48825,1981,16,2.70
+Calgary,Metro area (CMA),Alberta,48825,1982,13,2.09
+Calgary,Metro area (CMA),Alberta,48825,1983,18,2.89
+Calgary,Metro area (CMA),Alberta,48825,1984,10,1.62
+Calgary,Metro area (CMA),Alberta,48825,1985,16,2.57
+Calgary,Metro area (CMA),Alberta,48825,1986,13,1.88
+Calgary,Metro area (CMA),Alberta,48825,1987,22,3.16
+Calgary,Metro area (CMA),Alberta,48825,1988,13,1.83
+Calgary,Metro area (CMA),Alberta,48825,1989,10,1.37
+Calgary,Metro area (CMA),Alberta,48825,1990,15,2.00
+Calgary,Metro area (CMA),Alberta,48825,1991,19,2.47
+Calgary,Metro area (CMA),Alberta,48825,1992,32,4.07
+Calgary,Metro area (CMA),Alberta,48825,1993,9,1.13
+Calgary,Metro area (CMA),Alberta,48825,1994,17,2.09
+Calgary,Metro area (CMA),Alberta,48825,1995,18,2.16
+Calgary,Metro area (CMA),Alberta,48825,1996,12,1.41
+Calgary,Metro area (CMA),Alberta,48825,1997,9,1.03
+Calgary,Metro area (CMA),Alberta,48825,1998,19,2.09
+Calgary,Metro area (CMA),Alberta,48825,1999,13,1.39
+Calgary,Metro area (CMA),Alberta,48825,2000,16,1.67
+Calgary,Metro area (CMA),Alberta,48825,2001,17,1.73
+Calgary,Metro area (CMA),Alberta,48825,2002,15,1.49
+Calgary,Metro area (CMA),Alberta,48825,2003,11,1.07
+Calgary,Metro area (CMA),Alberta,48825,2004,20,1.88
+Calgary,Metro area (CMA),Alberta,48825,2005,25,2.30
+Calgary,Metro area (CMA),Alberta,48825,2006,27,2.40
+Calgary,Metro area (CMA),Alberta,48825,2007,37,3.19
+Calgary,Metro area (CMA),Alberta,48825,2008,34,2.86
+Calgary,Metro area (CMA),Alberta,48825,2009,25,2.04
+Calgary,Metro area (CMA),Alberta,48825,2010,15,1.20
+Calgary,Metro area (CMA),Alberta,48825,2011,14,1.10
+Calgary,Metro area (CMA),Alberta,48825,2012,20,1.53
+Calgary,Metro area (CMA),Alberta,48825,2013,25,1.84
+Calgary,Metro area (CMA),Alberta,48825,2014,32,2.29
+Calgary,Metro area (CMA),Alberta,48825,2015,40,2.80
+Calgary,Metro area (CMA),Alberta,48825,2016,33,2.27
+Calgary,Metro area (CMA),Alberta,48825,2017,31,2.11
+Calgary,Metro area (CMA),Alberta,48825,2018,20,1.34
+Calgary,Metro area (CMA),Alberta,48825,2019,24,1.58
+Calgary,Metro area (CMA),Alberta,48825,2020,38,2.48
+Calgary,Metro area (CMA),Alberta,48825,2021,23,1.49
+Calgary,Metro area (CMA),Alberta,48825,2022,30,1.89
+Calgary,Metro area (CMA),Alberta,48825,2023,25,1.49
+Calgary,Metro area (CMA),Alberta,48825,2024,23,1.29
+Calgary,Metro area (CMA),Alberta,48825,2025,15,0.82
+Chilliwack,Metro area (CMA),British Columbia,59930,1991,,
+Chilliwack,Metro area (CMA),British Columbia,59930,1992,,
+Chilliwack,Metro area (CMA),British Columbia,59930,1993,,
+Chilliwack,Metro area (CMA),British Columbia,59930,1994,,
+Chilliwack,Metro area (CMA),British Columbia,59930,1995,,
+Chilliwack,Metro area (CMA),British Columbia,59930,1996,,
+Chilliwack,Metro area (CMA),British Columbia,59930,1997,,
+Chilliwack,Metro area (CMA),British Columbia,59930,1998,,
+Chilliwack,Metro area (CMA),British Columbia,59930,1999,,
+Chilliwack,Metro area (CMA),British Columbia,59930,2000,,
+Chilliwack,Metro area (CMA),British Columbia,59930,2001,,
+Chilliwack,Metro area (CMA),British Columbia,59930,2002,,
+Chilliwack,Metro area (CMA),British Columbia,59930,2003,,
+Chilliwack,Metro area (CMA),British Columbia,59930,2004,,
+Chilliwack,Metro area (CMA),British Columbia,59930,2005,,
+Chilliwack,Metro area (CMA),British Columbia,59930,2006,,
+Chilliwack,Metro area (CMA),British Columbia,59930,2007,,
+Chilliwack,Metro area (CMA),British Columbia,59930,2008,,
+Chilliwack,Metro area (CMA),British Columbia,59930,2009,,
+Chilliwack,Metro area (CMA),British Columbia,59930,2010,,
+Chilliwack,Metro area (CMA),British Columbia,59930,2011,,
+Chilliwack,Metro area (CMA),British Columbia,59930,2012,,
+Chilliwack,Metro area (CMA),British Columbia,59930,2013,,
+Chilliwack,Metro area (CMA),British Columbia,59930,2014,,
+Chilliwack,Metro area (CMA),British Columbia,59930,2015,,
+Chilliwack,Metro area (CMA),British Columbia,59930,2016,,
+Chilliwack,Metro area (CMA),British Columbia,59930,2017,,
+Chilliwack,Metro area (CMA),British Columbia,59930,2018,,
+Chilliwack,Metro area (CMA),British Columbia,59930,2019,,
+Chilliwack,Metro area (CMA),British Columbia,59930,2020,,
+Chilliwack,Metro area (CMA),British Columbia,59930,2021,4,3.34
+Chilliwack,Metro area (CMA),British Columbia,59930,2022,3,2.45
+Chilliwack,Metro area (CMA),British Columbia,59930,2023,6,4.82
+Chilliwack,Metro area (CMA),British Columbia,59930,2024,6,4.65
+Chilliwack,Metro area (CMA),British Columbia,59930,2025,3,2.28
+Drummondville,Metro area (CMA),Quebec,24447,1991,,
+Drummondville,Metro area (CMA),Quebec,24447,1992,,
+Drummondville,Metro area (CMA),Quebec,24447,1993,,
+Drummondville,Metro area (CMA),Quebec,24447,1994,,
+Drummondville,Metro area (CMA),Quebec,24447,1995,,
+Drummondville,Metro area (CMA),Quebec,24447,1996,,
+Drummondville,Metro area (CMA),Quebec,24447,1997,,
+Drummondville,Metro area (CMA),Quebec,24447,1998,,
+Drummondville,Metro area (CMA),Quebec,24447,1999,,
+Drummondville,Metro area (CMA),Quebec,24447,2000,,
+Drummondville,Metro area (CMA),Quebec,24447,2001,,
+Drummondville,Metro area (CMA),Quebec,24447,2002,,
+Drummondville,Metro area (CMA),Quebec,24447,2003,,
+Drummondville,Metro area (CMA),Quebec,24447,2004,,
+Drummondville,Metro area (CMA),Quebec,24447,2005,,
+Drummondville,Metro area (CMA),Quebec,24447,2006,,
+Drummondville,Metro area (CMA),Quebec,24447,2007,,
+Drummondville,Metro area (CMA),Quebec,24447,2008,,
+Drummondville,Metro area (CMA),Quebec,24447,2009,,
+Drummondville,Metro area (CMA),Quebec,24447,2010,,
+Drummondville,Metro area (CMA),Quebec,24447,2011,,
+Drummondville,Metro area (CMA),Quebec,24447,2012,,
+Drummondville,Metro area (CMA),Quebec,24447,2013,,
+Drummondville,Metro area (CMA),Quebec,24447,2014,,
+Drummondville,Metro area (CMA),Quebec,24447,2015,,
+Drummondville,Metro area (CMA),Quebec,24447,2016,,
+Drummondville,Metro area (CMA),Quebec,24447,2017,,
+Drummondville,Metro area (CMA),Quebec,24447,2018,,
+Drummondville,Metro area (CMA),Quebec,24447,2019,,
+Drummondville,Metro area (CMA),Quebec,24447,2020,,
+Drummondville,Metro area (CMA),Quebec,24447,2021,0,0.00
+Drummondville,Metro area (CMA),Quebec,24447,2022,0,0.00
+Drummondville,Metro area (CMA),Quebec,24447,2023,0,0.00
+Drummondville,Metro area (CMA),Quebec,24447,2024,0,0.00
+Drummondville,Metro area (CMA),Quebec,24447,2025,0,0.00
+Edmonton,Metro area (CMA),Alberta,48835,1981,23,3.50
+Edmonton,Metro area (CMA),Alberta,48835,1982,21,3.09
+Edmonton,Metro area (CMA),Alberta,48835,1983,25,3.63
+Edmonton,Metro area (CMA),Alberta,48835,1984,22,3.20
+Edmonton,Metro area (CMA),Alberta,48835,1985,19,2.76
+Edmonton,Metro area (CMA),Alberta,48835,1986,23,2.89
+Edmonton,Metro area (CMA),Alberta,48835,1987,29,3.61
+Edmonton,Metro area (CMA),Alberta,48835,1988,32,3.97
+Edmonton,Metro area (CMA),Alberta,48835,1989,31,3.77
+Edmonton,Metro area (CMA),Alberta,48835,1990,29,3.45
+Edmonton,Metro area (CMA),Alberta,48835,1991,25,2.92
+Edmonton,Metro area (CMA),Alberta,48835,1992,34,3.90
+Edmonton,Metro area (CMA),Alberta,48835,1993,27,3.07
+Edmonton,Metro area (CMA),Alberta,48835,1994,24,2.72
+Edmonton,Metro area (CMA),Alberta,48835,1995,20,2.26
+Edmonton,Metro area (CMA),Alberta,48835,1996,20,2.24
+Edmonton,Metro area (CMA),Alberta,48835,1997,27,2.98
+Edmonton,Metro area (CMA),Alberta,48835,1998,22,2.38
+Edmonton,Metro area (CMA),Alberta,48835,1999,22,2.34
+Edmonton,Metro area (CMA),Alberta,48835,2000,19,1.99
+Edmonton,Metro area (CMA),Alberta,48835,2001,25,2.57
+Edmonton,Metro area (CMA),Alberta,48835,2002,27,2.73
+Edmonton,Metro area (CMA),Alberta,48835,2003,22,2.20
+Edmonton,Metro area (CMA),Alberta,48835,2004,34,3.32
+Edmonton,Metro area (CMA),Alberta,48835,2005,44,4.19
+Edmonton,Metro area (CMA),Alberta,48835,2006,39,3.60
+Edmonton,Metro area (CMA),Alberta,48835,2007,36,3.23
+Edmonton,Metro area (CMA),Alberta,48835,2008,40,3.50
+Edmonton,Metro area (CMA),Alberta,48835,2009,30,2.57
+Edmonton,Metro area (CMA),Alberta,48835,2010,31,2.60
+Edmonton,Metro area (CMA),Alberta,48835,2011,53,4.37
+Edmonton,Metro area (CMA),Alberta,48835,2012,33,2.66
+Edmonton,Metro area (CMA),Alberta,48835,2013,27,2.11
+Edmonton,Metro area (CMA),Alberta,48835,2014,40,3.03
+Edmonton,Metro area (CMA),Alberta,48835,2015,38,2.83
+Edmonton,Metro area (CMA),Alberta,48835,2016,47,3.43
+Edmonton,Metro area (CMA),Alberta,48835,2017,49,3.51
+Edmonton,Metro area (CMA),Alberta,48835,2018,38,2.68
+Edmonton,Metro area (CMA),Alberta,48835,2019,32,2.21
+Edmonton,Metro area (CMA),Alberta,48835,2020,49,3.34
+Edmonton,Metro area (CMA),Alberta,48835,2021,51,3.45
+Edmonton,Metro area (CMA),Alberta,48835,2022,36,2.39
+Edmonton,Metro area (CMA),Alberta,48835,2023,49,3.13
+Edmonton,Metro area (CMA),Alberta,48835,2024,36,2.18
+Edmonton,Metro area (CMA),Alberta,48835,2025,32,1.88
+Fredericton,Metro area (CMA),New Brunswick,13320,1991,,
+Fredericton,Metro area (CMA),New Brunswick,13320,1992,,
+Fredericton,Metro area (CMA),New Brunswick,13320,1993,,
+Fredericton,Metro area (CMA),New Brunswick,13320,1994,,
+Fredericton,Metro area (CMA),New Brunswick,13320,1995,,
+Fredericton,Metro area (CMA),New Brunswick,13320,1996,,
+Fredericton,Metro area (CMA),New Brunswick,13320,1997,,
+Fredericton,Metro area (CMA),New Brunswick,13320,1998,,
+Fredericton,Metro area (CMA),New Brunswick,13320,1999,,
+Fredericton,Metro area (CMA),New Brunswick,13320,2000,,
+Fredericton,Metro area (CMA),New Brunswick,13320,2001,,
+Fredericton,Metro area (CMA),New Brunswick,13320,2002,,
+Fredericton,Metro area (CMA),New Brunswick,13320,2003,,
+Fredericton,Metro area (CMA),New Brunswick,13320,2004,,
+Fredericton,Metro area (CMA),New Brunswick,13320,2005,,
+Fredericton,Metro area (CMA),New Brunswick,13320,2006,,
+Fredericton,Metro area (CMA),New Brunswick,13320,2007,,
+Fredericton,Metro area (CMA),New Brunswick,13320,2008,,
+Fredericton,Metro area (CMA),New Brunswick,13320,2009,,
+Fredericton,Metro area (CMA),New Brunswick,13320,2010,,
+Fredericton,Metro area (CMA),New Brunswick,13320,2011,,
+Fredericton,Metro area (CMA),New Brunswick,13320,2012,,
+Fredericton,Metro area (CMA),New Brunswick,13320,2013,,
+Fredericton,Metro area (CMA),New Brunswick,13320,2014,,
+Fredericton,Metro area (CMA),New Brunswick,13320,2015,,
+Fredericton,Metro area (CMA),New Brunswick,13320,2016,,
+Fredericton,Metro area (CMA),New Brunswick,13320,2017,,
+Fredericton,Metro area (CMA),New Brunswick,13320,2018,,
+Fredericton,Metro area (CMA),New Brunswick,13320,2019,,
+Fredericton,Metro area (CMA),New Brunswick,13320,2020,,
+Fredericton,Metro area (CMA),New Brunswick,13320,2021,1,0.84
+Fredericton,Metro area (CMA),New Brunswick,13320,2022,1,0.83
+Fredericton,Metro area (CMA),New Brunswick,13320,2023,1,0.81
+Fredericton,Metro area (CMA),New Brunswick,13320,2024,5,3.79
+Fredericton,Metro area (CMA),New Brunswick,13320,2025,2,1.47
+Greater Sudbury,Metro area (CMA),Ontario,35580,1981,4,2.67
+Greater Sudbury,Metro area (CMA),Ontario,35580,1982,1,0.67
+Greater Sudbury,Metro area (CMA),Ontario,35580,1983,5,3.39
+Greater Sudbury,Metro area (CMA),Ontario,35580,1984,2,1.37
+Greater Sudbury,Metro area (CMA),Ontario,35580,1985,1,0.69
+Greater Sudbury,Metro area (CMA),Ontario,35580,1986,2,1.31
+Greater Sudbury,Metro area (CMA),Ontario,35580,1987,11,7.19
+Greater Sudbury,Metro area (CMA),Ontario,35580,1988,3,1.95
+Greater Sudbury,Metro area (CMA),Ontario,35580,1989,1,0.64
+Greater Sudbury,Metro area (CMA),Ontario,35580,1990,6,3.75
+Greater Sudbury,Metro area (CMA),Ontario,35580,1991,7,4.28
+Greater Sudbury,Metro area (CMA),Ontario,35580,1992,6,3.61
+Greater Sudbury,Metro area (CMA),Ontario,35580,1993,3,1.80
+Greater Sudbury,Metro area (CMA),Ontario,35580,1994,3,1.80
+Greater Sudbury,Metro area (CMA),Ontario,35580,1995,4,2.40
+Greater Sudbury,Metro area (CMA),Ontario,35580,1996,4,2.36
+Greater Sudbury,Metro area (CMA),Ontario,35580,1997,2,1.19
+Greater Sudbury,Metro area (CMA),Ontario,35580,1998,3,1.80
+Greater Sudbury,Metro area (CMA),Ontario,35580,1999,4,2.45
+Greater Sudbury,Metro area (CMA),Ontario,35580,2000,1,0.62
+Greater Sudbury,Metro area (CMA),Ontario,35580,2001,5,3.10
+Greater Sudbury,Metro area (CMA),Ontario,35580,2002,2,1.24
+Greater Sudbury,Metro area (CMA),Ontario,35580,2003,1,0.62
+Greater Sudbury,Metro area (CMA),Ontario,35580,2004,0,0.00
+Greater Sudbury,Metro area (CMA),Ontario,35580,2005,2,1.23
+Greater Sudbury,Metro area (CMA),Ontario,35580,2006,2,1.22
+Greater Sudbury,Metro area (CMA),Ontario,35580,2007,4,2.43
+Greater Sudbury,Metro area (CMA),Ontario,35580,2008,2,1.21
+Greater Sudbury,Metro area (CMA),Ontario,35580,2009,4,2.42
+Greater Sudbury,Metro area (CMA),Ontario,35580,2010,4,2.43
+Greater Sudbury,Metro area (CMA),Ontario,35580,2011,0,0.00
+Greater Sudbury,Metro area (CMA),Ontario,35580,2012,1,0.61
+Greater Sudbury,Metro area (CMA),Ontario,35580,2013,1,0.60
+Greater Sudbury,Metro area (CMA),Ontario,35580,2014,1,0.60
+Greater Sudbury,Metro area (CMA),Ontario,35580,2015,2,1.21
+Greater Sudbury,Metro area (CMA),Ontario,35580,2016,0,0.00
+Greater Sudbury,Metro area (CMA),Ontario,35580,2017,1,0.60
+Greater Sudbury,Metro area (CMA),Ontario,35580,2018,1,0.59
+Greater Sudbury,Metro area (CMA),Ontario,35580,2019,3,1.76
+Greater Sudbury,Metro area (CMA),Ontario,35580,2020,5,2.91
+Greater Sudbury,Metro area (CMA),Ontario,35580,2021,6,3.30
+Greater Sudbury,Metro area (CMA),Ontario,35580,2022,11,5.96
+Greater Sudbury,Metro area (CMA),Ontario,35580,2023,5,2.64
+Greater Sudbury,Metro area (CMA),Ontario,35580,2024,2,1.02
+Greater Sudbury,Metro area (CMA),Ontario,35580,2025,8,4.05
+Guelph,Metro area (CMA),Ontario,35550,1981,,
+Guelph,Metro area (CMA),Ontario,35550,1982,,
+Guelph,Metro area (CMA),Ontario,35550,1983,,
+Guelph,Metro area (CMA),Ontario,35550,1984,,
+Guelph,Metro area (CMA),Ontario,35550,1985,,
+Guelph,Metro area (CMA),Ontario,35550,1986,,
+Guelph,Metro area (CMA),Ontario,35550,1987,,
+Guelph,Metro area (CMA),Ontario,35550,1988,,
+Guelph,Metro area (CMA),Ontario,35550,1989,,
+Guelph,Metro area (CMA),Ontario,35550,1990,,
+Guelph,Metro area (CMA),Ontario,35550,1991,,
+Guelph,Metro area (CMA),Ontario,35550,1992,,
+Guelph,Metro area (CMA),Ontario,35550,1993,,
+Guelph,Metro area (CMA),Ontario,35550,1994,,
+Guelph,Metro area (CMA),Ontario,35550,1995,,
+Guelph,Metro area (CMA),Ontario,35550,1996,,
+Guelph,Metro area (CMA),Ontario,35550,1997,,
+Guelph,Metro area (CMA),Ontario,35550,1998,,
+Guelph,Metro area (CMA),Ontario,35550,1999,,
+Guelph,Metro area (CMA),Ontario,35550,2000,,
+Guelph,Metro area (CMA),Ontario,35550,2001,,
+Guelph,Metro area (CMA),Ontario,35550,2002,,
+Guelph,Metro area (CMA),Ontario,35550,2003,,
+Guelph,Metro area (CMA),Ontario,35550,2004,,
+Guelph,Metro area (CMA),Ontario,35550,2005,,
+Guelph,Metro area (CMA),Ontario,35550,2006,2,1.67
+Guelph,Metro area (CMA),Ontario,35550,2007,1,0.83
+Guelph,Metro area (CMA),Ontario,35550,2008,0,0.00
+Guelph,Metro area (CMA),Ontario,35550,2009,1,0.81
+Guelph,Metro area (CMA),Ontario,35550,2010,0,0.00
+Guelph,Metro area (CMA),Ontario,35550,2011,1,0.80
+Guelph,Metro area (CMA),Ontario,35550,2012,1,0.78
+Guelph,Metro area (CMA),Ontario,35550,2013,0,0.00
+Guelph,Metro area (CMA),Ontario,35550,2014,3,2.29
+Guelph,Metro area (CMA),Ontario,35550,2015,2,1.51
+Guelph,Metro area (CMA),Ontario,35550,2016,1,0.73
+Guelph,Metro area (CMA),Ontario,35550,2017,1,0.72
+Guelph,Metro area (CMA),Ontario,35550,2018,1,0.71
+Guelph,Metro area (CMA),Ontario,35550,2019,0,0.00
+Guelph,Metro area (CMA),Ontario,35550,2020,3,2.02
+Guelph,Metro area (CMA),Ontario,35550,2021,0,0.00
+Guelph,Metro area (CMA),Ontario,35550,2022,2,1.31
+Guelph,Metro area (CMA),Ontario,35550,2023,4,2.56
+Guelph,Metro area (CMA),Ontario,35550,2024,3,1.88
+Guelph,Metro area (CMA),Ontario,35550,2025,1,0.62
+Halifax,Metro area (CMA),Nova Scotia,12205,1981,4,1.44
+Halifax,Metro area (CMA),Nova Scotia,12205,1982,3,1.07
+Halifax,Metro area (CMA),Nova Scotia,12205,1983,1,0.35
+Halifax,Metro area (CMA),Nova Scotia,12205,1984,6,2.09
+Halifax,Metro area (CMA),Nova Scotia,12205,1985,9,3.07
+Halifax,Metro area (CMA),Nova Scotia,12205,1986,5,1.65
+Halifax,Metro area (CMA),Nova Scotia,12205,1987,9,2.93
+Halifax,Metro area (CMA),Nova Scotia,12205,1988,9,2.89
+Halifax,Metro area (CMA),Nova Scotia,12205,1989,5,1.58
+Halifax,Metro area (CMA),Nova Scotia,12205,1990,3,0.93
+Halifax,Metro area (CMA),Nova Scotia,12205,1991,9,2.75
+Halifax,Metro area (CMA),Nova Scotia,12205,1992,8,2.41
+Halifax,Metro area (CMA),Nova Scotia,12205,1993,7,2.09
+Halifax,Metro area (CMA),Nova Scotia,12205,1994,8,2.36
+Halifax,Metro area (CMA),Nova Scotia,12205,1995,6,1.75
+Halifax,Metro area (CMA),Nova Scotia,12205,1996,5,1.50
+Halifax,Metro area (CMA),Nova Scotia,12205,1997,10,2.96
+Halifax,Metro area (CMA),Nova Scotia,12205,1998,12,3.52
+Halifax,Metro area (CMA),Nova Scotia,12205,1999,7,2.03
+Halifax,Metro area (CMA),Nova Scotia,12205,2000,8,2.18
+Halifax,Metro area (CMA),Nova Scotia,12205,2001,3,0.81
+Halifax,Metro area (CMA),Nova Scotia,12205,2002,5,1.34
+Halifax,Metro area (CMA),Nova Scotia,12205,2003,3,0.80
+Halifax,Metro area (CMA),Nova Scotia,12205,2004,9,2.36
+Halifax,Metro area (CMA),Nova Scotia,12205,2005,11,2.88
+Halifax,Metro area (CMA),Nova Scotia,12205,2006,6,1.56
+Halifax,Metro area (CMA),Nova Scotia,12205,2007,7,1.81
+Halifax,Metro area (CMA),Nova Scotia,12205,2008,7,1.79
+Halifax,Metro area (CMA),Nova Scotia,12205,2009,12,3.05
+Halifax,Metro area (CMA),Nova Scotia,12205,2010,12,3.01
+Halifax,Metro area (CMA),Nova Scotia,12205,2011,18,4.48
+Halifax,Metro area (CMA),Nova Scotia,12205,2012,12,2.97
+Halifax,Metro area (CMA),Nova Scotia,12205,2013,6,1.48
+Halifax,Metro area (CMA),Nova Scotia,12205,2014,5,1.23
+Halifax,Metro area (CMA),Nova Scotia,12205,2015,8,1.96
+Halifax,Metro area (CMA),Nova Scotia,12205,2016,12,2.90
+Halifax,Metro area (CMA),Nova Scotia,12205,2017,8,1.90
+Halifax,Metro area (CMA),Nova Scotia,12205,2018,7,1.63
+Halifax,Metro area (CMA),Nova Scotia,12205,2019,3,0.68
+Halifax,Metro area (CMA),Nova Scotia,12205,2020,9,2.00
+Halifax,Metro area (CMA),Nova Scotia,12205,2021,11,2.28
+Halifax,Metro area (CMA),Nova Scotia,12205,2022,11,2.21
+Halifax,Metro area (CMA),Nova Scotia,12205,2023,8,1.55
+Halifax,Metro area (CMA),Nova Scotia,12205,2024,11,2.05
+Halifax,Metro area (CMA),Nova Scotia,12205,2025,11,2.02
+Hamilton,Metro area (CMA),Ontario,35537,1981,18,3.32
+Hamilton,Metro area (CMA),Ontario,35537,1982,9,1.65
+Hamilton,Metro area (CMA),Ontario,35537,1983,22,4.02
+Hamilton,Metro area (CMA),Ontario,35537,1984,13,2.36
+Hamilton,Metro area (CMA),Ontario,35537,1985,14,2.53
+Hamilton,Metro area (CMA),Ontario,35537,1986,12,2.09
+Hamilton,Metro area (CMA),Ontario,35537,1987,7,1.19
+Hamilton,Metro area (CMA),Ontario,35537,1988,13,2.19
+Hamilton,Metro area (CMA),Ontario,35537,1989,9,1.48
+Hamilton,Metro area (CMA),Ontario,35537,1990,10,1.63
+Hamilton,Metro area (CMA),Ontario,35537,1991,16,2.57
+Hamilton,Metro area (CMA),Ontario,35537,1992,13,2.07
+Hamilton,Metro area (CMA),Ontario,35537,1993,8,1.27
+Hamilton,Metro area (CMA),Ontario,35537,1994,13,2.04
+Hamilton,Metro area (CMA),Ontario,35537,1995,19,2.95
+Hamilton,Metro area (CMA),Ontario,35537,1996,10,1.61
+Hamilton,Metro area (CMA),Ontario,35537,1997,11,1.74
+Hamilton,Metro area (CMA),Ontario,35537,1998,6,0.94
+Hamilton,Metro area (CMA),Ontario,35537,1999,16,2.47
+Hamilton,Metro area (CMA),Ontario,35537,2000,9,1.37
+Hamilton,Metro area (CMA),Ontario,35537,2001,12,1.80
+Hamilton,Metro area (CMA),Ontario,35537,2002,11,1.63
+Hamilton,Metro area (CMA),Ontario,35537,2003,8,1.17
+Hamilton,Metro area (CMA),Ontario,35537,2004,9,1.29
+Hamilton,Metro area (CMA),Ontario,35537,2005,10,1.42
+Hamilton,Metro area (CMA),Ontario,35537,2006,7,1.01
+Hamilton,Metro area (CMA),Ontario,35537,2007,10,1.43
+Hamilton,Metro area (CMA),Ontario,35537,2008,6,0.86
+Hamilton,Metro area (CMA),Ontario,35537,2009,8,1.13
+Hamilton,Metro area (CMA),Ontario,35537,2010,11,1.55
+Hamilton,Metro area (CMA),Ontario,35537,2011,6,0.84
+Hamilton,Metro area (CMA),Ontario,35537,2012,6,0.83
+Hamilton,Metro area (CMA),Ontario,35537,2013,14,1.92
+Hamilton,Metro area (CMA),Ontario,35537,2014,9,1.22
+Hamilton,Metro area (CMA),Ontario,35537,2015,6,0.81
+Hamilton,Metro area (CMA),Ontario,35537,2016,12,1.62
+Hamilton,Metro area (CMA),Ontario,35537,2017,11,1.46
+Hamilton,Metro area (CMA),Ontario,35537,2018,9,1.19
+Hamilton,Metro area (CMA),Ontario,35537,2019,13,1.69
+Hamilton,Metro area (CMA),Ontario,35537,2020,18,2.29
+Hamilton,Metro area (CMA),Ontario,35537,2021,20,2.54
+Hamilton,Metro area (CMA),Ontario,35537,2022,5,0.63
+Hamilton,Metro area (CMA),Ontario,35537,2023,11,1.35
+Hamilton,Metro area (CMA),Ontario,35537,2024,11,1.32
+Hamilton,Metro area (CMA),Ontario,35537,2025,8,0.95
+Kamloops,Metro area (CMA),British Columbia,59925,1991,,
+Kamloops,Metro area (CMA),British Columbia,59925,1992,,
+Kamloops,Metro area (CMA),British Columbia,59925,1993,,
+Kamloops,Metro area (CMA),British Columbia,59925,1994,,
+Kamloops,Metro area (CMA),British Columbia,59925,1995,,
+Kamloops,Metro area (CMA),British Columbia,59925,1996,,
+Kamloops,Metro area (CMA),British Columbia,59925,1997,,
+Kamloops,Metro area (CMA),British Columbia,59925,1998,,
+Kamloops,Metro area (CMA),British Columbia,59925,1999,,
+Kamloops,Metro area (CMA),British Columbia,59925,2000,,
+Kamloops,Metro area (CMA),British Columbia,59925,2001,,
+Kamloops,Metro area (CMA),British Columbia,59925,2002,,
+Kamloops,Metro area (CMA),British Columbia,59925,2003,,
+Kamloops,Metro area (CMA),British Columbia,59925,2004,,
+Kamloops,Metro area (CMA),British Columbia,59925,2005,,
+Kamloops,Metro area (CMA),British Columbia,59925,2006,,
+Kamloops,Metro area (CMA),British Columbia,59925,2007,,
+Kamloops,Metro area (CMA),British Columbia,59925,2008,,
+Kamloops,Metro area (CMA),British Columbia,59925,2009,,
+Kamloops,Metro area (CMA),British Columbia,59925,2010,,
+Kamloops,Metro area (CMA),British Columbia,59925,2011,,
+Kamloops,Metro area (CMA),British Columbia,59925,2012,,
+Kamloops,Metro area (CMA),British Columbia,59925,2013,,
+Kamloops,Metro area (CMA),British Columbia,59925,2014,,
+Kamloops,Metro area (CMA),British Columbia,59925,2015,,
+Kamloops,Metro area (CMA),British Columbia,59925,2016,,
+Kamloops,Metro area (CMA),British Columbia,59925,2017,,
+Kamloops,Metro area (CMA),British Columbia,59925,2018,,
+Kamloops,Metro area (CMA),British Columbia,59925,2019,,
+Kamloops,Metro area (CMA),British Columbia,59925,2020,,
+Kamloops,Metro area (CMA),British Columbia,59925,2021,2,1.71
+Kamloops,Metro area (CMA),British Columbia,59925,2022,3,2.51
+Kamloops,Metro area (CMA),British Columbia,59925,2023,4,3.27
+Kamloops,Metro area (CMA),British Columbia,59925,2024,1,0.81
+Kamloops,Metro area (CMA),British Columbia,59925,2025,4,3.22
+Kelowna,Metro area (CMA),British Columbia,59915,1981,,
+Kelowna,Metro area (CMA),British Columbia,59915,1982,,
+Kelowna,Metro area (CMA),British Columbia,59915,1983,,
+Kelowna,Metro area (CMA),British Columbia,59915,1984,,
+Kelowna,Metro area (CMA),British Columbia,59915,1985,,
+Kelowna,Metro area (CMA),British Columbia,59915,1986,,
+Kelowna,Metro area (CMA),British Columbia,59915,1987,,
+Kelowna,Metro area (CMA),British Columbia,59915,1988,,
+Kelowna,Metro area (CMA),British Columbia,59915,1989,,
+Kelowna,Metro area (CMA),British Columbia,59915,1990,,
+Kelowna,Metro area (CMA),British Columbia,59915,1991,,
+Kelowna,Metro area (CMA),British Columbia,59915,1992,,
+Kelowna,Metro area (CMA),British Columbia,59915,1993,,
+Kelowna,Metro area (CMA),British Columbia,59915,1994,,
+Kelowna,Metro area (CMA),British Columbia,59915,1995,,
+Kelowna,Metro area (CMA),British Columbia,59915,1996,,
+Kelowna,Metro area (CMA),British Columbia,59915,1997,,
+Kelowna,Metro area (CMA),British Columbia,59915,1998,,
+Kelowna,Metro area (CMA),British Columbia,59915,1999,,
+Kelowna,Metro area (CMA),British Columbia,59915,2000,,
+Kelowna,Metro area (CMA),British Columbia,59915,2001,,
+Kelowna,Metro area (CMA),British Columbia,59915,2002,,
+Kelowna,Metro area (CMA),British Columbia,59915,2003,,
+Kelowna,Metro area (CMA),British Columbia,59915,2004,,
+Kelowna,Metro area (CMA),British Columbia,59915,2005,,
+Kelowna,Metro area (CMA),British Columbia,59915,2006,3,1.80
+Kelowna,Metro area (CMA),British Columbia,59915,2007,3,1.75
+Kelowna,Metro area (CMA),British Columbia,59915,2008,6,3.43
+Kelowna,Metro area (CMA),British Columbia,59915,2009,3,1.68
+Kelowna,Metro area (CMA),British Columbia,59915,2010,3,1.65
+Kelowna,Metro area (CMA),British Columbia,59915,2011,2,1.10
+Kelowna,Metro area (CMA),British Columbia,59915,2012,3,1.62
+Kelowna,Metro area (CMA),British Columbia,59915,2013,3,1.60
+Kelowna,Metro area (CMA),British Columbia,59915,2014,3,1.56
+Kelowna,Metro area (CMA),British Columbia,59915,2015,3,1.52
+Kelowna,Metro area (CMA),British Columbia,59915,2016,7,3.46
+Kelowna,Metro area (CMA),British Columbia,59915,2017,6,2.89
+Kelowna,Metro area (CMA),British Columbia,59915,2018,3,1.41
+Kelowna,Metro area (CMA),British Columbia,59915,2019,1,0.46
+Kelowna,Metro area (CMA),British Columbia,59915,2020,3,1.33
+Kelowna,Metro area (CMA),British Columbia,59915,2021,4,1.73
+Kelowna,Metro area (CMA),British Columbia,59915,2022,8,3.36
+Kelowna,Metro area (CMA),British Columbia,59915,2023,5,2.04
+Kelowna,Metro area (CMA),British Columbia,59915,2024,2,0.80
+Kelowna,Metro area (CMA),British Columbia,59915,2025,4,1.58
+Kingston,Metro area (CMA),Ontario,35521,1981,,
+Kingston,Metro area (CMA),Ontario,35521,1982,,
+Kingston,Metro area (CMA),Ontario,35521,1983,,
+Kingston,Metro area (CMA),Ontario,35521,1984,,
+Kingston,Metro area (CMA),Ontario,35521,1985,,
+Kingston,Metro area (CMA),Ontario,35521,1986,,
+Kingston,Metro area (CMA),Ontario,35521,1987,,
+Kingston,Metro area (CMA),Ontario,35521,1988,,
+Kingston,Metro area (CMA),Ontario,35521,1989,,
+Kingston,Metro area (CMA),Ontario,35521,1990,,
+Kingston,Metro area (CMA),Ontario,35521,1991,,
+Kingston,Metro area (CMA),Ontario,35521,1992,,
+Kingston,Metro area (CMA),Ontario,35521,1993,,
+Kingston,Metro area (CMA),Ontario,35521,1994,,
+Kingston,Metro area (CMA),Ontario,35521,1995,,
+Kingston,Metro area (CMA),Ontario,35521,1996,,
+Kingston,Metro area (CMA),Ontario,35521,1997,,
+Kingston,Metro area (CMA),Ontario,35521,1998,,
+Kingston,Metro area (CMA),Ontario,35521,1999,,
+Kingston,Metro area (CMA),Ontario,35521,2000,,
+Kingston,Metro area (CMA),Ontario,35521,2001,2,1.33
+Kingston,Metro area (CMA),Ontario,35521,2002,3,1.97
+Kingston,Metro area (CMA),Ontario,35521,2003,5,3.25
+Kingston,Metro area (CMA),Ontario,35521,2004,0,0.00
+Kingston,Metro area (CMA),Ontario,35521,2005,5,3.21
+Kingston,Metro area (CMA),Ontario,35521,2006,2,1.28
+Kingston,Metro area (CMA),Ontario,35521,2007,1,0.64
+Kingston,Metro area (CMA),Ontario,35521,2008,1,0.63
+Kingston,Metro area (CMA),Ontario,35521,2009,4,2.51
+Kingston,Metro area (CMA),Ontario,35521,2010,3,1.86
+Kingston,Metro area (CMA),Ontario,35521,2011,0,0.00
+Kingston,Metro area (CMA),Ontario,35521,2012,0,0.00
+Kingston,Metro area (CMA),Ontario,35521,2013,1,0.62
+Kingston,Metro area (CMA),Ontario,35521,2014,0,0.00
+Kingston,Metro area (CMA),Ontario,35521,2015,3,1.84
+Kingston,Metro area (CMA),Ontario,35521,2016,0,0.00
+Kingston,Metro area (CMA),Ontario,35521,2017,1,0.60
+Kingston,Metro area (CMA),Ontario,35521,2018,4,2.33
+Kingston,Metro area (CMA),Ontario,35521,2019,3,1.72
+Kingston,Metro area (CMA),Ontario,35521,2020,3,1.70
+Kingston,Metro area (CMA),Ontario,35521,2021,4,2.25
+Kingston,Metro area (CMA),Ontario,35521,2022,8,4.39
+Kingston,Metro area (CMA),Ontario,35521,2023,0,0.00
+Kingston,Metro area (CMA),Ontario,35521,2024,6,3.16
+Kingston,Metro area (CMA),Ontario,35521,2025,4,2.10
+Kitchener-Cambridge-Waterloo,Metro area (CMA),Ontario,35541,1981,3,1.04
+Kitchener-Cambridge-Waterloo,Metro area (CMA),Ontario,35541,1982,9,3.08
+Kitchener-Cambridge-Waterloo,Metro area (CMA),Ontario,35541,1983,4,1.36
+Kitchener-Cambridge-Waterloo,Metro area (CMA),Ontario,35541,1984,6,2.01
+Kitchener-Cambridge-Waterloo,Metro area (CMA),Ontario,35541,1985,7,2.30
+Kitchener-Cambridge-Waterloo,Metro area (CMA),Ontario,35541,1986,4,1.25
+Kitchener-Cambridge-Waterloo,Metro area (CMA),Ontario,35541,1987,5,1.51
+Kitchener-Cambridge-Waterloo,Metro area (CMA),Ontario,35541,1988,6,1.76
+Kitchener-Cambridge-Waterloo,Metro area (CMA),Ontario,35541,1989,4,1.13
+Kitchener-Cambridge-Waterloo,Metro area (CMA),Ontario,35541,1990,2,0.55
+Kitchener-Cambridge-Waterloo,Metro area (CMA),Ontario,35541,1991,11,2.82
+Kitchener-Cambridge-Waterloo,Metro area (CMA),Ontario,35541,1992,7,1.76
+Kitchener-Cambridge-Waterloo,Metro area (CMA),Ontario,35541,1993,8,1.98
+Kitchener-Cambridge-Waterloo,Metro area (CMA),Ontario,35541,1994,3,0.73
+Kitchener-Cambridge-Waterloo,Metro area (CMA),Ontario,35541,1995,3,0.72
+Kitchener-Cambridge-Waterloo,Metro area (CMA),Ontario,35541,1996,6,1.44
+Kitchener-Cambridge-Waterloo,Metro area (CMA),Ontario,35541,1997,3,0.71
+Kitchener-Cambridge-Waterloo,Metro area (CMA),Ontario,35541,1998,7,1.62
+Kitchener-Cambridge-Waterloo,Metro area (CMA),Ontario,35541,1999,2,0.46
+Kitchener-Cambridge-Waterloo,Metro area (CMA),Ontario,35541,2000,8,1.79
+Kitchener-Cambridge-Waterloo,Metro area (CMA),Ontario,35541,2001,6,1.31
+Kitchener-Cambridge-Waterloo,Metro area (CMA),Ontario,35541,2002,3,0.65
+Kitchener-Cambridge-Waterloo,Metro area (CMA),Ontario,35541,2003,1,0.21
+Kitchener-Cambridge-Waterloo,Metro area (CMA),Ontario,35541,2004,6,1.25
+Kitchener-Cambridge-Waterloo,Metro area (CMA),Ontario,35541,2005,7,1.43
+Kitchener-Cambridge-Waterloo,Metro area (CMA),Ontario,35541,2006,2,0.40
+Kitchener-Cambridge-Waterloo,Metro area (CMA),Ontario,35541,2007,8,1.59
+Kitchener-Cambridge-Waterloo,Metro area (CMA),Ontario,35541,2008,4,0.79
+Kitchener-Cambridge-Waterloo,Metro area (CMA),Ontario,35541,2009,4,0.78
+Kitchener-Cambridge-Waterloo,Metro area (CMA),Ontario,35541,2010,4,0.77
+Kitchener-Cambridge-Waterloo,Metro area (CMA),Ontario,35541,2011,7,1.34
+Kitchener-Cambridge-Waterloo,Metro area (CMA),Ontario,35541,2012,4,0.76
+Kitchener-Cambridge-Waterloo,Metro area (CMA),Ontario,35541,2013,8,1.50
+Kitchener-Cambridge-Waterloo,Metro area (CMA),Ontario,35541,2014,3,0.56
+Kitchener-Cambridge-Waterloo,Metro area (CMA),Ontario,35541,2015,6,1.11
+Kitchener-Cambridge-Waterloo,Metro area (CMA),Ontario,35541,2016,6,1.08
+Kitchener-Cambridge-Waterloo,Metro area (CMA),Ontario,35541,2017,5,0.88
+Kitchener-Cambridge-Waterloo,Metro area (CMA),Ontario,35541,2018,7,1.21
+Kitchener-Cambridge-Waterloo,Metro area (CMA),Ontario,35541,2019,5,0.84
+Kitchener-Cambridge-Waterloo,Metro area (CMA),Ontario,35541,2020,8,1.32
+Kitchener-Cambridge-Waterloo,Metro area (CMA),Ontario,35541,2021,2,0.33
+Kitchener-Cambridge-Waterloo,Metro area (CMA),Ontario,35541,2022,7,1.09
+Kitchener-Cambridge-Waterloo,Metro area (CMA),Ontario,35541,2023,5,0.74
+Kitchener-Cambridge-Waterloo,Metro area (CMA),Ontario,35541,2024,5,0.70
+Kitchener-Cambridge-Waterloo,Metro area (CMA),Ontario,35541,2025,4,0.56
+Lethbridge,Metro area (CMA),Alberta,48810,1991,,
+Lethbridge,Metro area (CMA),Alberta,48810,1992,,
+Lethbridge,Metro area (CMA),Alberta,48810,1993,,
+Lethbridge,Metro area (CMA),Alberta,48810,1994,,
+Lethbridge,Metro area (CMA),Alberta,48810,1995,,
+Lethbridge,Metro area (CMA),Alberta,48810,1996,,
+Lethbridge,Metro area (CMA),Alberta,48810,1997,,
+Lethbridge,Metro area (CMA),Alberta,48810,1998,,
+Lethbridge,Metro area (CMA),Alberta,48810,1999,,
+Lethbridge,Metro area (CMA),Alberta,48810,2000,,
+Lethbridge,Metro area (CMA),Alberta,48810,2001,,
+Lethbridge,Metro area (CMA),Alberta,48810,2002,,
+Lethbridge,Metro area (CMA),Alberta,48810,2003,,
+Lethbridge,Metro area (CMA),Alberta,48810,2004,,
+Lethbridge,Metro area (CMA),Alberta,48810,2005,,
+Lethbridge,Metro area (CMA),Alberta,48810,2006,,
+Lethbridge,Metro area (CMA),Alberta,48810,2007,,
+Lethbridge,Metro area (CMA),Alberta,48810,2008,,
+Lethbridge,Metro area (CMA),Alberta,48810,2009,,
+Lethbridge,Metro area (CMA),Alberta,48810,2010,,
+Lethbridge,Metro area (CMA),Alberta,48810,2011,,
+Lethbridge,Metro area (CMA),Alberta,48810,2012,,
+Lethbridge,Metro area (CMA),Alberta,48810,2013,,
+Lethbridge,Metro area (CMA),Alberta,48810,2014,,
+Lethbridge,Metro area (CMA),Alberta,48810,2015,,
+Lethbridge,Metro area (CMA),Alberta,48810,2016,4,3.34
+Lethbridge,Metro area (CMA),Alberta,48810,2017,2,1.65
+Lethbridge,Metro area (CMA),Alberta,48810,2018,0,0.00
+Lethbridge,Metro area (CMA),Alberta,48810,2019,0,0.00
+Lethbridge,Metro area (CMA),Alberta,48810,2020,3,2.38
+Lethbridge,Metro area (CMA),Alberta,48810,2021,1,0.78
+Lethbridge,Metro area (CMA),Alberta,48810,2022,3,2.30
+Lethbridge,Metro area (CMA),Alberta,48810,2023,1,0.75
+Lethbridge,Metro area (CMA),Alberta,48810,2024,1,0.72
+Lethbridge,Metro area (CMA),Alberta,48810,2025,2,1.41
+London,Metro area (CMA),Ontario,35555,1981,6,2.11
+London,Metro area (CMA),Ontario,35555,1982,3,1.05
+London,Metro area (CMA),Ontario,35555,1983,5,1.74
+London,Metro area (CMA),Ontario,35555,1984,6,2.06
+London,Metro area (CMA),Ontario,35555,1985,7,2.37
+London,Metro area (CMA),Ontario,35555,1986,1,0.28
+London,Metro area (CMA),Ontario,35555,1987,5,1.39
+London,Metro area (CMA),Ontario,35555,1988,3,0.82
+London,Metro area (CMA),Ontario,35555,1989,4,1.06
+London,Metro area (CMA),Ontario,35555,1990,6,1.55
+London,Metro area (CMA),Ontario,35555,1991,2,0.51
+London,Metro area (CMA),Ontario,35555,1992,10,2.50
+London,Metro area (CMA),Ontario,35555,1993,6,1.48
+London,Metro area (CMA),Ontario,35555,1994,6,1.47
+London,Metro area (CMA),Ontario,35555,1995,3,0.73
+London,Metro area (CMA),Ontario,35555,1996,4,0.89
+London,Metro area (CMA),Ontario,35555,1997,4,0.88
+London,Metro area (CMA),Ontario,35555,1998,6,1.31
+London,Metro area (CMA),Ontario,35555,1999,7,1.48
+London,Metro area (CMA),Ontario,35555,2000,2,0.44
+London,Metro area (CMA),Ontario,35555,2001,6,1.31
+London,Metro area (CMA),Ontario,35555,2002,4,0.87
+London,Metro area (CMA),Ontario,35555,2003,8,1.72
+London,Metro area (CMA),Ontario,35555,2004,5,1.06
+London,Metro area (CMA),Ontario,35555,2005,14,2.95
+London,Metro area (CMA),Ontario,35555,2006,7,1.46
+London,Metro area (CMA),Ontario,35555,2007,6,1.25
+London,Metro area (CMA),Ontario,35555,2008,2,0.41
+London,Metro area (CMA),Ontario,35555,2009,3,0.62
+London,Metro area (CMA),Ontario,35555,2010,9,1.84
+London,Metro area (CMA),Ontario,35555,2011,9,1.83
+London,Metro area (CMA),Ontario,35555,2012,8,1.62
+London,Metro area (CMA),Ontario,35555,2013,10,2.01
+London,Metro area (CMA),Ontario,35555,2014,4,0.80
+London,Metro area (CMA),Ontario,35555,2015,8,1.59
+London,Metro area (CMA),Ontario,35555,2016,8,1.56
+London,Metro area (CMA),Ontario,35555,2017,7,1.33
+London,Metro area (CMA),Ontario,35555,2018,6,1.11
+London,Metro area (CMA),Ontario,35555,2019,5,0.91
+London,Metro area (CMA),Ontario,35555,2020,8,1.43
+London,Metro area (CMA),Ontario,35555,2021,16,2.81
+London,Metro area (CMA),Ontario,35555,2022,7,1.19
+London,Metro area (CMA),Ontario,35555,2023,8,1.31
+London,Metro area (CMA),Ontario,35555,2024,10,1.59
+London,Metro area (CMA),Ontario,35555,2025,7,1.10
+Moncton,Metro area (CMA),New Brunswick,13305,1981,,
+Moncton,Metro area (CMA),New Brunswick,13305,1982,,
+Moncton,Metro area (CMA),New Brunswick,13305,1983,,
+Moncton,Metro area (CMA),New Brunswick,13305,1984,,
+Moncton,Metro area (CMA),New Brunswick,13305,1985,,
+Moncton,Metro area (CMA),New Brunswick,13305,1986,,
+Moncton,Metro area (CMA),New Brunswick,13305,1987,,
+Moncton,Metro area (CMA),New Brunswick,13305,1988,,
+Moncton,Metro area (CMA),New Brunswick,13305,1989,,
+Moncton,Metro area (CMA),New Brunswick,13305,1990,,
+Moncton,Metro area (CMA),New Brunswick,13305,1991,,
+Moncton,Metro area (CMA),New Brunswick,13305,1992,,
+Moncton,Metro area (CMA),New Brunswick,13305,1993,,
+Moncton,Metro area (CMA),New Brunswick,13305,1994,,
+Moncton,Metro area (CMA),New Brunswick,13305,1995,,
+Moncton,Metro area (CMA),New Brunswick,13305,1996,,
+Moncton,Metro area (CMA),New Brunswick,13305,1997,,
+Moncton,Metro area (CMA),New Brunswick,13305,1998,,
+Moncton,Metro area (CMA),New Brunswick,13305,1999,,
+Moncton,Metro area (CMA),New Brunswick,13305,2000,,
+Moncton,Metro area (CMA),New Brunswick,13305,2001,,
+Moncton,Metro area (CMA),New Brunswick,13305,2002,,
+Moncton,Metro area (CMA),New Brunswick,13305,2003,,
+Moncton,Metro area (CMA),New Brunswick,13305,2004,,
+Moncton,Metro area (CMA),New Brunswick,13305,2005,,
+Moncton,Metro area (CMA),New Brunswick,13305,2006,1,0.77
+Moncton,Metro area (CMA),New Brunswick,13305,2007,2,1.52
+Moncton,Metro area (CMA),New Brunswick,13305,2008,0,0.00
+Moncton,Metro area (CMA),New Brunswick,13305,2009,2,1.48
+Moncton,Metro area (CMA),New Brunswick,13305,2010,3,2.18
+Moncton,Metro area (CMA),New Brunswick,13305,2011,0,0.00
+Moncton,Metro area (CMA),New Brunswick,13305,2012,0,0.00
+Moncton,Metro area (CMA),New Brunswick,13305,2013,0,0.00
+Moncton,Metro area (CMA),New Brunswick,13305,2014,4,2.58
+Moncton,Metro area (CMA),New Brunswick,13305,2015,2,1.29
+Moncton,Metro area (CMA),New Brunswick,13305,2016,1,0.63
+Moncton,Metro area (CMA),New Brunswick,13305,2017,1,0.63
+Moncton,Metro area (CMA),New Brunswick,13305,2018,2,1.24
+Moncton,Metro area (CMA),New Brunswick,13305,2019,5,3.04
+Moncton,Metro area (CMA),New Brunswick,13305,2020,2,1.19
+Moncton,Metro area (CMA),New Brunswick,13305,2021,2,1.17
+Moncton,Metro area (CMA),New Brunswick,13305,2022,2,1.13
+Moncton,Metro area (CMA),New Brunswick,13305,2023,5,2.68
+Moncton,Metro area (CMA),New Brunswick,13305,2024,1,0.50
+Moncton,Metro area (CMA),New Brunswick,13305,2025,1,0.49
+Montréal,Metro area (CMA),Quebec,24462,1981,111,3.92
+Montréal,Metro area (CMA),Quebec,24462,1982,113,3.97
+Montréal,Metro area (CMA),Quebec,24462,1983,116,4.07
+Montréal,Metro area (CMA),Quebec,24462,1984,114,3.99
+Montréal,Metro area (CMA),Quebec,24462,1985,105,3.66
+Montréal,Metro area (CMA),Quebec,24462,1986,87,2.81
+Montréal,Metro area (CMA),Quebec,24462,1987,88,2.79
+Montréal,Metro area (CMA),Quebec,24462,1988,71,2.23
+Montréal,Metro area (CMA),Quebec,24462,1989,123,3.80
+Montréal,Metro area (CMA),Quebec,24462,1990,105,3.21
+Montréal,Metro area (CMA),Quebec,24462,1991,100,3.11
+Montréal,Metro area (CMA),Quebec,24462,1992,108,3.32
+Montréal,Metro area (CMA),Quebec,24462,1993,98,2.98
+Montréal,Metro area (CMA),Quebec,24462,1994,70,2.12
+Montréal,Metro area (CMA),Quebec,24462,1995,76,2.28
+Montréal,Metro area (CMA),Quebec,24462,1996,71,2.12
+Montréal,Metro area (CMA),Quebec,24462,1997,68,2.02
+Montréal,Metro area (CMA),Quebec,24462,1998,64,1.89
+Montréal,Metro area (CMA),Quebec,24462,1999,72,2.10
+Montréal,Metro area (CMA),Quebec,24462,2000,73,2.12
+Montréal,Metro area (CMA),Quebec,24462,2001,77,2.21
+Montréal,Metro area (CMA),Quebec,24462,2002,67,1.88
+Montréal,Metro area (CMA),Quebec,24462,2003,57,1.58
+Montréal,Metro area (CMA),Quebec,24462,2004,63,1.74
+Montréal,Metro area (CMA),Quebec,24462,2005,48,1.31
+Montréal,Metro area (CMA),Quebec,24462,2006,52,1.41
+Montréal,Metro area (CMA),Quebec,24462,2007,59,1.59
+Montréal,Metro area (CMA),Quebec,24462,2008,48,1.28
+Montréal,Metro area (CMA),Quebec,24462,2009,44,1.16
+Montréal,Metro area (CMA),Quebec,24462,2010,51,1.33
+Montréal,Metro area (CMA),Quebec,24462,2011,54,1.39
+Montréal,Metro area (CMA),Quebec,24462,2012,47,1.20
+Montréal,Metro area (CMA),Quebec,24462,2013,43,1.09
+Montréal,Metro area (CMA),Quebec,24462,2014,38,0.95
+Montréal,Metro area (CMA),Quebec,24462,2015,47,1.18
+Montréal,Metro area (CMA),Quebec,24462,2016,42,1.02
+Montréal,Metro area (CMA),Quebec,24462,2017,46,1.10
+Montréal,Metro area (CMA),Quebec,24462,2018,47,1.11
+Montréal,Metro area (CMA),Quebec,24462,2019,45,1.04
+Montréal,Metro area (CMA),Quebec,24462,2020,43,0.99
+Montréal,Metro area (CMA),Quebec,24462,2021,48,1.10
+Montréal,Metro area (CMA),Quebec,24462,2022,67,1.52
+Montréal,Metro area (CMA),Quebec,24462,2023,56,1.24
+Montréal,Metro area (CMA),Quebec,24462,2024,58,1.26
+Montréal,Metro area (CMA),Quebec,24462,2025,52,1.12
+Nanaimo,Metro area (CMA),British Columbia,59938,1991,,
+Nanaimo,Metro area (CMA),British Columbia,59938,1992,,
+Nanaimo,Metro area (CMA),British Columbia,59938,1993,,
+Nanaimo,Metro area (CMA),British Columbia,59938,1994,,
+Nanaimo,Metro area (CMA),British Columbia,59938,1995,,
+Nanaimo,Metro area (CMA),British Columbia,59938,1996,,
+Nanaimo,Metro area (CMA),British Columbia,59938,1997,,
+Nanaimo,Metro area (CMA),British Columbia,59938,1998,,
+Nanaimo,Metro area (CMA),British Columbia,59938,1999,,
+Nanaimo,Metro area (CMA),British Columbia,59938,2000,,
+Nanaimo,Metro area (CMA),British Columbia,59938,2001,,
+Nanaimo,Metro area (CMA),British Columbia,59938,2002,,
+Nanaimo,Metro area (CMA),British Columbia,59938,2003,,
+Nanaimo,Metro area (CMA),British Columbia,59938,2004,,
+Nanaimo,Metro area (CMA),British Columbia,59938,2005,,
+Nanaimo,Metro area (CMA),British Columbia,59938,2006,,
+Nanaimo,Metro area (CMA),British Columbia,59938,2007,,
+Nanaimo,Metro area (CMA),British Columbia,59938,2008,,
+Nanaimo,Metro area (CMA),British Columbia,59938,2009,,
+Nanaimo,Metro area (CMA),British Columbia,59938,2010,,
+Nanaimo,Metro area (CMA),British Columbia,59938,2011,,
+Nanaimo,Metro area (CMA),British Columbia,59938,2012,,
+Nanaimo,Metro area (CMA),British Columbia,59938,2013,,
+Nanaimo,Metro area (CMA),British Columbia,59938,2014,,
+Nanaimo,Metro area (CMA),British Columbia,59938,2015,,
+Nanaimo,Metro area (CMA),British Columbia,59938,2016,,
+Nanaimo,Metro area (CMA),British Columbia,59938,2017,,
+Nanaimo,Metro area (CMA),British Columbia,59938,2018,,
+Nanaimo,Metro area (CMA),British Columbia,59938,2019,,
+Nanaimo,Metro area (CMA),British Columbia,59938,2020,,
+Nanaimo,Metro area (CMA),British Columbia,59938,2021,5,4.16
+Nanaimo,Metro area (CMA),British Columbia,59938,2022,4,3.26
+Nanaimo,Metro area (CMA),British Columbia,59938,2023,3,2.40
+Nanaimo,Metro area (CMA),British Columbia,59938,2024,2,1.57
+Nanaimo,Metro area (CMA),British Columbia,59938,2025,2,1.55
+Oshawa,Metro area (CMA),Ontario,35532,1981,0,0.00
+Oshawa,Metro area (CMA),Ontario,35532,1982,2,1.28
+Oshawa,Metro area (CMA),Ontario,35532,1983,3,1.89
+Oshawa,Metro area (CMA),Ontario,35532,1984,0,0.00
+Oshawa,Metro area (CMA),Ontario,35532,1985,2,1.21
+Oshawa,Metro area (CMA),Ontario,35532,1986,3,1.43
+Oshawa,Metro area (CMA),Ontario,35532,1987,3,1.38
+Oshawa,Metro area (CMA),Ontario,35532,1988,3,1.32
+Oshawa,Metro area (CMA),Ontario,35532,1989,5,2.10
+Oshawa,Metro area (CMA),Ontario,35532,1990,2,0.82
+Oshawa,Metro area (CMA),Ontario,35532,1991,12,4.89
+Oshawa,Metro area (CMA),Ontario,35532,1992,5,1.98
+Oshawa,Metro area (CMA),Ontario,35532,1993,5,1.94
+Oshawa,Metro area (CMA),Ontario,35532,1994,5,1.90
+Oshawa,Metro area (CMA),Ontario,35532,1995,1,0.37
+Oshawa,Metro area (CMA),Ontario,35532,1996,4,1.46
+Oshawa,Metro area (CMA),Ontario,35532,1997,7,2.50
+Oshawa,Metro area (CMA),Ontario,35532,1998,6,2.09
+Oshawa,Metro area (CMA),Ontario,35532,1999,2,0.68
+Oshawa,Metro area (CMA),Ontario,35532,2000,4,1.34
+Oshawa,Metro area (CMA),Ontario,35532,2001,5,1.64
+Oshawa,Metro area (CMA),Ontario,35532,2002,3,0.96
+Oshawa,Metro area (CMA),Ontario,35532,2003,3,0.94
+Oshawa,Metro area (CMA),Ontario,35532,2004,6,1.84
+Oshawa,Metro area (CMA),Ontario,35532,2005,1,0.30
+Oshawa,Metro area (CMA),Ontario,35532,2006,6,1.60
+Oshawa,Metro area (CMA),Ontario,35532,2007,6,1.58
+Oshawa,Metro area (CMA),Ontario,35532,2008,6,1.56
+Oshawa,Metro area (CMA),Ontario,35532,2009,6,1.51
+Oshawa,Metro area (CMA),Ontario,35532,2010,8,2.02
+Oshawa,Metro area (CMA),Ontario,35532,2011,2,0.51
+Oshawa,Metro area (CMA),Ontario,35532,2012,5,1.27
+Oshawa,Metro area (CMA),Ontario,35532,2013,5,1.20
+Oshawa,Metro area (CMA),Ontario,35532,2014,3,0.72
+Oshawa,Metro area (CMA),Ontario,35532,2015,6,1.40
+Oshawa,Metro area (CMA),Ontario,35532,2016,5,1.15
+Oshawa,Metro area (CMA),Ontario,35532,2017,9,1.99
+Oshawa,Metro area (CMA),Ontario,35532,2018,8,1.72
+Oshawa,Metro area (CMA),Ontario,35532,2019,6,1.26
+Oshawa,Metro area (CMA),Ontario,35532,2020,10,2.03
+Oshawa,Metro area (CMA),Ontario,35532,2021,13,2.52
+Oshawa,Metro area (CMA),Ontario,35532,2022,14,2.68
+Oshawa,Metro area (CMA),Ontario,35532,2023,9,1.65
+Oshawa,Metro area (CMA),Ontario,35532,2024,11,1.95
+Oshawa,Metro area (CMA),Ontario,35532,2025,9,1.63
+Ottawa-Gatineau (Ontario part),Metro area (CMA),Ontario,35505,1981,5,0.76
+Ottawa-Gatineau (Ontario part),Metro area (CMA),Ontario,35505,1982,15,2.27
+Ottawa-Gatineau (Ontario part),Metro area (CMA),Ontario,35505,1983,18,2.73
+Ottawa-Gatineau (Ontario part),Metro area (CMA),Ontario,35505,1984,1,0.15
+Ottawa-Gatineau (Ontario part),Metro area (CMA),Ontario,35505,1985,15,2.27
+Ottawa-Gatineau (Ontario part),Metro area (CMA),Ontario,35505,1986,7,1.06
+Ottawa-Gatineau (Ontario part),Metro area (CMA),Ontario,35505,1987,10,1.48
+Ottawa-Gatineau (Ontario part),Metro area (CMA),Ontario,35505,1988,10,1.45
+Ottawa-Gatineau (Ontario part),Metro area (CMA),Ontario,35505,1989,9,1.27
+Ottawa-Gatineau (Ontario part),Metro area (CMA),Ontario,35505,1990,11,1.52
+Ottawa-Gatineau (Ontario part),Metro area (CMA),Ontario,35505,1991,17,2.36
+Ottawa-Gatineau (Ontario part),Metro area (CMA),Ontario,35505,1992,14,1.90
+Ottawa-Gatineau (Ontario part),Metro area (CMA),Ontario,35505,1993,12,1.59
+Ottawa-Gatineau (Ontario part),Metro area (CMA),Ontario,35505,1994,12,1.57
+Ottawa-Gatineau (Ontario part),Metro area (CMA),Ontario,35505,1995,24,3.11
+Ottawa-Gatineau (Ontario part),Metro area (CMA),Ontario,35505,1996,11,1.33
+Ottawa-Gatineau (Ontario part),Metro area (CMA),Ontario,35505,1997,9,1.08
+Ottawa-Gatineau (Ontario part),Metro area (CMA),Ontario,35505,1998,4,0.51
+Ottawa-Gatineau (Ontario part),Metro area (CMA),Ontario,35505,1999,0,0.00
+Ottawa-Gatineau (Ontario part),Metro area (CMA),Ontario,35505,2000,9,1.09
+Ottawa-Gatineau (Ontario part),Metro area (CMA),Ontario,35505,2001,3,0.35
+Ottawa-Gatineau (Ontario part),Metro area (CMA),Ontario,35505,2002,8,0.93
+Ottawa-Gatineau (Ontario part),Metro area (CMA),Ontario,35505,2003,10,1.15
+Ottawa-Gatineau (Ontario part),Metro area (CMA),Ontario,35505,2004,10,1.14
+Ottawa-Gatineau (Ontario part),Metro area (CMA),Ontario,35505,2005,12,1.35
+Ottawa-Gatineau (Ontario part),Metro area (CMA),Ontario,35505,2006,16,1.80
+Ottawa-Gatineau (Ontario part),Metro area (CMA),Ontario,35505,2007,14,1.56
+Ottawa-Gatineau (Ontario part),Metro area (CMA),Ontario,35505,2008,11,1.20
+Ottawa-Gatineau (Ontario part),Metro area (CMA),Ontario,35505,2009,10,1.08
+Ottawa-Gatineau (Ontario part),Metro area (CMA),Ontario,35505,2010,13,1.39
+Ottawa-Gatineau (Ontario part),Metro area (CMA),Ontario,35505,2011,11,1.16
+Ottawa-Gatineau (Ontario part),Metro area (CMA),Ontario,35505,2012,7,0.73
+Ottawa-Gatineau (Ontario part),Metro area (CMA),Ontario,35505,2013,9,0.93
+Ottawa-Gatineau (Ontario part),Metro area (CMA),Ontario,35505,2014,7,0.71
+Ottawa-Gatineau (Ontario part),Metro area (CMA),Ontario,35505,2015,7,0.71
+Ottawa-Gatineau (Ontario part),Metro area (CMA),Ontario,35505,2016,24,2.34
+Ottawa-Gatineau (Ontario part),Metro area (CMA),Ontario,35505,2017,14,1.34
+Ottawa-Gatineau (Ontario part),Metro area (CMA),Ontario,35505,2018,17,1.59
+Ottawa-Gatineau (Ontario part),Metro area (CMA),Ontario,35505,2019,13,1.19
+Ottawa-Gatineau (Ontario part),Metro area (CMA),Ontario,35505,2020,10,0.90
+Ottawa-Gatineau (Ontario part),Metro area (CMA),Ontario,35505,2021,16,1.36
+Ottawa-Gatineau (Ontario part),Metro area (CMA),Ontario,35505,2022,16,1.33
+Ottawa-Gatineau (Ontario part),Metro area (CMA),Ontario,35505,2023,18,1.45
+Ottawa-Gatineau (Ontario part),Metro area (CMA),Ontario,35505,2024,27,2.10
+Ottawa-Gatineau (Ontario part),Metro area (CMA),Ontario,35505,2025,21,1.59
+Ottawa-Gatineau (Quebec part),Metro area (CMA),Quebec,24505,1981,5,2.44
+Ottawa-Gatineau (Quebec part),Metro area (CMA),Quebec,24505,1982,5,2.44
+Ottawa-Gatineau (Quebec part),Metro area (CMA),Quebec,24505,1983,3,1.46
+Ottawa-Gatineau (Quebec part),Metro area (CMA),Quebec,24505,1984,6,2.93
+Ottawa-Gatineau (Quebec part),Metro area (CMA),Quebec,24505,1985,9,4.39
+Ottawa-Gatineau (Quebec part),Metro area (CMA),Quebec,24505,1986,5,2.44
+Ottawa-Gatineau (Quebec part),Metro area (CMA),Quebec,24505,1987,3,1.44
+Ottawa-Gatineau (Quebec part),Metro area (CMA),Quebec,24505,1988,7,3.31
+Ottawa-Gatineau (Quebec part),Metro area (CMA),Quebec,24505,1989,5,2.30
+Ottawa-Gatineau (Quebec part),Metro area (CMA),Quebec,24505,1990,2,0.88
+Ottawa-Gatineau (Quebec part),Metro area (CMA),Quebec,24505,1991,3,1.29
+Ottawa-Gatineau (Quebec part),Metro area (CMA),Quebec,24505,1992,1,0.42
+Ottawa-Gatineau (Quebec part),Metro area (CMA),Quebec,24505,1993,3,1.23
+Ottawa-Gatineau (Quebec part),Metro area (CMA),Quebec,24505,1994,5,2.01
+Ottawa-Gatineau (Quebec part),Metro area (CMA),Quebec,24505,1995,3,1.19
+Ottawa-Gatineau (Quebec part),Metro area (CMA),Quebec,24505,1996,6,2.41
+Ottawa-Gatineau (Quebec part),Metro area (CMA),Quebec,24505,1997,3,1.17
+Ottawa-Gatineau (Quebec part),Metro area (CMA),Quebec,24505,1998,2,0.77
+Ottawa-Gatineau (Quebec part),Metro area (CMA),Quebec,24505,1999,5,1.92
+Ottawa-Gatineau (Quebec part),Metro area (CMA),Quebec,24505,2000,2,0.76
+Ottawa-Gatineau (Quebec part),Metro area (CMA),Quebec,24505,2001,2,0.75
+Ottawa-Gatineau (Quebec part),Metro area (CMA),Quebec,24505,2002,6,2.21
+Ottawa-Gatineau (Quebec part),Metro area (CMA),Quebec,24505,2003,3,1.08
+Ottawa-Gatineau (Quebec part),Metro area (CMA),Quebec,24505,2004,1,0.36
+Ottawa-Gatineau (Quebec part),Metro area (CMA),Quebec,24505,2005,3,1.06
+Ottawa-Gatineau (Quebec part),Metro area (CMA),Quebec,24505,2006,9,3.13
+Ottawa-Gatineau (Quebec part),Metro area (CMA),Quebec,24505,2007,2,0.68
+Ottawa-Gatineau (Quebec part),Metro area (CMA),Quebec,24505,2008,4,1.34
+Ottawa-Gatineau (Quebec part),Metro area (CMA),Quebec,24505,2009,2,0.66
+Ottawa-Gatineau (Quebec part),Metro area (CMA),Quebec,24505,2010,1,0.32
+Ottawa-Gatineau (Quebec part),Metro area (CMA),Quebec,24505,2011,5,1.58
+Ottawa-Gatineau (Quebec part),Metro area (CMA),Quebec,24505,2012,6,1.88
+Ottawa-Gatineau (Quebec part),Metro area (CMA),Quebec,24505,2013,5,1.56
+Ottawa-Gatineau (Quebec part),Metro area (CMA),Quebec,24505,2014,5,1.55
+Ottawa-Gatineau (Quebec part),Metro area (CMA),Quebec,24505,2015,1,0.31
+Ottawa-Gatineau (Quebec part),Metro area (CMA),Quebec,24505,2016,3,0.91
+Ottawa-Gatineau (Quebec part),Metro area (CMA),Quebec,24505,2017,1,0.30
+Ottawa-Gatineau (Quebec part),Metro area (CMA),Quebec,24505,2018,4,1.19
+Ottawa-Gatineau (Quebec part),Metro area (CMA),Quebec,24505,2019,3,0.88
+Ottawa-Gatineau (Quebec part),Metro area (CMA),Quebec,24505,2020,7,2.03
+Ottawa-Gatineau (Quebec part),Metro area (CMA),Quebec,24505,2021,4,1.15
+Ottawa-Gatineau (Quebec part),Metro area (CMA),Quebec,24505,2022,2,0.57
+Ottawa-Gatineau (Quebec part),Metro area (CMA),Quebec,24505,2023,5,1.41
+Ottawa-Gatineau (Quebec part),Metro area (CMA),Quebec,24505,2024,5,1.38
+Ottawa-Gatineau (Quebec part),Metro area (CMA),Quebec,24505,2025,1,0.27
+Peterborough,Metro area (CMA),Ontario,35529,1981,,
+Peterborough,Metro area (CMA),Ontario,35529,1982,,
+Peterborough,Metro area (CMA),Ontario,35529,1983,,
+Peterborough,Metro area (CMA),Ontario,35529,1984,,
+Peterborough,Metro area (CMA),Ontario,35529,1985,,
+Peterborough,Metro area (CMA),Ontario,35529,1986,,
+Peterborough,Metro area (CMA),Ontario,35529,1987,,
+Peterborough,Metro area (CMA),Ontario,35529,1988,,
+Peterborough,Metro area (CMA),Ontario,35529,1989,,
+Peterborough,Metro area (CMA),Ontario,35529,1990,,
+Peterborough,Metro area (CMA),Ontario,35529,1991,,
+Peterborough,Metro area (CMA),Ontario,35529,1992,,
+Peterborough,Metro area (CMA),Ontario,35529,1993,,
+Peterborough,Metro area (CMA),Ontario,35529,1994,,
+Peterborough,Metro area (CMA),Ontario,35529,1995,,
+Peterborough,Metro area (CMA),Ontario,35529,1996,,
+Peterborough,Metro area (CMA),Ontario,35529,1997,,
+Peterborough,Metro area (CMA),Ontario,35529,1998,,
+Peterborough,Metro area (CMA),Ontario,35529,1999,,
+Peterborough,Metro area (CMA),Ontario,35529,2000,,
+Peterborough,Metro area (CMA),Ontario,35529,2001,,
+Peterborough,Metro area (CMA),Ontario,35529,2002,,
+Peterborough,Metro area (CMA),Ontario,35529,2003,,
+Peterborough,Metro area (CMA),Ontario,35529,2004,,
+Peterborough,Metro area (CMA),Ontario,35529,2005,,
+Peterborough,Metro area (CMA),Ontario,35529,2006,0,0.00
+Peterborough,Metro area (CMA),Ontario,35529,2007,1,0.84
+Peterborough,Metro area (CMA),Ontario,35529,2008,1,0.83
+Peterborough,Metro area (CMA),Ontario,35529,2009,1,0.83
+Peterborough,Metro area (CMA),Ontario,35529,2010,2,1.65
+Peterborough,Metro area (CMA),Ontario,35529,2011,3,2.48
+Peterborough,Metro area (CMA),Ontario,35529,2012,2,1.65
+Peterborough,Metro area (CMA),Ontario,35529,2013,0,0.00
+Peterborough,Metro area (CMA),Ontario,35529,2014,1,0.82
+Peterborough,Metro area (CMA),Ontario,35529,2015,1,0.82
+Peterborough,Metro area (CMA),Ontario,35529,2016,2,1.61
+Peterborough,Metro area (CMA),Ontario,35529,2017,1,0.79
+Peterborough,Metro area (CMA),Ontario,35529,2018,1,0.77
+Peterborough,Metro area (CMA),Ontario,35529,2019,1,0.77
+Peterborough,Metro area (CMA),Ontario,35529,2020,3,2.28
+Peterborough,Metro area (CMA),Ontario,35529,2021,2,1.51
+Peterborough,Metro area (CMA),Ontario,35529,2022,3,2.22
+Peterborough,Metro area (CMA),Ontario,35529,2023,4,2.87
+Peterborough,Metro area (CMA),Ontario,35529,2024,2,1.37
+Peterborough,Metro area (CMA),Ontario,35529,2025,4,2.72
+Québec,Metro area (CMA),Quebec,24421,1981,13,2.26
+Québec,Metro area (CMA),Quebec,24421,1982,11,1.90
+Québec,Metro area (CMA),Quebec,24421,1983,16,2.75
+Québec,Metro area (CMA),Quebec,24421,1984,7,1.19
+Québec,Metro area (CMA),Quebec,24421,1985,17,2.88
+Québec,Metro area (CMA),Quebec,24421,1986,7,1.13
+Québec,Metro area (CMA),Quebec,24421,1987,10,1.60
+Québec,Metro area (CMA),Quebec,24421,1988,10,1.58
+Québec,Metro area (CMA),Quebec,24421,1989,14,2.18
+Québec,Metro area (CMA),Quebec,24421,1990,15,2.30
+Québec,Metro area (CMA),Quebec,24421,1991,13,1.96
+Québec,Metro area (CMA),Quebec,24421,1992,5,0.74
+Québec,Metro area (CMA),Quebec,24421,1993,11,1.61
+Québec,Metro area (CMA),Quebec,24421,1994,10,1.45
+Québec,Metro area (CMA),Quebec,24421,1995,4,0.58
+Québec,Metro area (CMA),Quebec,24421,1996,14,2.03
+Québec,Metro area (CMA),Quebec,24421,1997,9,1.30
+Québec,Metro area (CMA),Quebec,24421,1998,15,2.17
+Québec,Metro area (CMA),Quebec,24421,1999,12,1.73
+Québec,Metro area (CMA),Quebec,24421,2000,12,1.73
+Québec,Metro area (CMA),Quebec,24421,2001,6,0.86
+Québec,Metro area (CMA),Quebec,24421,2002,4,0.57
+Québec,Metro area (CMA),Quebec,24421,2003,4,0.56
+Québec,Metro area (CMA),Quebec,24421,2004,6,0.84
+Québec,Metro area (CMA),Quebec,24421,2005,5,0.70
+Québec,Metro area (CMA),Quebec,24421,2006,7,0.97
+Québec,Metro area (CMA),Quebec,24421,2007,0,0.00
+Québec,Metro area (CMA),Quebec,24421,2008,8,1.08
+Québec,Metro area (CMA),Quebec,24421,2009,2,0.27
+Québec,Metro area (CMA),Quebec,24421,2010,7,0.92
+Québec,Metro area (CMA),Quebec,24421,2011,3,0.39
+Québec,Metro area (CMA),Quebec,24421,2012,6,0.77
+Québec,Metro area (CMA),Quebec,24421,2013,3,0.38
+Québec,Metro area (CMA),Quebec,24421,2014,4,0.51
+Québec,Metro area (CMA),Quebec,24421,2015,2,0.25
+Québec,Metro area (CMA),Quebec,24421,2016,1,0.13
+Québec,Metro area (CMA),Quebec,24421,2017,10,1.25
+Québec,Metro area (CMA),Quebec,24421,2018,3,0.37
+Québec,Metro area (CMA),Quebec,24421,2019,5,0.61
+Québec,Metro area (CMA),Quebec,24421,2020,7,0.85
+Québec,Metro area (CMA),Quebec,24421,2021,5,0.60
+Québec,Metro area (CMA),Quebec,24421,2022,5,0.59
+Québec,Metro area (CMA),Quebec,24421,2023,9,1.05
+Québec,Metro area (CMA),Quebec,24421,2024,3,0.34
+Québec,Metro area (CMA),Quebec,24421,2025,4,0.45
+Red Deer,Metro area (CMA),Alberta,48830,1991,,
+Red Deer,Metro area (CMA),Alberta,48830,1992,,
+Red Deer,Metro area (CMA),Alberta,48830,1993,,
+Red Deer,Metro area (CMA),Alberta,48830,1994,,
+Red Deer,Metro area (CMA),Alberta,48830,1995,,
+Red Deer,Metro area (CMA),Alberta,48830,1996,,
+Red Deer,Metro area (CMA),Alberta,48830,1997,,
+Red Deer,Metro area (CMA),Alberta,48830,1998,,
+Red Deer,Metro area (CMA),Alberta,48830,1999,,
+Red Deer,Metro area (CMA),Alberta,48830,2000,,
+Red Deer,Metro area (CMA),Alberta,48830,2001,,
+Red Deer,Metro area (CMA),Alberta,48830,2002,,
+Red Deer,Metro area (CMA),Alberta,48830,2003,,
+Red Deer,Metro area (CMA),Alberta,48830,2004,,
+Red Deer,Metro area (CMA),Alberta,48830,2005,,
+Red Deer,Metro area (CMA),Alberta,48830,2006,,
+Red Deer,Metro area (CMA),Alberta,48830,2007,,
+Red Deer,Metro area (CMA),Alberta,48830,2008,,
+Red Deer,Metro area (CMA),Alberta,48830,2009,,
+Red Deer,Metro area (CMA),Alberta,48830,2010,,
+Red Deer,Metro area (CMA),Alberta,48830,2011,,
+Red Deer,Metro area (CMA),Alberta,48830,2012,,
+Red Deer,Metro area (CMA),Alberta,48830,2013,,
+Red Deer,Metro area (CMA),Alberta,48830,2014,,
+Red Deer,Metro area (CMA),Alberta,48830,2015,,
+Red Deer,Metro area (CMA),Alberta,48830,2016,,
+Red Deer,Metro area (CMA),Alberta,48830,2017,,
+Red Deer,Metro area (CMA),Alberta,48830,2018,,
+Red Deer,Metro area (CMA),Alberta,48830,2019,,
+Red Deer,Metro area (CMA),Alberta,48830,2020,,
+Red Deer,Metro area (CMA),Alberta,48830,2021,5,4.79
+Red Deer,Metro area (CMA),Alberta,48830,2022,4,3.80
+Red Deer,Metro area (CMA),Alberta,48830,2023,1,0.92
+Red Deer,Metro area (CMA),Alberta,48830,2024,2,1.77
+Red Deer,Metro area (CMA),Alberta,48830,2025,2,1.73
+Regina,Metro area (CMA),Saskatchewan,47705,1981,9,5.48
+Regina,Metro area (CMA),Saskatchewan,47705,1982,8,4.79
+Regina,Metro area (CMA),Saskatchewan,47705,1983,10,5.88
+Regina,Metro area (CMA),Saskatchewan,47705,1984,8,4.63
+Regina,Metro area (CMA),Saskatchewan,47705,1985,6,3.43
+Regina,Metro area (CMA),Saskatchewan,47705,1986,8,4.20
+Regina,Metro area (CMA),Saskatchewan,47705,1987,9,4.65
+Regina,Metro area (CMA),Saskatchewan,47705,1988,7,3.60
+Regina,Metro area (CMA),Saskatchewan,47705,1989,3,1.55
+Regina,Metro area (CMA),Saskatchewan,47705,1990,9,4.64
+Regina,Metro area (CMA),Saskatchewan,47705,1991,4,2.05
+Regina,Metro area (CMA),Saskatchewan,47705,1992,4,2.04
+Regina,Metro area (CMA),Saskatchewan,47705,1993,4,2.03
+Regina,Metro area (CMA),Saskatchewan,47705,1994,3,1.52
+Regina,Metro area (CMA),Saskatchewan,47705,1995,3,1.51
+Regina,Metro area (CMA),Saskatchewan,47705,1996,8,3.98
+Regina,Metro area (CMA),Saskatchewan,47705,1997,3,1.50
+Regina,Metro area (CMA),Saskatchewan,47705,1998,9,4.50
+Regina,Metro area (CMA),Saskatchewan,47705,1999,2,1.00
+Regina,Metro area (CMA),Saskatchewan,47705,2000,7,3.51
+Regina,Metro area (CMA),Saskatchewan,47705,2001,7,3.53
+Regina,Metro area (CMA),Saskatchewan,47705,2002,4,2.02
+Regina,Metro area (CMA),Saskatchewan,47705,2003,10,5.00
+Regina,Metro area (CMA),Saskatchewan,47705,2004,10,4.96
+Regina,Metro area (CMA),Saskatchewan,47705,2005,8,3.96
+Regina,Metro area (CMA),Saskatchewan,47705,2006,12,5.92
+Regina,Metro area (CMA),Saskatchewan,47705,2007,5,2.44
+Regina,Metro area (CMA),Saskatchewan,47705,2008,8,3.85
+Regina,Metro area (CMA),Saskatchewan,47705,2009,4,1.88
+Regina,Metro area (CMA),Saskatchewan,47705,2010,8,3.70
+Regina,Metro area (CMA),Saskatchewan,47705,2011,7,3.17
+Regina,Metro area (CMA),Saskatchewan,47705,2012,7,3.08
+Regina,Metro area (CMA),Saskatchewan,47705,2013,10,4.29
+Regina,Metro area (CMA),Saskatchewan,47705,2014,5,2.10
+Regina,Metro area (CMA),Saskatchewan,47705,2015,9,3.73
+Regina,Metro area (CMA),Saskatchewan,47705,2016,9,3.64
+Regina,Metro area (CMA),Saskatchewan,47705,2017,9,3.58
+Regina,Metro area (CMA),Saskatchewan,47705,2018,8,3.13
+Regina,Metro area (CMA),Saskatchewan,47705,2019,8,3.09
+Regina,Metro area (CMA),Saskatchewan,47705,2020,12,4.62
+Regina,Metro area (CMA),Saskatchewan,47705,2021,16,6.17
+Regina,Metro area (CMA),Saskatchewan,47705,2022,8,3.07
+Regina,Metro area (CMA),Saskatchewan,47705,2023,10,3.68
+Regina,Metro area (CMA),Saskatchewan,47705,2024,6,2.11
+Regina,Metro area (CMA),Saskatchewan,47705,2025,10,3.45
+Saguenay,Metro area (CMA),Quebec,24408,1981,1,0.74
+Saguenay,Metro area (CMA),Quebec,24408,1982,2,1.48
+Saguenay,Metro area (CMA),Quebec,24408,1983,2,1.48
+Saguenay,Metro area (CMA),Quebec,24408,1984,1,0.74
+Saguenay,Metro area (CMA),Quebec,24408,1985,1,0.74
+Saguenay,Metro area (CMA),Quebec,24408,1986,3,1.85
+Saguenay,Metro area (CMA),Quebec,24408,1987,2,1.24
+Saguenay,Metro area (CMA),Quebec,24408,1988,2,1.24
+Saguenay,Metro area (CMA),Quebec,24408,1989,2,1.24
+Saguenay,Metro area (CMA),Quebec,24408,1990,6,3.68
+Saguenay,Metro area (CMA),Quebec,24408,1991,1,0.61
+Saguenay,Metro area (CMA),Quebec,24408,1992,1,0.60
+Saguenay,Metro area (CMA),Quebec,24408,1993,1,0.60
+Saguenay,Metro area (CMA),Quebec,24408,1994,1,0.60
+Saguenay,Metro area (CMA),Quebec,24408,1995,0,0.00
+Saguenay,Metro area (CMA),Quebec,24408,1996,0,0.00
+Saguenay,Metro area (CMA),Quebec,24408,1997,0,0.00
+Saguenay,Metro area (CMA),Quebec,24408,1998,1,0.60
+Saguenay,Metro area (CMA),Quebec,24408,1999,2,1.21
+Saguenay,Metro area (CMA),Quebec,24408,2000,4,2.44
+Saguenay,Metro area (CMA),Quebec,24408,2001,1,0.62
+Saguenay,Metro area (CMA),Quebec,24408,2002,1,0.67
+Saguenay,Metro area (CMA),Quebec,24408,2003,0,0.00
+Saguenay,Metro area (CMA),Quebec,24408,2004,2,1.36
+Saguenay,Metro area (CMA),Quebec,24408,2005,1,0.68
+Saguenay,Metro area (CMA),Quebec,24408,2006,0,0.00
+Saguenay,Metro area (CMA),Quebec,24408,2007,1,0.69
+Saguenay,Metro area (CMA),Quebec,24408,2008,0,0.00
+Saguenay,Metro area (CMA),Quebec,24408,2009,4,2.74
+Saguenay,Metro area (CMA),Quebec,24408,2010,0,0.00
+Saguenay,Metro area (CMA),Quebec,24408,2011,1,0.60
+Saguenay,Metro area (CMA),Quebec,24408,2012,4,2.38
+Saguenay,Metro area (CMA),Quebec,24408,2013,0,0.00
+Saguenay,Metro area (CMA),Quebec,24408,2014,0,0.00
+Saguenay,Metro area (CMA),Quebec,24408,2015,1,0.60
+Saguenay,Metro area (CMA),Quebec,24408,2016,2,1.19
+Saguenay,Metro area (CMA),Quebec,24408,2017,0,0.00
+Saguenay,Metro area (CMA),Quebec,24408,2018,1,0.60
+Saguenay,Metro area (CMA),Quebec,24408,2019,0,0.00
+Saguenay,Metro area (CMA),Quebec,24408,2020,0,0.00
+Saguenay,Metro area (CMA),Quebec,24408,2021,1,0.59
+Saguenay,Metro area (CMA),Quebec,24408,2022,2,1.17
+Saguenay,Metro area (CMA),Quebec,24408,2023,0,0.00
+Saguenay,Metro area (CMA),Quebec,24408,2024,2,1.14
+Saguenay,Metro area (CMA),Quebec,24408,2025,0,0.00
+Saint John,Metro area (CMA),New Brunswick,13310,1981,5,4.39
+Saint John,Metro area (CMA),New Brunswick,13310,1982,2,1.76
+Saint John,Metro area (CMA),New Brunswick,13310,1983,3,2.65
+Saint John,Metro area (CMA),New Brunswick,13310,1984,1,0.88
+Saint John,Metro area (CMA),New Brunswick,13310,1985,2,1.76
+Saint John,Metro area (CMA),New Brunswick,13310,1986,2,1.61
+Saint John,Metro area (CMA),New Brunswick,13310,1987,7,5.60
+Saint John,Metro area (CMA),New Brunswick,13310,1988,4,3.18
+Saint John,Metro area (CMA),New Brunswick,13310,1989,3,2.37
+Saint John,Metro area (CMA),New Brunswick,13310,1990,2,1.56
+Saint John,Metro area (CMA),New Brunswick,13310,1991,4,3.10
+Saint John,Metro area (CMA),New Brunswick,13310,1992,3,2.32
+Saint John,Metro area (CMA),New Brunswick,13310,1993,2,1.54
+Saint John,Metro area (CMA),New Brunswick,13310,1994,6,4.64
+Saint John,Metro area (CMA),New Brunswick,13310,1995,3,2.32
+Saint John,Metro area (CMA),New Brunswick,13310,1996,0,0.00
+Saint John,Metro area (CMA),New Brunswick,13310,1997,3,2.41
+Saint John,Metro area (CMA),New Brunswick,13310,1998,0,0.00
+Saint John,Metro area (CMA),New Brunswick,13310,1999,1,0.68
+Saint John,Metro area (CMA),New Brunswick,13310,2000,1,0.68
+Saint John,Metro area (CMA),New Brunswick,13310,2001,1,0.69
+Saint John,Metro area (CMA),New Brunswick,13310,2002,2,1.37
+Saint John,Metro area (CMA),New Brunswick,13310,2003,2,1.38
+Saint John,Metro area (CMA),New Brunswick,13310,2004,1,0.69
+Saint John,Metro area (CMA),New Brunswick,13310,2005,0,0.00
+Saint John,Metro area (CMA),New Brunswick,13310,2006,2,1.40
+Saint John,Metro area (CMA),New Brunswick,13310,2007,2,1.39
+Saint John,Metro area (CMA),New Brunswick,13310,2008,1,0.69
+Saint John,Metro area (CMA),New Brunswick,13310,2009,2,1.37
+Saint John,Metro area (CMA),New Brunswick,13310,2010,2,1.37
+Saint John,Metro area (CMA),New Brunswick,13310,2011,3,2.04
+Saint John,Metro area (CMA),New Brunswick,13310,2012,2,1.36
+Saint John,Metro area (CMA),New Brunswick,13310,2013,2,1.37
+Saint John,Metro area (CMA),New Brunswick,13310,2014,3,2.34
+Saint John,Metro area (CMA),New Brunswick,13310,2015,3,2.34
+Saint John,Metro area (CMA),New Brunswick,13310,2016,3,2.33
+Saint John,Metro area (CMA),New Brunswick,13310,2017,1,0.77
+Saint John,Metro area (CMA),New Brunswick,13310,2018,1,0.77
+Saint John,Metro area (CMA),New Brunswick,13310,2019,3,2.29
+Saint John,Metro area (CMA),New Brunswick,13310,2020,1,0.76
+Saint John,Metro area (CMA),New Brunswick,13310,2021,1,0.75
+Saint John,Metro area (CMA),New Brunswick,13310,2022,2,1.48
+Saint John,Metro area (CMA),New Brunswick,13310,2023,2,1.45
+Saint John,Metro area (CMA),New Brunswick,13310,2024,3,2.11
+Saint John,Metro area (CMA),New Brunswick,13310,2025,7,4.87
+Saskatoon,Metro area (CMA),Saskatchewan,47725,1981,4,2.59
+Saskatoon,Metro area (CMA),Saskatchewan,47725,1982,2,1.26
+Saskatoon,Metro area (CMA),Saskatchewan,47725,1983,7,4.28
+Saskatoon,Metro area (CMA),Saskatchewan,47725,1984,4,2.37
+Saskatoon,Metro area (CMA),Saskatchewan,47725,1985,2,1.15
+Saskatoon,Metro area (CMA),Saskatchewan,47725,1986,2,0.97
+Saskatoon,Metro area (CMA),Saskatchewan,47725,1987,5,2.37
+Saskatoon,Metro area (CMA),Saskatchewan,47725,1988,1,0.47
+Saskatoon,Metro area (CMA),Saskatchewan,47725,1989,2,0.94
+Saskatoon,Metro area (CMA),Saskatchewan,47725,1990,9,4.23
+Saskatoon,Metro area (CMA),Saskatchewan,47725,1991,7,3.28
+Saskatoon,Metro area (CMA),Saskatchewan,47725,1992,7,3.25
+Saskatoon,Metro area (CMA),Saskatchewan,47725,1993,6,2.77
+Saskatoon,Metro area (CMA),Saskatchewan,47725,1994,10,4.59
+Saskatoon,Metro area (CMA),Saskatchewan,47725,1995,3,1.36
+Saskatoon,Metro area (CMA),Saskatchewan,47725,1996,4,1.77
+Saskatoon,Metro area (CMA),Saskatchewan,47725,1997,8,3.52
+Saskatoon,Metro area (CMA),Saskatchewan,47725,1998,7,3.05
+Saskatoon,Metro area (CMA),Saskatchewan,47725,1999,4,1.74
+Saskatoon,Metro area (CMA),Saskatchewan,47725,2000,7,3.04
+Saskatoon,Metro area (CMA),Saskatchewan,47725,2001,1,0.42
+Saskatoon,Metro area (CMA),Saskatchewan,47725,2002,8,3.35
+Saskatoon,Metro area (CMA),Saskatchewan,47725,2003,8,3.31
+Saskatoon,Metro area (CMA),Saskatchewan,47725,2004,8,3.27
+Saskatoon,Metro area (CMA),Saskatchewan,47725,2005,9,3.66
+Saskatoon,Metro area (CMA),Saskatchewan,47725,2006,9,3.62
+Saskatoon,Metro area (CMA),Saskatchewan,47725,2007,9,3.56
+Saskatoon,Metro area (CMA),Saskatchewan,47725,2008,5,1.94
+Saskatoon,Metro area (CMA),Saskatchewan,47725,2009,6,2.27
+Saskatoon,Metro area (CMA),Saskatchewan,47725,2010,11,4.05
+Saskatoon,Metro area (CMA),Saskatchewan,47725,2011,6,2.16
+Saskatoon,Metro area (CMA),Saskatchewan,47725,2012,6,2.09
+Saskatoon,Metro area (CMA),Saskatchewan,47725,2013,5,1.70
+Saskatoon,Metro area (CMA),Saskatchewan,47725,2014,8,2.66
+Saskatoon,Metro area (CMA),Saskatchewan,47725,2015,12,3.93
+Saskatoon,Metro area (CMA),Saskatchewan,47725,2016,10,3.18
+Saskatoon,Metro area (CMA),Saskatchewan,47725,2017,5,1.56
+Saskatoon,Metro area (CMA),Saskatchewan,47725,2018,8,2.46
+Saskatoon,Metro area (CMA),Saskatchewan,47725,2019,16,4.85
+Saskatoon,Metro area (CMA),Saskatchewan,47725,2020,14,4.19
+Saskatoon,Metro area (CMA),Saskatchewan,47725,2021,8,2.39
+Saskatoon,Metro area (CMA),Saskatchewan,47725,2022,16,4.67
+Saskatoon,Metro area (CMA),Saskatchewan,47725,2023,13,3.63
+Saskatoon,Metro area (CMA),Saskatchewan,47725,2024,14,3.74
+Saskatoon,Metro area (CMA),Saskatchewan,47725,2025,8,2.09
+Sherbrooke,Metro area (CMA),Quebec,24433,1981,,
+Sherbrooke,Metro area (CMA),Quebec,24433,1982,,
+Sherbrooke,Metro area (CMA),Quebec,24433,1983,,
+Sherbrooke,Metro area (CMA),Quebec,24433,1984,,
+Sherbrooke,Metro area (CMA),Quebec,24433,1985,,
+Sherbrooke,Metro area (CMA),Quebec,24433,1986,1,0.74
+Sherbrooke,Metro area (CMA),Quebec,24433,1987,1,0.73
+Sherbrooke,Metro area (CMA),Quebec,24433,1988,2,1.44
+Sherbrooke,Metro area (CMA),Quebec,24433,1989,3,2.13
+Sherbrooke,Metro area (CMA),Quebec,24433,1990,2,1.40
+Sherbrooke,Metro area (CMA),Quebec,24433,1991,1,0.72
+Sherbrooke,Metro area (CMA),Quebec,24433,1992,0,0.00
+Sherbrooke,Metro area (CMA),Quebec,24433,1993,0,0.00
+Sherbrooke,Metro area (CMA),Quebec,24433,1994,2,1.40
+Sherbrooke,Metro area (CMA),Quebec,24433,1995,0,0.00
+Sherbrooke,Metro area (CMA),Quebec,24433,1996,5,3.41
+Sherbrooke,Metro area (CMA),Quebec,24433,1997,4,2.75
+Sherbrooke,Metro area (CMA),Quebec,24433,1998,1,0.69
+Sherbrooke,Metro area (CMA),Quebec,24433,1999,1,0.69
+Sherbrooke,Metro area (CMA),Quebec,24433,2000,4,2.76
+Sherbrooke,Metro area (CMA),Quebec,24433,2001,0,0.00
+Sherbrooke,Metro area (CMA),Quebec,24433,2002,1,0.69
+Sherbrooke,Metro area (CMA),Quebec,24433,2003,0,0.00
+Sherbrooke,Metro area (CMA),Quebec,24433,2004,0,0.00
+Sherbrooke,Metro area (CMA),Quebec,24433,2005,0,0.00
+Sherbrooke,Metro area (CMA),Quebec,24433,2006,1,0.56
+Sherbrooke,Metro area (CMA),Quebec,24433,2007,2,1.11
+Sherbrooke,Metro area (CMA),Quebec,24433,2008,0,0.00
+Sherbrooke,Metro area (CMA),Quebec,24433,2009,1,0.54
+Sherbrooke,Metro area (CMA),Quebec,24433,2010,1,0.53
+Sherbrooke,Metro area (CMA),Quebec,24433,2011,1,0.53
+Sherbrooke,Metro area (CMA),Quebec,24433,2012,1,0.52
+Sherbrooke,Metro area (CMA),Quebec,24433,2013,0,0.00
+Sherbrooke,Metro area (CMA),Quebec,24433,2014,0,0.00
+Sherbrooke,Metro area (CMA),Quebec,24433,2015,1,0.51
+Sherbrooke,Metro area (CMA),Quebec,24433,2016,2,1.01
+Sherbrooke,Metro area (CMA),Quebec,24433,2017,1,0.50
+Sherbrooke,Metro area (CMA),Quebec,24433,2018,4,1.97
+Sherbrooke,Metro area (CMA),Quebec,24433,2019,1,0.48
+Sherbrooke,Metro area (CMA),Quebec,24433,2020,1,0.48
+Sherbrooke,Metro area (CMA),Quebec,24433,2021,2,0.94
+Sherbrooke,Metro area (CMA),Quebec,24433,2022,0,0.00
+Sherbrooke,Metro area (CMA),Quebec,24433,2023,2,0.91
+Sherbrooke,Metro area (CMA),Quebec,24433,2024,3,1.34
+Sherbrooke,Metro area (CMA),Quebec,24433,2025,3,1.33
+St. Catharines-Niagara,Metro area (CMA),Ontario,35539,1981,1,0.33
+St. Catharines-Niagara,Metro area (CMA),Ontario,35539,1982,11,3.61
+St. Catharines-Niagara,Metro area (CMA),Ontario,35539,1983,6,1.97
+St. Catharines-Niagara,Metro area (CMA),Ontario,35539,1984,7,2.29
+St. Catharines-Niagara,Metro area (CMA),Ontario,35539,1985,9,2.95
+St. Catharines-Niagara,Metro area (CMA),Ontario,35539,1986,6,1.70
+St. Catharines-Niagara,Metro area (CMA),Ontario,35539,1987,11,3.09
+St. Catharines-Niagara,Metro area (CMA),Ontario,35539,1988,12,3.33
+St. Catharines-Niagara,Metro area (CMA),Ontario,35539,1989,4,1.09
+St. Catharines-Niagara,Metro area (CMA),Ontario,35539,1990,9,2.42
+St. Catharines-Niagara,Metro area (CMA),Ontario,35539,1991,11,2.69
+St. Catharines-Niagara,Metro area (CMA),Ontario,35539,1992,11,2.67
+St. Catharines-Niagara,Metro area (CMA),Ontario,35539,1993,6,1.45
+St. Catharines-Niagara,Metro area (CMA),Ontario,35539,1994,6,1.44
+St. Catharines-Niagara,Metro area (CMA),Ontario,35539,1995,1,0.24
+St. Catharines-Niagara,Metro area (CMA),Ontario,35539,1996,9,2.17
+St. Catharines-Niagara,Metro area (CMA),Ontario,35539,1997,8,1.92
+St. Catharines-Niagara,Metro area (CMA),Ontario,35539,1998,2,0.48
+St. Catharines-Niagara,Metro area (CMA),Ontario,35539,1999,8,1.90
+St. Catharines-Niagara,Metro area (CMA),Ontario,35539,2000,4,0.94
+St. Catharines-Niagara,Metro area (CMA),Ontario,35539,2001,5,1.17
+St. Catharines-Niagara,Metro area (CMA),Ontario,35539,2002,8,1.87
+St. Catharines-Niagara,Metro area (CMA),Ontario,35539,2003,6,1.39
+St. Catharines-Niagara,Metro area (CMA),Ontario,35539,2004,7,1.60
+St. Catharines-Niagara,Metro area (CMA),Ontario,35539,2005,14,3.19
+St. Catharines-Niagara,Metro area (CMA),Ontario,35539,2006,4,0.90
+St. Catharines-Niagara,Metro area (CMA),Ontario,35539,2007,3,0.68
+St. Catharines-Niagara,Metro area (CMA),Ontario,35539,2008,6,1.36
+St. Catharines-Niagara,Metro area (CMA),Ontario,35539,2009,5,1.13
+St. Catharines-Niagara,Metro area (CMA),Ontario,35539,2010,4,0.91
+St. Catharines-Niagara,Metro area (CMA),Ontario,35539,2011,3,0.68
+St. Catharines-Niagara,Metro area (CMA),Ontario,35539,2012,3,0.67
+St. Catharines-Niagara,Metro area (CMA),Ontario,35539,2013,6,1.34
+St. Catharines-Niagara,Metro area (CMA),Ontario,35539,2014,4,0.89
+St. Catharines-Niagara,Metro area (CMA),Ontario,35539,2015,7,1.54
+St. Catharines-Niagara,Metro area (CMA),Ontario,35539,2016,1,0.22
+St. Catharines-Niagara,Metro area (CMA),Ontario,35539,2017,3,0.64
+St. Catharines-Niagara,Metro area (CMA),Ontario,35539,2018,2,0.42
+St. Catharines-Niagara,Metro area (CMA),Ontario,35539,2019,6,1.24
+St. Catharines-Niagara,Metro area (CMA),Ontario,35539,2020,5,1.02
+St. Catharines-Niagara,Metro area (CMA),Ontario,35539,2021,6,1.21
+St. Catharines-Niagara,Metro area (CMA),Ontario,35539,2022,9,1.77
+St. Catharines-Niagara,Metro area (CMA),Ontario,35539,2023,12,2.29
+St. Catharines-Niagara,Metro area (CMA),Ontario,35539,2024,15,2.77
+St. Catharines-Niagara,Metro area (CMA),Ontario,35539,2025,8,1.45
+St. John's,Metro area (CMA),Newfoundland and Labrador,10001,1981,1,0.65
+St. John's,Metro area (CMA),Newfoundland and Labrador,10001,1982,3,1.93
+St. John's,Metro area (CMA),Newfoundland and Labrador,10001,1983,2,1.27
+St. John's,Metro area (CMA),Newfoundland and Labrador,10001,1984,0,0.00
+St. John's,Metro area (CMA),Newfoundland and Labrador,10001,1985,2,1.24
+St. John's,Metro area (CMA),Newfoundland and Labrador,10001,1986,1,0.61
+St. John's,Metro area (CMA),Newfoundland and Labrador,10001,1987,2,1.21
+St. John's,Metro area (CMA),Newfoundland and Labrador,10001,1988,2,1.19
+St. John's,Metro area (CMA),Newfoundland and Labrador,10001,1989,0,0.00
+St. John's,Metro area (CMA),Newfoundland and Labrador,10001,1990,0,0.00
+St. John's,Metro area (CMA),Newfoundland and Labrador,10001,1991,3,1.71
+St. John's,Metro area (CMA),Newfoundland and Labrador,10001,1992,1,0.56
+St. John's,Metro area (CMA),Newfoundland and Labrador,10001,1993,4,2.24
+St. John's,Metro area (CMA),Newfoundland and Labrador,10001,1994,2,1.12
+St. John's,Metro area (CMA),Newfoundland and Labrador,10001,1995,4,2.24
+St. John's,Metro area (CMA),Newfoundland and Labrador,10001,1996,3,1.72
+St. John's,Metro area (CMA),Newfoundland and Labrador,10001,1997,3,1.73
+St. John's,Metro area (CMA),Newfoundland and Labrador,10001,1998,2,1.16
+St. John's,Metro area (CMA),Newfoundland and Labrador,10001,1999,0,0.00
+St. John's,Metro area (CMA),Newfoundland and Labrador,10001,2000,3,1.73
+St. John's,Metro area (CMA),Newfoundland and Labrador,10001,2001,1,0.57
+St. John's,Metro area (CMA),Newfoundland and Labrador,10001,2002,1,0.57
+St. John's,Metro area (CMA),Newfoundland and Labrador,10001,2003,2,1.13
+St. John's,Metro area (CMA),Newfoundland and Labrador,10001,2004,1,0.56
+St. John's,Metro area (CMA),Newfoundland and Labrador,10001,2005,2,1.11
+St. John's,Metro area (CMA),Newfoundland and Labrador,10001,2006,1,0.55
+St. John's,Metro area (CMA),Newfoundland and Labrador,10001,2007,1,0.54
+St. John's,Metro area (CMA),Newfoundland and Labrador,10001,2008,1,0.53
+St. John's,Metro area (CMA),Newfoundland and Labrador,10001,2009,0,0.00
+St. John's,Metro area (CMA),Newfoundland and Labrador,10001,2010,2,1.02
+St. John's,Metro area (CMA),Newfoundland and Labrador,10001,2011,4,2.00
+St. John's,Metro area (CMA),Newfoundland and Labrador,10001,2012,0,0.00
+St. John's,Metro area (CMA),Newfoundland and Labrador,10001,2013,3,1.48
+St. John's,Metro area (CMA),Newfoundland and Labrador,10001,2014,1,0.49
+St. John's,Metro area (CMA),Newfoundland and Labrador,10001,2015,2,0.97
+St. John's,Metro area (CMA),Newfoundland and Labrador,10001,2016,4,1.92
+St. John's,Metro area (CMA),Newfoundland and Labrador,10001,2017,3,1.43
+St. John's,Metro area (CMA),Newfoundland and Labrador,10001,2018,1,0.47
+St. John's,Metro area (CMA),Newfoundland and Labrador,10001,2019,4,1.88
+St. John's,Metro area (CMA),Newfoundland and Labrador,10001,2020,2,0.94
+St. John's,Metro area (CMA),Newfoundland and Labrador,10001,2021,4,1.87
+St. John's,Metro area (CMA),Newfoundland and Labrador,10001,2022,2,0.92
+St. John's,Metro area (CMA),Newfoundland and Labrador,10001,2023,3,1.34
+St. John's,Metro area (CMA),Newfoundland and Labrador,10001,2024,2,0.86
+St. John's,Metro area (CMA),Newfoundland and Labrador,10001,2025,8,3.41
+Thunder Bay,Metro area (CMA),Ontario,35595,1981,3,2.47
+Thunder Bay,Metro area (CMA),Ontario,35595,1982,3,2.49
+Thunder Bay,Metro area (CMA),Ontario,35595,1983,3,2.49
+Thunder Bay,Metro area (CMA),Ontario,35595,1984,7,5.79
+Thunder Bay,Metro area (CMA),Ontario,35595,1985,4,3.29
+Thunder Bay,Metro area (CMA),Ontario,35595,1986,1,0.79
+Thunder Bay,Metro area (CMA),Ontario,35595,1987,6,4.75
+Thunder Bay,Metro area (CMA),Ontario,35595,1988,3,2.36
+Thunder Bay,Metro area (CMA),Ontario,35595,1989,1,0.78
+Thunder Bay,Metro area (CMA),Ontario,35595,1990,1,0.78
+Thunder Bay,Metro area (CMA),Ontario,35595,1991,3,2.33
+Thunder Bay,Metro area (CMA),Ontario,35595,1992,7,5.38
+Thunder Bay,Metro area (CMA),Ontario,35595,1993,5,3.83
+Thunder Bay,Metro area (CMA),Ontario,35595,1994,4,3.06
+Thunder Bay,Metro area (CMA),Ontario,35595,1995,6,4.58
+Thunder Bay,Metro area (CMA),Ontario,35595,1996,2,1.54
+Thunder Bay,Metro area (CMA),Ontario,35595,1997,3,2.32
+Thunder Bay,Metro area (CMA),Ontario,35595,1998,3,2.34
+Thunder Bay,Metro area (CMA),Ontario,35595,1999,4,3.14
+Thunder Bay,Metro area (CMA),Ontario,35595,2000,1,0.79
+Thunder Bay,Metro area (CMA),Ontario,35595,2001,3,2.38
+Thunder Bay,Metro area (CMA),Ontario,35595,2002,1,0.80
+Thunder Bay,Metro area (CMA),Ontario,35595,2003,1,0.80
+Thunder Bay,Metro area (CMA),Ontario,35595,2004,0,0.00
+Thunder Bay,Metro area (CMA),Ontario,35595,2005,3,2.37
+Thunder Bay,Metro area (CMA),Ontario,35595,2006,2,1.58
+Thunder Bay,Metro area (CMA),Ontario,35595,2007,2,1.58
+Thunder Bay,Metro area (CMA),Ontario,35595,2008,0,0.00
+Thunder Bay,Metro area (CMA),Ontario,35595,2009,6,5.01
+Thunder Bay,Metro area (CMA),Ontario,35595,2010,5,4.17
+Thunder Bay,Metro area (CMA),Ontario,35595,2011,4,3.33
+Thunder Bay,Metro area (CMA),Ontario,35595,2012,7,5.82
+Thunder Bay,Metro area (CMA),Ontario,35595,2013,3,2.45
+Thunder Bay,Metro area (CMA),Ontario,35595,2014,11,8.99
+Thunder Bay,Metro area (CMA),Ontario,35595,2015,3,2.46
+Thunder Bay,Metro area (CMA),Ontario,35595,2016,8,6.56
+Thunder Bay,Metro area (CMA),Ontario,35595,2017,7,5.68
+Thunder Bay,Metro area (CMA),Ontario,35595,2018,8,6.35
+Thunder Bay,Metro area (CMA),Ontario,35595,2019,7,5.51
+Thunder Bay,Metro area (CMA),Ontario,35595,2020,9,7.05
+Thunder Bay,Metro area (CMA),Ontario,35595,2021,6,4.72
+Thunder Bay,Metro area (CMA),Ontario,35595,2022,15,11.74
+Thunder Bay,Metro area (CMA),Ontario,35595,2023,7,5.40
+Thunder Bay,Metro area (CMA),Ontario,35595,2024,8,6.08
+Thunder Bay,Metro area (CMA),Ontario,35595,2025,8,6.06
+Toronto,Metro area (CMA),Ontario,35535,1981,71,2.37
+Toronto,Metro area (CMA),Ontario,35535,1982,61,2.00
+Toronto,Metro area (CMA),Ontario,35535,1983,60,1.94
+Toronto,Metro area (CMA),Ontario,35535,1984,73,2.32
+Toronto,Metro area (CMA),Ontario,35535,1985,72,2.24
+Toronto,Metro area (CMA),Ontario,35535,1986,46,1.28
+Toronto,Metro area (CMA),Ontario,35535,1987,76,2.05
+Toronto,Metro area (CMA),Ontario,35535,1988,68,1.79
+Toronto,Metro area (CMA),Ontario,35535,1989,73,1.86
+Toronto,Metro area (CMA),Ontario,35535,1990,72,1.80
+Toronto,Metro area (CMA),Ontario,35535,1991,102,2.53
+Toronto,Metro area (CMA),Ontario,35535,1992,88,2.14
+Toronto,Metro area (CMA),Ontario,35535,1993,71,1.69
+Toronto,Metro area (CMA),Ontario,35535,1994,82,1.93
+Toronto,Metro area (CMA),Ontario,35535,1995,73,1.68
+Toronto,Metro area (CMA),Ontario,35535,1996,79,1.80
+Toronto,Metro area (CMA),Ontario,35535,1997,78,1.75
+Toronto,Metro area (CMA),Ontario,35535,1998,73,1.61
+Toronto,Metro area (CMA),Ontario,35535,1999,60,1.29
+Toronto,Metro area (CMA),Ontario,35535,2000,81,1.70
+Toronto,Metro area (CMA),Ontario,35535,2001,77,1.57
+Toronto,Metro area (CMA),Ontario,35535,2002,92,1.83
+Toronto,Metro area (CMA),Ontario,35535,2003,95,1.85
+Toronto,Metro area (CMA),Ontario,35535,2004,95,1.84
+Toronto,Metro area (CMA),Ontario,35535,2005,105,2.00
+Toronto,Metro area (CMA),Ontario,35535,2006,95,1.79
+Toronto,Metro area (CMA),Ontario,35535,2007,112,2.08
+Toronto,Metro area (CMA),Ontario,35535,2008,102,1.86
+Toronto,Metro area (CMA),Ontario,35535,2009,88,1.59
+Toronto,Metro area (CMA),Ontario,35535,2010,80,1.42
+Toronto,Metro area (CMA),Ontario,35535,2011,85,1.48
+Toronto,Metro area (CMA),Ontario,35535,2012,80,1.38
+Toronto,Metro area (CMA),Ontario,35535,2013,80,1.36
+Toronto,Metro area (CMA),Ontario,35535,2014,80,1.35
+Toronto,Metro area (CMA),Ontario,35535,2015,80,1.34
+Toronto,Metro area (CMA),Ontario,35535,2016,95,1.56
+Toronto,Metro area (CMA),Ontario,35535,2017,91,1.48
+Toronto,Metro area (CMA),Ontario,35535,2018,145,2.32
+Toronto,Metro area (CMA),Ontario,35535,2019,129,2.03
+Toronto,Metro area (CMA),Ontario,35535,2020,103,1.61
+Toronto,Metro area (CMA),Ontario,35535,2021,118,1.85
+Toronto,Metro area (CMA),Ontario,35535,2022,131,2.01
+Toronto,Metro area (CMA),Ontario,35535,2023,119,1.77
+Toronto,Metro area (CMA),Ontario,35535,2024,133,1.90
+Toronto,Metro area (CMA),Ontario,35535,2025,64,0.91
+Trois-Rivières,Metro area (CMA),Quebec,24442,1981,0,0.00
+Trois-Rivières,Metro area (CMA),Quebec,24442,1982,4,3.56
+Trois-Rivières,Metro area (CMA),Quebec,24442,1983,2,1.77
+Trois-Rivières,Metro area (CMA),Quebec,24442,1984,0,0.00
+Trois-Rivières,Metro area (CMA),Quebec,24442,1985,6,5.27
+Trois-Rivières,Metro area (CMA),Quebec,24442,1986,3,2.28
+Trois-Rivières,Metro area (CMA),Quebec,24442,1987,5,3.75
+Trois-Rivières,Metro area (CMA),Quebec,24442,1988,2,1.48
+Trois-Rivières,Metro area (CMA),Quebec,24442,1989,2,1.47
+Trois-Rivières,Metro area (CMA),Quebec,24442,1990,1,0.73
+Trois-Rivières,Metro area (CMA),Quebec,24442,1991,3,2.10
+Trois-Rivières,Metro area (CMA),Quebec,24442,1992,1,0.69
+Trois-Rivières,Metro area (CMA),Quebec,24442,1993,4,2.75
+Trois-Rivières,Metro area (CMA),Quebec,24442,1994,2,1.36
+Trois-Rivières,Metro area (CMA),Quebec,24442,1995,2,1.35
+Trois-Rivières,Metro area (CMA),Quebec,24442,1996,3,1.95
+Trois-Rivières,Metro area (CMA),Quebec,24442,1997,4,2.57
+Trois-Rivières,Metro area (CMA),Quebec,24442,1998,0,0.00
+Trois-Rivières,Metro area (CMA),Quebec,24442,1999,0,0.00
+Trois-Rivières,Metro area (CMA),Quebec,24442,2000,4,2.67
+Trois-Rivières,Metro area (CMA),Quebec,24442,2001,1,0.69
+Trois-Rivières,Metro area (CMA),Quebec,24442,2002,2,1.39
+Trois-Rivières,Metro area (CMA),Quebec,24442,2003,0,0.00
+Trois-Rivières,Metro area (CMA),Quebec,24442,2004,1,0.69
+Trois-Rivières,Metro area (CMA),Quebec,24442,2005,0,0.00
+Trois-Rivières,Metro area (CMA),Quebec,24442,2006,0,0.00
+Trois-Rivières,Metro area (CMA),Quebec,24442,2007,4,2.71
+Trois-Rivières,Metro area (CMA),Quebec,24442,2008,1,0.67
+Trois-Rivières,Metro area (CMA),Quebec,24442,2009,3,2.00
+Trois-Rivières,Metro area (CMA),Quebec,24442,2010,0,0.00
+Trois-Rivières,Metro area (CMA),Quebec,24442,2011,1,0.66
+Trois-Rivières,Metro area (CMA),Quebec,24442,2012,2,1.31
+Trois-Rivières,Metro area (CMA),Quebec,24442,2013,1,0.65
+Trois-Rivières,Metro area (CMA),Quebec,24442,2014,4,2.60
+Trois-Rivières,Metro area (CMA),Quebec,24442,2015,2,1.30
+Trois-Rivières,Metro area (CMA),Quebec,24442,2016,0,0.00
+Trois-Rivières,Metro area (CMA),Quebec,24442,2017,1,0.64
+Trois-Rivières,Metro area (CMA),Quebec,24442,2018,2,1.28
+Trois-Rivières,Metro area (CMA),Quebec,24442,2019,0,0.00
+Trois-Rivières,Metro area (CMA),Quebec,24442,2020,2,1.25
+Trois-Rivières,Metro area (CMA),Quebec,24442,2021,0,0.00
+Trois-Rivières,Metro area (CMA),Quebec,24442,2022,3,1.83
+Trois-Rivières,Metro area (CMA),Quebec,24442,2023,1,0.60
+Trois-Rivières,Metro area (CMA),Quebec,24442,2024,1,0.59
+Trois-Rivières,Metro area (CMA),Quebec,24442,2025,1,0.58
+Vancouver,Metro area (CMA),British Columbia,59933,1981,49,3.86
+Vancouver,Metro area (CMA),British Columbia,59933,1982,56,4.35
+Vancouver,Metro area (CMA),British Columbia,59933,1983,44,3.37
+Vancouver,Metro area (CMA),British Columbia,59933,1984,44,3.30
+Vancouver,Metro area (CMA),British Columbia,59933,1985,66,4.87
+Vancouver,Metro area (CMA),British Columbia,59933,1986,43,2.97
+Vancouver,Metro area (CMA),British Columbia,59933,1987,44,2.98
+Vancouver,Metro area (CMA),British Columbia,59933,1988,35,2.30
+Vancouver,Metro area (CMA),British Columbia,59933,1989,44,2.81
+Vancouver,Metro area (CMA),British Columbia,59933,1990,54,3.36
+Vancouver,Metro area (CMA),British Columbia,59933,1991,65,3.94
+Vancouver,Metro area (CMA),British Columbia,59933,1992,60,3.55
+Vancouver,Metro area (CMA),British Columbia,59933,1993,61,3.52
+Vancouver,Metro area (CMA),British Columbia,59933,1994,48,2.70
+Vancouver,Metro area (CMA),British Columbia,59933,1995,65,3.55
+Vancouver,Metro area (CMA),British Columbia,59933,1996,55,2.90
+Vancouver,Metro area (CMA),British Columbia,59933,1997,52,2.67
+Vancouver,Metro area (CMA),British Columbia,59933,1998,45,2.28
+Vancouver,Metro area (CMA),British Columbia,59933,1999,58,2.89
+Vancouver,Metro area (CMA),British Columbia,59933,2000,42,2.07
+Vancouver,Metro area (CMA),British Columbia,59933,2001,44,2.13
+Vancouver,Metro area (CMA),British Columbia,59933,2002,69,3.28
+Vancouver,Metro area (CMA),British Columbia,59933,2003,45,2.13
+Vancouver,Metro area (CMA),British Columbia,59933,2004,57,2.67
+Vancouver,Metro area (CMA),British Columbia,59933,2005,62,2.87
+Vancouver,Metro area (CMA),British Columbia,59933,2006,56,2.56
+Vancouver,Metro area (CMA),British Columbia,59933,2007,55,2.48
+Vancouver,Metro area (CMA),British Columbia,59933,2008,55,2.44
+Vancouver,Metro area (CMA),British Columbia,59933,2009,60,2.61
+Vancouver,Metro area (CMA),British Columbia,59933,2010,36,1.54
+Vancouver,Metro area (CMA),British Columbia,59933,2011,43,1.81
+Vancouver,Metro area (CMA),British Columbia,59933,2012,38,1.57
+Vancouver,Metro area (CMA),British Columbia,59933,2013,41,1.67
+Vancouver,Metro area (CMA),British Columbia,59933,2014,46,1.83
+Vancouver,Metro area (CMA),British Columbia,59933,2015,47,1.85
+Vancouver,Metro area (CMA),British Columbia,59933,2016,42,1.62
+Vancouver,Metro area (CMA),British Columbia,59933,2017,52,1.98
+Vancouver,Metro area (CMA),British Columbia,59933,2018,47,1.76
+Vancouver,Metro area (CMA),British Columbia,59933,2019,42,1.55
+Vancouver,Metro area (CMA),British Columbia,59933,2020,46,1.67
+Vancouver,Metro area (CMA),British Columbia,59933,2021,60,2.16
+Vancouver,Metro area (CMA),British Columbia,59933,2022,73,2.56
+Vancouver,Metro area (CMA),British Columbia,59933,2023,48,1.62
+Vancouver,Metro area (CMA),British Columbia,59933,2024,38,1.23
+Vancouver,Metro area (CMA),British Columbia,59933,2025,47,1.52
+Victoria,Metro area (CMA),British Columbia,59935,1981,3,1.28
+Victoria,Metro area (CMA),British Columbia,59935,1982,2,0.85
+Victoria,Metro area (CMA),British Columbia,59935,1983,7,2.93
+Victoria,Metro area (CMA),British Columbia,59935,1984,8,3.32
+Victoria,Metro area (CMA),British Columbia,59935,1985,2,0.82
+Victoria,Metro area (CMA),British Columbia,59935,1986,6,2.26
+Victoria,Metro area (CMA),British Columbia,59935,1987,2,0.74
+Victoria,Metro area (CMA),British Columbia,59935,1988,7,2.53
+Victoria,Metro area (CMA),British Columbia,59935,1989,4,1.41
+Victoria,Metro area (CMA),British Columbia,59935,1990,8,2.76
+Victoria,Metro area (CMA),British Columbia,59935,1991,1,0.34
+Victoria,Metro area (CMA),British Columbia,59935,1992,5,1.66
+Victoria,Metro area (CMA),British Columbia,59935,1993,7,2.30
+Victoria,Metro area (CMA),British Columbia,59935,1994,6,1.95
+Victoria,Metro area (CMA),British Columbia,59935,1995,6,1.93
+Victoria,Metro area (CMA),British Columbia,59935,1996,6,1.97
+Victoria,Metro area (CMA),British Columbia,59935,1997,6,1.96
+Victoria,Metro area (CMA),British Columbia,59935,1998,11,3.58
+Victoria,Metro area (CMA),British Columbia,59935,1999,9,2.92
+Victoria,Metro area (CMA),British Columbia,59935,2000,7,2.26
+Victoria,Metro area (CMA),British Columbia,59935,2001,4,1.28
+Victoria,Metro area (CMA),British Columbia,59935,2002,3,0.95
+Victoria,Metro area (CMA),British Columbia,59935,2003,5,1.51
+Victoria,Metro area (CMA),British Columbia,59935,2004,5,1.50
+Victoria,Metro area (CMA),British Columbia,59935,2005,2,0.59
+Victoria,Metro area (CMA),British Columbia,59935,2006,4,1.18
+Victoria,Metro area (CMA),British Columbia,59935,2007,4,1.17
+Victoria,Metro area (CMA),British Columbia,59935,2008,5,1.45
+Victoria,Metro area (CMA),British Columbia,59935,2009,3,0.86
+Victoria,Metro area (CMA),British Columbia,59935,2010,5,1.42
+Victoria,Metro area (CMA),British Columbia,59935,2011,6,1.70
+Victoria,Metro area (CMA),British Columbia,59935,2012,4,1.11
+Victoria,Metro area (CMA),British Columbia,59935,2013,0,0.00
+Victoria,Metro area (CMA),British Columbia,59935,2014,4,1.08
+Victoria,Metro area (CMA),British Columbia,59935,2015,8,2.13
+Victoria,Metro area (CMA),British Columbia,59935,2016,1,0.26
+Victoria,Metro area (CMA),British Columbia,59935,2017,5,1.28
+Victoria,Metro area (CMA),British Columbia,59935,2018,2,0.50
+Victoria,Metro area (CMA),British Columbia,59935,2019,2,0.49
+Victoria,Metro area (CMA),British Columbia,59935,2020,6,1.46
+Victoria,Metro area (CMA),British Columbia,59935,2021,5,1.20
+Victoria,Metro area (CMA),British Columbia,59935,2022,5,1.17
+Victoria,Metro area (CMA),British Columbia,59935,2023,2,0.46
+Victoria,Metro area (CMA),British Columbia,59935,2024,2,0.45
+Victoria,Metro area (CMA),British Columbia,59935,2025,4,0.90
+Windsor,Metro area (CMA),Ontario,35559,1981,4,1.63
+Windsor,Metro area (CMA),Ontario,35559,1982,8,3.28
+Windsor,Metro area (CMA),Ontario,35559,1983,5,2.04
+Windsor,Metro area (CMA),Ontario,35559,1984,9,3.66
+Windsor,Metro area (CMA),Ontario,35559,1985,9,3.64
+Windsor,Metro area (CMA),Ontario,35559,1986,3,1.15
+Windsor,Metro area (CMA),Ontario,35559,1987,7,2.65
+Windsor,Metro area (CMA),Ontario,35559,1988,7,2.64
+Windsor,Metro area (CMA),Ontario,35559,1989,7,2.62
+Windsor,Metro area (CMA),Ontario,35559,1990,5,1.86
+Windsor,Metro area (CMA),Ontario,35559,1991,7,2.58
+Windsor,Metro area (CMA),Ontario,35559,1992,9,3.28
+Windsor,Metro area (CMA),Ontario,35559,1993,10,3.60
+Windsor,Metro area (CMA),Ontario,35559,1994,4,1.42
+Windsor,Metro area (CMA),Ontario,35559,1995,8,2.80
+Windsor,Metro area (CMA),Ontario,35559,1996,3,0.96
+Windsor,Metro area (CMA),Ontario,35559,1997,8,2.63
+Windsor,Metro area (CMA),Ontario,35559,1998,8,2.59
+Windsor,Metro area (CMA),Ontario,35559,1999,7,2.27
+Windsor,Metro area (CMA),Ontario,35559,2000,6,1.91
+Windsor,Metro area (CMA),Ontario,35559,2001,3,0.94
+Windsor,Metro area (CMA),Ontario,35559,2002,9,2.76
+Windsor,Metro area (CMA),Ontario,35559,2003,9,2.74
+Windsor,Metro area (CMA),Ontario,35559,2004,4,1.20
+Windsor,Metro area (CMA),Ontario,35559,2005,5,1.49
+Windsor,Metro area (CMA),Ontario,35559,2006,6,1.79
+Windsor,Metro area (CMA),Ontario,35559,2007,4,1.20
+Windsor,Metro area (CMA),Ontario,35559,2008,7,2.11
+Windsor,Metro area (CMA),Ontario,35559,2009,5,1.52
+Windsor,Metro area (CMA),Ontario,35559,2010,0,0.00
+Windsor,Metro area (CMA),Ontario,35559,2011,1,0.30
+Windsor,Metro area (CMA),Ontario,35559,2012,3,0.91
+Windsor,Metro area (CMA),Ontario,35559,2013,2,0.60
+Windsor,Metro area (CMA),Ontario,35559,2014,3,0.90
+Windsor,Metro area (CMA),Ontario,35559,2015,6,1.79
+Windsor,Metro area (CMA),Ontario,35559,2016,3,0.88
+Windsor,Metro area (CMA),Ontario,35559,2017,3,0.87
+Windsor,Metro area (CMA),Ontario,35559,2018,10,2.84
+Windsor,Metro area (CMA),Ontario,35559,2019,6,1.67
+Windsor,Metro area (CMA),Ontario,35559,2020,5,1.38
+Windsor,Metro area (CMA),Ontario,35559,2021,10,2.27
+Windsor,Metro area (CMA),Ontario,35559,2022,4,0.88
+Windsor,Metro area (CMA),Ontario,35559,2023,5,1.06
+Windsor,Metro area (CMA),Ontario,35559,2024,6,1.24
+Windsor,Metro area (CMA),Ontario,35559,2025,7,1.43
+Winnipeg,Metro area (CMA),Manitoba,46602,1981,22,3.76
+Winnipeg,Metro area (CMA),Manitoba,46602,1982,16,2.71
+Winnipeg,Metro area (CMA),Manitoba,46602,1983,18,3.01
+Winnipeg,Metro area (CMA),Manitoba,46602,1984,24,3.97
+Winnipeg,Metro area (CMA),Manitoba,46602,1985,16,2.62
+Winnipeg,Metro area (CMA),Manitoba,46602,1986,25,3.86
+Winnipeg,Metro area (CMA),Manitoba,46602,1987,30,4.59
+Winnipeg,Metro area (CMA),Manitoba,46602,1988,14,2.13
+Winnipeg,Metro area (CMA),Manitoba,46602,1989,20,3.03
+Winnipeg,Metro area (CMA),Manitoba,46602,1990,20,3.00
+Winnipeg,Metro area (CMA),Manitoba,46602,1991,16,2.41
+Winnipeg,Metro area (CMA),Manitoba,46602,1992,14,2.10
+Winnipeg,Metro area (CMA),Manitoba,46602,1993,15,2.23
+Winnipeg,Metro area (CMA),Manitoba,46602,1994,19,2.82
+Winnipeg,Metro area (CMA),Manitoba,46602,1995,16,2.36
+Winnipeg,Metro area (CMA),Manitoba,46602,1996,28,4.19
+Winnipeg,Metro area (CMA),Manitoba,46602,1997,21,3.14
+Winnipeg,Metro area (CMA),Manitoba,46602,1998,18,2.69
+Winnipeg,Metro area (CMA),Manitoba,46602,1999,15,2.23
+Winnipeg,Metro area (CMA),Manitoba,46602,2000,17,2.51
+Winnipeg,Metro area (CMA),Manitoba,46602,2001,20,2.94
+Winnipeg,Metro area (CMA),Manitoba,46602,2002,22,3.22
+Winnipeg,Metro area (CMA),Manitoba,46602,2003,18,2.61
+Winnipeg,Metro area (CMA),Manitoba,46602,2004,34,4.88
+Winnipeg,Metro area (CMA),Manitoba,46602,2005,26,3.72
+Winnipeg,Metro area (CMA),Manitoba,46602,2006,23,3.15
+Winnipeg,Metro area (CMA),Manitoba,46602,2007,28,3.75
+Winnipeg,Metro area (CMA),Manitoba,46602,2008,31,4.12
+Winnipeg,Metro area (CMA),Manitoba,46602,2009,32,4.22
+Winnipeg,Metro area (CMA),Manitoba,46602,2010,22,2.87
+Winnipeg,Metro area (CMA),Manitoba,46602,2011,39,5.03
+Winnipeg,Metro area (CMA),Manitoba,46602,2012,34,4.31
+Winnipeg,Metro area (CMA),Manitoba,46602,2013,27,3.38
+Winnipeg,Metro area (CMA),Manitoba,46602,2014,27,3.43
+Winnipeg,Metro area (CMA),Manitoba,46602,2015,22,2.74
+Winnipeg,Metro area (CMA),Manitoba,46602,2016,25,3.17
+Winnipeg,Metro area (CMA),Manitoba,46602,2017,24,2.99
+Winnipeg,Metro area (CMA),Manitoba,46602,2018,22,2.70
+Winnipeg,Metro area (CMA),Manitoba,46602,2019,44,5.32
+Winnipeg,Metro area (CMA),Manitoba,46602,2020,41,4.92
+Winnipeg,Metro area (CMA),Manitoba,46602,2021,41,4.89
+Winnipeg,Metro area (CMA),Manitoba,46602,2022,53,6.21
+Winnipeg,Metro area (CMA),Manitoba,46602,2023,46,5.16
+Winnipeg,Metro area (CMA),Manitoba,46602,2024,43,4.67
+Winnipeg,Metro area (CMA),Manitoba,46602,2025,23,2.48
+Outside metro areas,Outside metro areas,,,1981,266,2.52
+Outside metro areas,Outside metro areas,,,1982,284,2.68
+Outside metro areas,Outside metro areas,,,1983,277,2.59
+Outside metro areas,Outside metro areas,,,1984,288,2.68
+Outside metro areas,Outside metro areas,,,1985,286,2.47
+Outside metro areas,Outside metro areas,,,1986,248,2.41
+Outside metro areas,Outside metro areas,,,1987,235,2.27
+Outside metro areas,Outside metro areas,,,1988,230,2.21
+Outside metro areas,Outside metro areas,,,1989,266,2.52
+Outside metro areas,Outside metro areas,,,1990,253,2.37
+Outside metro areas,Outside metro areas,,,1991,292,2.70
+Outside metro areas,Outside metro areas,,,1992,280,2.57
+Outside metro areas,Outside metro areas,,,1993,233,2.13
+Outside metro areas,Outside metro areas,,,1994,226,2.05
+Outside metro areas,Outside metro areas,,,1995,216,1.95
+Outside metro areas,Outside metro areas,,,1996,263,2.35
+Outside metro areas,Outside metro areas,,,1997,224,1.99
+Outside metro areas,Outside metro areas,,,1998,213,1.88
+Outside metro areas,Outside metro areas,,,1999,207,1.84
+Outside metro areas,Outside metro areas,,,2000,195,1.72
+Outside metro areas,Outside metro areas,,,2001,216,1.96
+Outside metro areas,Outside metro areas,,,2002,197,1.79
+Outside metro areas,Outside metro areas,,,2003,206,1.87
+Outside metro areas,Outside metro areas,,,2004,224,2.02
+Outside metro areas,Outside metro areas,,,2005,236,2.12
+Outside metro areas,Outside metro areas,,,2006,197,1.92
+Outside metro areas,Outside metro areas,,,2007,162,1.57
+Outside metro areas,Outside metro areas,,,2008,203,1.96
+Outside metro areas,Outside metro areas,,,2009,219,2.10
+Outside metro areas,Outside metro areas,,,2010,198,1.89
+Outside metro areas,Outside metro areas,,,2011,212,2.02
+Outside metro areas,Outside metro areas,,,2012,190,1.80
+Outside metro areas,Outside metro areas,,,2013,164,1.55
+Outside metro areas,Outside metro areas,,,2014,162,1.52
+Outside metro areas,Outside metro areas,,,2015,222,2.07
+Outside metro areas,Outside metro areas,,,2016,194,1.86
+Outside metro areas,Outside metro areas,,,2017,242,2.30
+Outside metro areas,Outside metro areas,,,2018,215,2.03
+Outside metro areas,Outside metro areas,,,2019,246,2.31
+Outside metro areas,Outside metro areas,,,2020,281,2.61
+Outside metro areas,Outside metro areas,,,2021,265,2.66
+Outside metro areas,Outside metro areas,,,2022,290,2.87
+Outside metro areas,Outside metro areas,,,2023,279,2.73
+Outside metro areas,Outside metro areas,,,2024,275,2.65
+Outside metro areas,Outside metro areas,,,2025,255,2.44
