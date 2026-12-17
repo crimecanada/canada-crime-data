@@ -12,6 +12,7 @@ Open, ready-to-use tables of police-reported crime in Canada, compiled by [Crime
 | [Crime Severity Index by police service, 2025](data/crime-severity-index-police-services-2025/) | 457 police services (cities, towns, RCMP and OPP detachments) | 457 | [10.5281/zenodo.23989366](https://doi.org/10.5281/zenodo.23989366) |
 | [Crime Severity Index by province and metro area, 1998-2025](data/crime-severity-index-provinces-metro-areas-1998-2025/) | Canada, 13 provinces and territories, 40 census metropolitan areas | 1,323 + 2025 ranking | [10.5281/zenodo.23990054](https://doi.org/10.5281/zenodo.23990054) |
 | [Homicides by province and metro area, 1961-2025](data/homicides-1961-2025/) | Canada, provinces and territories (1961-2025), metro areas (1981-2025) | see folder | [10.5281/zenodo.23990213](https://doi.org/10.5281/zenodo.23990213) |
+| [Crime by offence and metro area, 2005-2025](data/crime-by-offence-metro-areas-2005-2025/) | Canada, 13 provinces and territories, 40 metro areas; impaired driving, shoplifting, car theft, extortion, fraud, flight from police, firearms | 11,392 + 2025 ranking | |
 
 Each folder has the CSV, a README with column definitions and notes, and a short Jupyter notebook with example charts.
 
